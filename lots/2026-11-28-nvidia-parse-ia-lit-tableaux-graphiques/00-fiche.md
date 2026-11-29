@@ -24,6 +24,11 @@ Consultée le 2026-11-28, page lue en entier via curl (texte extrait).
 - Entraînement en deux phases, dont un apprentissage par renforcement avec récompenses vérifiables. Comparaison de Nvidia sur des versions de développement : pages avec boucle 126 → 29 (environ 77 % de moins), sorties atteignant la limite de 9 000 tokens 185 → 35, score global 66,24 → 71,38 (+5,18 points pour les tableaux, +4,15 pour les graphiques).
 - Passes multiples : une passe pour le texte, la mise en page, tableaux et graphiques ; double passe pour les tableaux denses et les petits détails de graphiques ; triple passe pour vérifier que rien n'a été oublié. Selon Nvidia, +2,18 et +2,46 points sur ParseBench par rapport à une seule passe.
 
+## Résultats de l'article vs rédaction
+- **Dans l'article (Nvidia)** : ce que fait Parse, estimation des barres, phrase sur la ligne ou colonne décalée, chiffres 126 → 29, 66,24 → 71,38, jeux de données, passes multiples. Le modèle Parse lui-même a été publié avant le 26/11 (la page dit « recently released ») : l'article du 26/11 apporte les données d'entraînement, la méthode et la vitesse.
+- **Rédaction (déduction ou conseil, jamais présenté comme résultat)** : « une IA qui regarde une page reconstruit le tableau, donc ça se vérifie » ; recopier le tableau en texte et comparer trois lignes ; coller les cellules si on a le fichier Excel ; demander des valeurs approximatives et lesquelles sont estimées.
+- Le chiffre 126 → 29 compare un entraînement de base et un entraînement par renforcement, sur des versions de développement (pas le modèle final publié).
+
 ## Points incertains / à ne pas dire
 - L'article parle d'un modèle spécialisé de Nvidia, pas de ChatGPT, Claude, Gemini ou Le Chat. Ne pas écrire que ces assistants se trompent de la même façon : non vérifié. Le conseil d'application est un conseil de la rédaction (vérifier par échantillon), pas un résultat de l'article.
 - Les scores sont ceux de Nvidia sur ses propres tests et sur des synthétiques ; pas de mesure indépendante lue. Dire « selon Nvidia ».
