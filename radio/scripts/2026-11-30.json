@@ -1,0 +1,53 @@
+{
+ "date": "2026-11-30",
+ "segments": [
+  {
+   "id": "journal-2026-11-30",
+   "format": "journal",
+   "titre": "Le journal du 30 novembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-11-30-claude-ship-pull-requests"
+    }
+   ],
+   "texte": "Bonjour, c'est le journal de Poids et Mesures, lundi trente novembre. Un seul sujet neuf aujourd'hui, et on sépare ce qui est annoncé de ce qui est mesuré.\n\nAnthropic veut relire, corriger et valider le code à ta place. Quand un développeur propose un changement de code, ce qu'on appelle une pull request, il doit attendre une relecture, corriger, puis trouver quelqu'un pour approuver. Anthropic lance en bêta Claude Ship, qui automatise ces étapes avec des agents, c'est-à-dire des programmes d'IA qui enchaînent des actions. Code Review relit les modifications. PR Steward corrige les tests en échec et les remarques, sans approuver ni fusionner. Et Claude Approvals décide si un changement peut passer, selon une règle écrite par l'équipe dans un fichier du dépôt. Un développeur peut aussi taper la commande ship dans Claude Code pour suivre la relecture, et une équipe peut l'activer dépôt par dépôt. Anthropic recommande de démarrer en mode observation avant de lui donner le dernier mot, et un humain reste requis pour les cas que l'équipe définit. Attention : les chiffres d'Anthropic sur les changements fusionnés viennent de sa propre équipe, sans mesure indépendante. Le service est facturé aux jetons et réservé aux offres Team et Enterprise, pour les dépôts GitHub. Ton réflexe : si tu fais partie d'une équipe, n'active pas tout d'un coup. Essaie sur un seul dépôt, en mode observation, avec une limite de dépense mensuelle, puis compare ses décisions aux tiennes.\n\nPour le détail et les sources, va lire la brève sur le site."
+  },
+  {
+   "id": "breve-claude-ship",
+   "format": "breve",
+   "titre": "Une brève : Claude Ship relit et valide le code",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-11-30-claude-ship-pull-requests"
+    }
+   ],
+   "texte": "Une brève. Anthropic lance Claude Ship : des agents qui relisent, corrigent et valident le code à la place de l'équipe.\n\nQuand un développeur propose un changement de code, ce qu'on appelle une pull request, il doit attendre une relecture, corriger, puis trouver quelqu'un pour approuver. Anthropic lance en bêta Claude Ship, qui automatise ces étapes avec des agents, c'est-à-dire des programmes d'IA qui enchaînent des actions. Code Review relit les modifications. PR Steward corrige les tests en échec et les remarques, sans approuver ni fusionner. Et Claude Approvals décide si un changement peut passer, selon une règle écrite par l'équipe dans un fichier du dépôt. Un développeur peut aussi taper la commande ship dans Claude Code pour suivre la relecture, et une équipe peut l'activer dépôt par dépôt. Anthropic recommande de démarrer en mode observation avant de lui donner le dernier mot, et un humain reste requis pour les cas que l'équipe définit. Attention : les chiffres d'Anthropic sur les changements fusionnés viennent de sa propre équipe, sans mesure indépendante. Le service est facturé aux jetons et réservé aux offres Team et Enterprise, pour les dépôts GitHub. Ton réflexe : si tu fais partie d'une équipe, n'active pas tout d'un coup. Essaie sur un seul dépôt, en mode observation, avec une limite de dépense mensuelle, puis compare ses décisions aux tiennes."
+  },
+  {
+   "id": "titres-2026-11-30",
+   "format": "titres",
+   "titre": "Les titres du 30 novembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-11-30-claude-ship-pull-requests"
+    }
+   ],
+   "texte": "Les titres. Le tour du jour, en quelques secondes.\n\nAnthropic lance Claude Ship, en bêta : des agents qui relisent le code, corrigent les erreurs et peuvent approuver les changements routiniers, avec des chiffres qui viennent d'Anthropic.\n\nPour le détail et les sources, tout est sur le site."
+  },
+  {
+   "id": "mot-pese-pull-request",
+   "format": "bases",
+   "titre": "Le mot pesé : pull request",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-11-30-claude-ship-pull-requests"
+    }
+   ],
+   "texte": "Le mot pesé. Pull request.\n\nC'est une proposition de changement de code, que l'équipe relit avant de l'intégrer au projet. Avec Claude Ship, une partie de cette relecture est faite par des agents.\n\nTon réflexe : une relecture automatique aide, mais elle ne remplace pas ton regard. Garde un humain sur les changements qui comptent vraiment."
+  }
+ ]
+}
