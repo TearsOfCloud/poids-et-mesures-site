@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-01",
+  "heure": "08:30",
+  "rubrique": "outils",
+  "titre": "IBM sort Granite Docling V2, des modèles ouverts qui convertissent des documents",
+  "resume": "IBM publie deux modèles compacts, sous licence ouverte, qui transforment une page en document structuré (tableaux, formules, ordre de lecture) en une seule étape.",
+  "en_clair": [
+    "Le 30 novembre, l'équipe Docling d'IBM publie Granite Docling V2 : deux modèles, de 2 milliards et de 500 millions de paramètres, qui lisent une page (PDF, formulaire, article scientifique, diapositive) et la restituent de façon structurée. Titres, paragraphes, tableaux, formules et images gardent leur type, leur place et leur ordre de lecture, au lieu d'être aplatis en texte brut.",
+    "Pourquoi ça compte : quand on donne un document à une IA, c'est souvent la conversion qui perd l'information, par exemple un tableau mal lu. Les sorties peuvent être converties en Markdown, HTML ou JSON avec l'outil Docling, puis servir à de la recherche de documents ou à des agents. Les modèles sont sous licence Apache 2.0, utilisables et modifiables librement, y compris en entreprise.",
+    "Ce qui est annoncé, par IBM : le modèle de 2 milliards serait le plus précis sur dix tests, et celui de 500 millions traiterait 18,49 pages par seconde sur un seul processeur graphique. Ces mesures viennent d'IBM ; l'annonce renvoie à un rapport technique que nous n'avons pas lu ici."
+  ],
+  "pour_toi": "Si tu n'as pas besoin de programmer, rien à faire : cela intéresse surtout ceux qui bâtissent des outils pour lire des documents. Si tu veux voir le résultat sans installer quoi que ce soit, IBM propose un « playground » (bac à sable en ligne) lié dans l'annonce : teste-le sur un PDF sans donnée sensible.",
+  "termes": [
+    {
+      "mot": "Licence Apache 2.0",
+      "def": "Une licence libre qui permet d'utiliser, modifier et redistribuer le modèle, y compris pour un usage commercial."
+    },
+    {
+      "mot": "Modèle vision-langage",
+      "def": "Une IA qui lit à la fois les images et le texte, ici l'aspect visuel d'une page."
+    },
+    {
+      "mot": "Markdown / JSON",
+      "def": "Deux formats de texte simples : le premier garde la mise en forme, le second est fait pour être lu par des programmes."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "IBM Granite (Hugging Face) — Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "date": "2026-11-30",
+      "consulte": "2026-12-01",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
