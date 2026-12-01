@@ -1,6 +1,6 @@
 # Carrousel 4:5, 8 slides (analyse, pas une copie du Reel)
 
-1. **Titre : Une IA peut maintenant dire « approuvé »** Corps : Le 23 novembre 2026, Anthropic a lancé Claude Ship en bêta. Il relit le code, corrige, et peut approuver.
+1. **Titre : Une IA peut maintenant dire « approuvé »** Corps : Le 23 novembre 2026, Anthropic a lancé Claude Ship. Il relit le code, corrige, et peut approuver (deux des trois agents sont en bêta).
 2. **Titre : Le point de départ.** Corps : Un développeur propose une modification (« pull request »). Un collègue la relit, puis l'approuve avant qu'elle soit intégrée.
 3. **Titre : Trois agents.** Corps : Code Review relit. PR Steward règle les tests qui échouent et les conflits. Claude Approvals applique les règles d'approbation de l'équipe. Les deux derniers sont en bêta.
 4. **Titre : L'humain garde la main, sur le papier.** Corps : L'équipe écrit sa politique dans un fichier. Routine : l'IA peut approuver. Sensible : une personne. PR Steward est conçu pour ne pas approuver ni fusionner.
