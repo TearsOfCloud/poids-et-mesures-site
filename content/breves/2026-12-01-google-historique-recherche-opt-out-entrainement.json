@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-01",
+  "heure": "08:20",
+  "rubrique": "regles",
+  "titre": "Google te laisse garder ton historique de recherche sans nourrir ses IA",
+  "resume": "Google annonce un réglage pour refuser que tes futures activités dans Recherche, Maps et Shopping servent à entraîner ses IA génératives, tout en gardant l'historique.",
+  "en_clair": [
+    "Le 30 novembre, Google annonce un nouveau réglage lié à « Historique des services de recherche » (Search Services History), l'historique qui garde ce que tu fais dans Google Search, Maps et Shopping. Jusqu'ici, d'après l'annonce, il fallait choisir entre garder cet historique et ne pas s'en servir pour entraîner l'IA ; le nouveau réglage permet de garder l'historique activé tout en refusant que ton activité future serve à entraîner des modèles d'IA générative.",
+    "Concrètement, « entraîner » veut dire que tes recherches et tes actions peuvent servir d'exemples pour améliorer les modèles de Google. Le réglage vise l'activité à venir : l'annonce ne dit rien de ce qui a déjà été collecté. L'annonce ne dit pas non plus dans quel état se trouve le réglage par défaut.",
+    "Ce qui est annoncé : un déploiement mondial « dans les prochains mois ». Rien n'indique à quelle date ce réglage apparaîtra pour la France, ni si tous les comptes l'auront en même temps. Il faudra donc vérifier chez toi s'il est déjà là."
+  ],
+  "pour_toi": "Ouvre la page « Historique des services de recherche » de ton compte Google (le lien est dans l'annonce de Google) et regarde si le nouveau réglage apparaît. S'il n'est pas encore là, repasse dans quelques semaines. S'il y est, c'est à toi de choisir : garder l'historique pour les suggestions personnalisées, mais refuser qu'il serve à entraîner l'IA.",
+  "termes": [
+    {
+      "mot": "Entraîner une IA",
+      "def": "Lui montrer énormément d'exemples, ici des données d'usage, pour qu'elle apprenne à mieux répondre."
+    },
+    {
+      "mot": "IA générative",
+      "def": "Une IA qui produit du texte, des images ou d'autres contenus, plutôt que de seulement trier ou classer."
+    },
+    {
+      "mot": "Historique des services de recherche",
+      "def": "Le journal de ton activité dans la Recherche, Maps et Shopping de Google, utilisé pour personnaliser ce que tu vois."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google — Opt out of AI training for Google Search history",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "date": "2026-11-30",
+      "consulte": "2026-12-01",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
