@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-02",
+  "heure": "08:10",
+  "rubrique": "regles",
+  "titre": "Google te laissera garder ton historique de recherche sans nourrir ses IA",
+  "resume": "Google annonce un réglage pour garder l'historique de Search, Maps et Shopping tout en refusant qu'il serve à entraîner ses IA génératives. Déploiement mondial « dans les mois à venir ».",
+  "en_clair": [
+    "Le 30 novembre, Google annonce un nouveau réglage dans « Historique des services de recherche » (Search Services History en anglais). Google le présente comme un contrôle plus fin sur tes données : garder l'historique activé d'un côté, décider de l'autre si ton activité sert à entraîner ses IA.",
+    "Concrètement, tu pourras garder l'historique activé et refuser que tes activités futures dans Google Search, Maps et Shopping servent à entraîner les modèles d'IA générative de Google, c'est-à-dire les IA qui écrivent du texte ou créent des images. Le mot clé est « futures » : l'annonce parle de ton activité à venir, et ne dit rien de ce qui a déjà été collecté.",
+    "Ce qui est annoncé : un déploiement « mondial dans les mois à venir ». Google ne donne ni date précise ni liste de pays, donc on ne sait pas quand le réglage apparaîtra pour toi en France. Rien n'est vérifié par un tiers à ce stade : c'est une promesse de Google, pas encore un réglage que l'on peut tester."
+  ],
+  "pour_toi": "Ouvre dès maintenant la page « Historique des services de recherche » de ton compte Google (lien dans la source) pour voir ce qui est activé chez toi. Quand le nouveau réglage arrivera, tu auras le choix de garder l'historique tout en refusant l'entraînement. D'ici là, il n'y a rien d'autre à faire.",
+  "termes": [
+    {
+      "mot": "Entraîner une IA",
+      "def": "Lui faire lire énormément d'exemples pour qu'elle apprenne à écrire ou à répondre."
+    },
+    {
+      "mot": "IA générative",
+      "def": "Une IA qui produit du contenu nouveau, comme du texte, des images ou du son, au lieu de seulement classer ou rechercher."
+    },
+    {
+      "mot": "Opt-out",
+      "def": "Le droit de refuser une utilisation de tes données, alors qu'elle est permise par défaut."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google — Opt out of AI training for Google Search history",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "date": "2026-11-30",
+      "consulte": "2026-12-02",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
