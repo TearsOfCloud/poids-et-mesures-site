@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-02",
+ "segments": [
+  {
+   "id": "journal-2026-12-02",
+   "format": "journal",
+   "titre": "Le journal du deux décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-02-claude-apple-watch-voix"
+    }
+   ],
+   "texte": "Bonjour, c'est le journal de Poids et Mesures pour le deux décembre. Un sujet aujourd'hui, mais qui peut changer ta façon de parler à l'intelligence artificielle : Claude arrive sur l'Apple Watch.\n\nLe premier décembre, Anthropic indique dans ses notes de version, c'est-à-dire la liste des nouveautés de chaque mise à jour, que l'on peut désormais discuter à la voix avec Claude depuis une montre Apple. La fonction est annoncée pour tous les forfaits, mais elle est désactivée par défaut sur l'offre Enterprise et indisponible pour certaines organisations.\n\nPour l'utiliser, il faut une montre sous watchOS vingt-six ou plus, associée à un iPhone avec la dernière version de l'appli Claude. La montre se connecte seule à ton compte. Environ tous les quatorze jours, elle a besoin que l'iPhone soit à proximité pour se reconnecter. Ensuite, elle fonctionne sans iPhone, en Wi-Fi ou en réseau mobile. Tu peux régler la voix, la langue, la vitesse et le modèle.\n\nUn point important pour ta vie privée : Claude peut lire ta position, ton agenda et tes rappels depuis la montre, selon ton choix : toujours, demander ou jamais. Mais il ne peut ni créer ni modifier d'événements ou de rappels. Et quand il veut utiliser un outil connecté, la montre affiche une demande que tu dois valider.\n\nAttention : tout ça, c'est le fonctionnement décrit par Anthropic dans sa page d'aide. Rien n'a été testé ici par un tiers. Mon conseil : si tu essaies, choisis « demander » pour la position, l'agenda et les rappels, c'est le réglage le plus prudent.\n\nLa brève complète est sur le site de Poids et Mesures. Bonne journée."
+  },
+  {
+   "id": "breve-claude-apple-watch",
+   "format": "breve",
+   "titre": "Claude sur l'Apple Watch",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-02-claude-apple-watch-voix"
+    }
+   ],
+   "texte": "Claude arrive sur l'Apple Watch. Selon Anthropic, tu peux maintenant parler à Claude à la voix depuis ta montre, sur tous les forfaits, avec watchOS vingt-six ou plus et l'appli Claude à jour sur l'iPhone. Environ tous les quatorze jours, la montre a besoin de l'iPhone à proximité pour se reconnecter, puis elle fonctionne seule en Wi-Fi ou en réseau mobile. Claude peut lire ta position, ton agenda et tes rappels selon ton choix, mais il ne peut rien créer ni modifier. Si tu l'essaies, choisis « demander » : c'est le plus prudent. Ces informations viennent d'Anthropic et n'ont pas été testées ici par un tiers."
+  },
+  {
+   "id": "titres-2026-12-02",
+   "format": "titres",
+   "titre": "Les titres du deux décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-02-claude-apple-watch-voix"
+    }
+   ],
+   "texte": "Le titre du jour. Claude arrive sur l'Apple Watch, pour parler avec l'intelligence artificielle depuis ton poignet. Tous les détails sont dans la brève sur le site."
+  },
+  {
+   "id": "mot-pese-connecteur",
+   "format": "bases",
+   "titre": "Le mot pesé : connecteur",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-02-claude-apple-watch-voix"
+    }
+   ],
+   "texte": "Le mot pesé du jour : connecteur. Un connecteur, c'est un lien autorisé entre Claude et une autre application ou source de données, comme ton agenda. Sans connecteur, l'assistant ne voit rien de ce qui est chez toi. Avec, il peut lire ce que tu lui ouvres. Sur la montre, tu choisis pour chaque accès : toujours, demander ou jamais. Retiens ceci : un connecteur, ça s'accorde, et ça se retire. Commence par « demander », tu verras vite ce dont tu as vraiment besoin."
+  }
+ ]
+}
