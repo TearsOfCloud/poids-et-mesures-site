@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-02",
+  "heure": "08:15",
+  "rubrique": "outils",
+  "titre": "Claude arrive sur l'Apple Watch, pour parler avec l'IA depuis ton poignet",
+  "resume": "Anthropic ouvre des conversations vocales avec Claude sur l'Apple Watch, pour tous les forfaits. Il faut watchOS 26 et l'appli Claude à jour sur l'iPhone.",
+  "en_clair": [
+    "Le 1er décembre, Anthropic indique dans ses notes de version que l'on peut désormais discuter à la voix avec Claude depuis une Apple Watch. La fonction est annoncée sur tous les forfaits (gratuit, Pro, Max, Ultra, Team, Enterprise), mais elle est désactivée par défaut sur Enterprise et indisponible pour certaines organisations.",
+    "Pour l'utiliser, il faut une Apple Watch sous watchOS 26 ou plus, associée à un iPhone avec la dernière version de l'appli Claude. La montre se connecte seule au compte ; environ tous les 14 jours, elle a besoin de l'iPhone à proximité pour se reconnecter. Ensuite, elle fonctionne sans iPhone si elle est en Wi-Fi ou en réseau mobile. Tu peux régler la voix, la langue, la vitesse et le modèle.",
+    "Ce qui est annoncé, c'est le fonctionnement décrit par Anthropic dans sa page d'aide : rien n'a été testé ici par un tiers. Précision utile : Claude peut lire ta position, ton agenda et tes rappels depuis la montre selon ton choix (Toujours, Demander, Jamais), mais il ne peut ni créer ni modifier d'événements ou de rappels. Quand il veut utiliser un outil connecté, la montre affiche une demande à valider."
+  ],
+  "pour_toi": "Si tu veux l'essayer, mets à jour Claude sur l'iPhone, ouvre l'appli sur la montre et choisis « New session ». Avant de l'adopter, règle dans Réglages > Connecteurs de l'iPhone l'accès à la position, à l'agenda et aux rappels : « Demander » est le choix le plus prudent. Pour arrêter, retire Claude dans l'appli Watch de l'iPhone.",
+  "termes": [
+    {
+      "mot": "watchOS",
+      "def": "Le système d'exploitation des Apple Watch, comme iOS pour l'iPhone."
+    },
+    {
+      "mot": "Connecteur",
+      "def": "Un lien autorisé entre Claude et une autre appli ou source de données, comme ton agenda."
+    },
+    {
+      "mot": "Notes de version",
+      "def": "La liste des nouveautés qu'un éditeur publie à chaque mise à jour de son produit."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Anthropic — Claude Help Center, notes de version (1er décembre 2026)",
+      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "date": "2026-12-01",
+      "consulte": "2026-12-02",
+      "type": "primaire"
+    },
+    {
+      "nom": "Anthropic — Use Claude for Apple Watch",
+      "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+      "date": "2026-12-02",
+      "consulte": "2026-12-02",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
