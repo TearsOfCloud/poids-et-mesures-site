@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-04",
+ "segments": [
+  {
+   "id": "journal-2026-12-04",
+   "format": "journal",
+   "titre": "Le journal du quatre décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-04-gemini-4-live-voix-plus-rapide-traduction"
+    },
+    {
+     "type": "breve",
+     "slug": "2026-12-04-gemini-api-consignes-en-cours-de-conversation"
+    },
+    {
+     "type": "breve",
+     "slug": "2026-12-04-qwen-4-modele-ouvert-sur-ton-ordinateur"
+    }
+   ],
+   "texte": "Bonjour, c'est le journal de Poids et Mesures pour le quatre décembre. Trois sujets au programme.\n\nPremier sujet : Google présente Gemini quatre Live, sa conversation vocale avec l'intelligence artificielle, et Live Translate, la traduction en direct. Le deux décembre, Google dit que le délai avant le premier son passe de plus d'une seconde à zéro virgule trente-neuf seconde, soit plus de trois fois plus vite que la version précédente. Pour la traduction, l'attente passerait de plus de trois secondes à moins de deux, dans plus de soixante-dix langues. Attention : ces chiffres viennent de tests menés par Google lui-même, et l'annonce ne cite aucune mesure indépendante. Le mot à retenir, c'est la latence : le temps d'attente entre ce que tu dis et le début de la réponse. Ton réflexe : ouvre la conversation vocale de l'application Gemini, pose une question à voix haute et compare avec ton assistant habituel. Et pour la traduction, teste-la sur une phrase réelle avant de t'y fier pour un échange important.\n\nDeuxième sujet, plutôt pour les développeurs : l'interface de programmation de Gemini permet maintenant de changer les règles de l'IA en pleine conversation. Une consigne système, c'est le texte de règles donné à l'IA en arrière-plan : son ton, ses limites, son rôle. Jusqu'ici, la modifier obligeait le modèle à tout relire, avec plus de coût et de délai. Avec la nouveauté annoncée par Google, la nouvelle consigne a la même autorité que la consigne de départ, et le début de la conversation reste en mémoire. La fonction est en préversion publique, donc encore susceptible de changer. Google insiste sur un point : une consigne guide le modèle mais ne remplace pas la sécurité. L'application doit toujours vérifier chaque action de son côté. Si tu n'es qu'utilisateur, rien à faire.\n\nTroisième sujet : Alibaba, par son équipe Qwen, publie Qwen quatre, un modèle ouvert. Ouvert, ça veut dire que les fichiers sont publiés : on peut les télécharger et les faire tourner chez soi. Il comprend le texte, les images et les vidéos, et sa licence Apache permet de le réutiliser, même dans un produit. Il fonctionne en mélange d'experts : il compte environ trente-cinq milliards de paramètres, mais n'en active qu'environ trois virgule huit milliards à chaque mot produit. Résultat attendu : moins de calcul, donc un modèle plus raisonnable à faire tourner sur sa propre machine. Les performances annoncées sont celles de l'éditeur, sans mesure indépendante, et le fichier complet est lourd : il faut une machine costaude. Si tu utilises seulement ChatGPT, Claude ou Gemini, rien à faire. Retiens simplement que c'est une piste si tu veux garder tes documents chez toi.\n\nLes détails et la vérification sont dans les brèves, sur le site de Poids et Mesures. Bonne journée."
+  },
+  {
+   "id": "titres-2026-12-04",
+   "format": "titres",
+   "titre": "Les titres du quatre décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-04-gemini-4-live-voix-plus-rapide-traduction"
+    },
+    {
+     "type": "breve",
+     "slug": "2026-12-04-gemini-api-consignes-en-cours-de-conversation"
+    },
+    {
+     "type": "breve",
+     "slug": "2026-12-04-qwen-4-modele-ouvert-sur-ton-ordinateur"
+    }
+   ],
+   "texte": "Les titres du jour. Google présente Gemini quatre Live, une voix qui répond plus vite, selon Google. Gemini permet aux développeurs de changer les règles de l'intelligence artificielle en pleine conversation. Et Alibaba publie Qwen quatre, un modèle ouvert à faire tourner chez soi. Tous les détails sont dans les brèves sur le site."
+  },
+  {
+   "id": "mot-pese-latence",
+   "format": "bases",
+   "titre": "Le mot pesé : latence",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-04-gemini-4-live-voix-plus-rapide-traduction"
+    }
+   ],
+   "texte": "Le mot pesé du jour : la latence. La latence, c'est le temps d'attente entre ce que tu dis et le début de la réponse. Pour une conversation vocale, c'est ce qui fait la différence entre parler à quelqu'un et parler à un répondeur. Quand un éditeur annonce que sa voix répond plus vite, regarde d'où vient le chiffre : ici, il vient de Google lui-même. Retiens ceci : la meilleure mesure de latence, c'est celle que tu fais toi-même, en posant la même question à voix haute à deux assistants."
+  }
+ ]
+}
