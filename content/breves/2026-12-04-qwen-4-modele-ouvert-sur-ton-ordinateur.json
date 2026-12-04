@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-04",
+  "heure": "08:40",
+  "rubrique": "outils",
+  "titre": "Qwen 4 : un modèle ouvert, gratuit à réutiliser, à faire tourner chez soi",
+  "resume": "Alibaba (équipe Qwen) publie Qwen4-35B-A3B : texte, image et vidéo, licence Apache-2.0, pensé pour tourner en local. Chiffres de performance : ceux de l'éditeur.",
+  "en_clair": [
+    "Le 4 décembre, Hugging Face (la plateforme qui héberge les modèles d'IA ouverts) présente, avec l'équipe Qwen d'Alibaba, le modèle Qwen4-35B-A3B. Il comprend du texte, des images et des vidéos, lit jusqu'à un million de jetons d'un coup (de quoi avaler de très longs documents) et sa licence Apache-2.0 autorise de le réutiliser, y compris dans un produit.",
+    "Pourquoi « local » : c'est un modèle dit « mixture of experts ». Il compte environ 35 milliards de paramètres, mais n'en active qu'environ 3,8 milliards pour chaque mot produit. Résultat attendu : moins de calcul à chaque réponse, donc un modèle plus raisonnable à faire tourner sur sa propre machine. Il est déjà pris en charge par des outils courants comme llama.cpp, vLLM ou MLX, et on peut régler son effort de réflexion (de « off » à « xhigh »).",
+    "Ce qui est annoncé : Hugging Face écrit que le modèle « dépasse sa catégorie » sur plusieurs tests et se compare à un modèle Qwen bien plus gros, mais le billet renvoie aux résultats de l'équipe Qwen, sans mesure indépendante. À noter : dans l'exemple d'entraînement du billet, sur 12 tâches de test, le modèle de base en réussit 4 et la meilleure version affinée 6 : un test minuscule, à ne pas généraliser."
+  ],
+  "pour_toi": "Rien à faire si tu utilises seulement ChatGPT, Claude ou Gemini. Retiens qu'un modèle ouvert, gratuit à réutiliser et assez léger pour un ordinateur costaud existe : c'est une piste si tu veux garder tes documents chez toi. Avant de l'adopter, attends des tests indépendants et vérifie la mémoire demandée : le fichier complet pèse environ 114 Go.",
+  "termes": [
+    {
+      "mot": "Modèle ouvert",
+      "def": "Un modèle d'IA dont les fichiers sont publiés : on peut les télécharger et les faire tourner soi-même."
+    },
+    {
+      "mot": "Mixture of experts",
+      "def": "Une architecture où le modèle est composé de nombreux petits spécialistes, dont seuls quelques-uns travaillent à chaque mot."
+    },
+    {
+      "mot": "Paramètre",
+      "def": "Un des nombres réglés pendant l'entraînement, qui forment la « connaissance » du modèle ; plus il y en a, plus le modèle est lourd."
+    },
+    {
+      "mot": "Apache-2.0",
+      "def": "Une licence libre qui permet d'utiliser, modifier et redistribuer le logiciel, y compris dans un produit commercial."
+    },
+    {
+      "mot": "Jeton (token)",
+      "def": "Un petit morceau de texte (un mot ou une partie de mot) servant d'unité de comptage."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Hugging Face — Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "date": "2026-12-04",
+      "consulte": "2026-12-04",
+      "type": "primaire"
+    },
+    {
+      "nom": "Qwen — fiche du modèle Qwen4-35B-A3B (Hugging Face)",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "date": "2026-12-03",
+      "consulte": "2026-12-04",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}

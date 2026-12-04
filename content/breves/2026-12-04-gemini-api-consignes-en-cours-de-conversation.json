@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-04",
+  "heure": "08:40",
+  "rubrique": "outils",
+  "titre": "Gemini : les développeurs peuvent changer les règles de l'IA en pleine conversation",
+  "resume": "Google ajoute à l'API Gemini des « system_input » : nouvelles consignes ou outils en cours de session, sans relire toute la conversation. En préversion.",
+  "en_clair": [
+    "Le 3 décembre, Google annonce que les développeurs qui utilisent l'API Gemini (la porte d'entrée pour intégrer le modèle dans une appli) peuvent désormais envoyer de nouvelles consignes système, ou ajouter et retirer des outils, au milieu d'une conversation. La fonction est en préversion publique, sur tous les modèles Gemini 4, via l'Interactions API.",
+    "Le problème de départ, d'après Google : modifier la consigne de départ obligeait le modèle à retraiter tout l'historique, avec plus de coût et de délai, car le « cache » (la mémoire des tours déjà lus) était invalidé. L'astuce de contournement, glisser la consigne dans un message d'utilisateur, a moins de poids et peut être imitée par un utilisateur. Avec la nouvelle étape « system_input », la consigne a la même autorité que la consigne de départ, et les tours précédents restent en cache.",
+    "Exemples donnés par Google : geler les déploiements d'un service pendant un incident, ou retirer l'outil « rembourser » d'un assistant de support quand un compte est en vérification. Google précise que cela guide le modèle mais ne remplace pas la sécurité : l'appli doit toujours vérifier chaque action côté serveur. Les jetons des consignes sont facturés au tarif normal d'entrée."
+  ],
+  "pour_toi": "Rien à faire si tu utilises l'IA comme simple utilisateur. Si tu construis un assistant, retiens le réflexe de sécurité de Google : ne compte jamais sur une consigne seule pour interdire une action, autorise-la ou refuse-la toujours dans ton propre code.",
+  "termes": [
+    {
+      "mot": "API",
+      "def": "Une porte d'entrée qui permet à un programme d'utiliser un service, ici un modèle d'IA, sans passer par une page web."
+    },
+    {
+      "mot": "Consigne système",
+      "def": "Le texte de règles donné à l'IA en arrière-plan (ton, limites, rôle), qui prime sur les messages de l'utilisateur."
+    },
+    {
+      "mot": "Cache de prompt",
+      "def": "La mémoire des parties déjà lues d'une conversation, qui évite de les recalculer et de les payer à plein tarif."
+    },
+    {
+      "mot": "Préversion publique",
+      "def": "Une fonction ouverte à tous pour l'essayer, mais encore susceptible de changer."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google (blog) — Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "date": "2026-12-03",
+      "consulte": "2026-12-04",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
