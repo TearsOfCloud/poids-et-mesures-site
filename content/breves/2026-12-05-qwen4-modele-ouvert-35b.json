@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-05",
+  "heure": "08:50",
+  "rubrique": "outils",
+  "titre": "Qwen 4 : Alibaba publie un modèle ouvert qui lit texte, images et vidéo",
+  "resume": "Qwen4-35B-A3B, sous licence Apache-2.0, accepte un contexte de 1 million de jetons. Il n'active qu'une petite partie de ses paramètres à chaque mot.",
+  "en_clair": [
+    "Le 4 décembre, Hugging Face présente, avec l'équipe Qwen d'Alibaba, le modèle Qwen4-35B-A3B. Il accepte texte, images et vidéo, répond en texte, et sa licence Apache-2.0 permet de le télécharger et de l'utiliser librement, y compris en entreprise. Il peut lire jusqu'à 1 million de jetons d'un coup, soit des livres entiers.",
+    "Son fonctionnement : c'est un modèle « à experts ». Environ 35 milliards de paramètres (les réglages internes appris), mais seulement environ 3,8 milliards sont actifs pour chaque mot produit, ce qui rend le calcul plus léger qu'un modèle classique de même taille. On peut aussi choisir le niveau de réflexion : « xhigh », « high », « low » ou « off ». Des versions réduites (« quantifiées ») existent pour tourner sur des machines moins puissantes, dont des Mac à puce Apple, via des outils comme llama.cpp.",
+    "Ce qui vient du texte : les résultats de tests (benchmarks) sont publiés par l'équipe Qwen dans la fiche du modèle. Hugging Face dit qu'il se place au niveau de modèles bien plus gros, sans mesure indépendante citée. Le billet ne précise pas la mémoire nécessaire pour le faire tourner chez soi : à vérifier avant de télécharger."
+  ],
+  "pour_toi": "Rien à faire si tu utilises ChatGPT ou Claude. Si tu es curieux de tester une IA qui tourne sur ton ordinateur, regarde la taille du fichier avant de le télécharger et commence par la plus petite version (« Q4 »). Le billet indique que les versions quantifiées existent, mais ne donne pas la mémoire requise : vérifie-la sur la page du modèle.",
+  "termes": [
+    {
+      "mot": "Modèle ouvert",
+      "def": "Un modèle dont les fichiers sont publiés pour que chacun puisse le télécharger et le faire tourner soi-même."
+    },
+    {
+      "mot": "Paramètres",
+      "def": "Les réglages internes d'un modèle, appris pendant son entraînement : plus il y en a, plus le modèle est gros."
+    },
+    {
+      "mot": "Modèle à experts (MoE)",
+      "def": "Un modèle composé de nombreuses petites parties spécialisées, dont seules quelques-unes travaillent pour chaque mot."
+    },
+    {
+      "mot": "Quantification",
+      "def": "Une compression qui réduit la taille d'un modèle pour qu'il tienne sur un ordinateur ordinaire, au prix d'une petite perte de qualité possible."
+    },
+    {
+      "mot": "Contexte",
+      "def": "La quantité de texte que le modèle peut garder sous les yeux en même temps."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Hugging Face (avec l'équipe Qwen) — Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "date": "2026-12-04",
+      "consulte": "2026-12-05",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
