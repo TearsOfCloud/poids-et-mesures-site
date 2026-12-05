@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-05",
+  "heure": "08:45",
+  "rubrique": "regles",
+  "titre": "UE : les applis d'IA qui « déshabillent » des photos sont interdites depuis le 2 décembre",
+  "resume": "Depuis le 2 décembre, l'AI Act interdit dans l'UE les systèmes d'IA qui créent des images intimes sans consentement. La Commission interroge déjà Google, Apple et Meta.",
+  "en_clair": [
+    "Selon un communiqué de la Commission européenne du 2 décembre, le règlement européen sur l'IA (« AI Act ») s'applique depuis ce jour aux systèmes d'IA qui produisent des contenus sexuellement explicites ou intimes sans consentement, notamment les applis dites de « nudification » (elles fabriquent une fausse photo dénudée à partir d'une vraie photo), ainsi que du matériel pédocriminel. Ces systèmes ne peuvent plus être mis sur le marché, mis en service ni utilisés dans l'UE.",
+    "Dès le premier jour, la Commission a aussi envoyé des demandes d'informations à Google Play, à l'App Store d'Apple, à Google Search et à Meta, au titre d'un autre texte, le Digital Services Act. Elle leur demande si ces applis sont disponibles chez eux et ce qu'ils font pour en empêcher la diffusion, y compris auprès des mineurs. Le contrôle des interdictions revient aux autorités nationales et au Bureau européen de l'IA. Les amendes peuvent atteindre 35 millions d'euros ou 7 % du chiffre d'affaires mondial d'une entreprise.",
+    "Ce qui est annoncé et pas encore mesuré : le communiqué ne dit pas combien d'applis sont concernées ni quand elles disparaîtront des boutiques. La Commission a aussi publié des lignes directrices provisoires, ouvertes aux commentaires jusqu'au 8 janvier 2027."
+  ],
+  "pour_toi": "Si une photo intime truquée de toi ou d'un proche circule, tu peux déposer une plainte auprès des autorités compétentes : le communiqué indique que particuliers et organisations peuvent saisir ces autorités ou agir en justice. Garde des captures d'écran et l'adresse de la page avant de signaler. Et ne partage jamais ce type d'image, même « pour rire ».",
+  "termes": [
+    {
+      "mot": "AI Act",
+      "def": "Le règlement européen qui classe les usages de l'IA par niveau de risque et en interdit certains."
+    },
+    {
+      "mot": "Nudification",
+      "def": "Le fait de créer avec l'IA une fausse image dénudée d'une personne à partir d'une photo habillée."
+    },
+    {
+      "mot": "Digital Services Act",
+      "def": "Le règlement européen qui impose aux grandes plateformes et boutiques d'applis de limiter les contenus et services illégaux."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Commission européenne — EU ban on AI 'nudification' apps starts to apply",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+      "date": "2026-12-02",
+      "consulte": "2026-12-05",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}

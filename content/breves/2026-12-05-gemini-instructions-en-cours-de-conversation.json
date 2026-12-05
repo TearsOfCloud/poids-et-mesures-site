@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-05",
+  "heure": "08:40",
+  "rubrique": "outils",
+  "titre": "Gemini : changer les règles d'un assistant en pleine conversation, sans tout relire",
+  "resume": "Google permet aux développeurs de modifier les consignes ou les outils d'un agent IA en cours de session, sans que le modèle relise tout l'historique ni que la facture grimpe.",
+  "en_clair": [
+    "Le 3 décembre, Google annonce, en préversion dans l'API Gemini, la possibilité d'envoyer de nouvelles consignes système ou de changer les outils d'un agent au milieu d'une conversation. Une « consigne système », c'est le texte de départ qui fixe le rôle et les règles de l'assistant. Jusqu'ici, la modifier obligeait le modèle à relire toute la conversation, ce qui coûte du temps et de l'argent. L'astuce de contournement, glisser la nouvelle règle dans un message d'utilisateur, a un défaut cité par Google : elle a moins de poids, et un utilisateur peut imiter ce type de message.",
+    "Le principe : à chaque tour, le développeur peut ajouter une étape « system_input » qui a la même autorité que la consigne d'origine et passe avant les messages de l'utilisateur. Les tours précédents restent mis en mémoire (le « cache »), donc facturés au tarif réduit. Si deux consignes se contredisent, le modèle suit la plus récente. On peut aussi retirer ou ajouter des fonctions utilisables. Exemple donné par Google : un agent de support perd l'outil « rembourser » et gagne l'outil « escalader » quand un compte est sous contrôle de facturation.",
+    "Ce qui est annoncé : c'est une préversion, disponible sur les modèles Gemini 4 via l'Interactions API, sans frais supplémentaires (les mots ajoutés sont facturés au tarif d'entrée habituel). Google ne fournit pas de mesure chiffrée d'économies. Elle précise aussi que ces consignes orientent le modèle sans le contraindre : l'application doit toujours vérifier côté serveur chaque action avant de l'exécuter."
+  ],
+  "pour_toi": "Rien à faire si tu utilises un chatbot grand public. À retenir : une consigne donnée à une IA n'est pas un verrou. Si un assistant agit à ta place (rembourser, supprimer, envoyer), la vraie sécurité est dans les droits qu'on lui donne, pas dans ce qu'on lui demande de faire. Si tu développes, vérifie chaque action côté serveur, comme le recommande Google.",
+  "termes": [
+    {
+      "mot": "Consigne système",
+      "def": "Le texte de départ, invisible pour l'utilisateur, qui fixe le rôle et les règles d'un assistant IA."
+    },
+    {
+      "mot": "Cache de prompt",
+      "def": "Une mémoire qui évite au modèle de relire à plein tarif ce qu'il a déjà lu, ce qui réduit coût et délai."
+    },
+    {
+      "mot": "Agent",
+      "def": "Un programme d'IA qui enchaîne plusieurs étapes et peut utiliser des outils (chercher, rembourser, écrire) au lieu de seulement répondre."
+    },
+    {
+      "mot": "API",
+      "def": "Une porte d'entrée qui permet à un programme d'utiliser un service, ici un modèle d'IA, sans passer par une page web."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google (blog IA) — Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "date": "2026-12-03",
+      "consulte": "2026-12-05",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
