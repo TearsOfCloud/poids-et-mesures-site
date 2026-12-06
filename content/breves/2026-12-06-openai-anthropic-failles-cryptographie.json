@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-06",
+  "heure": "08:20",
+  "rubrique": "recherche",
+  "titre": "OpenAI et Anthropic ont trouvé des failles dans la cryptographie d'internet",
+  "resume": "Testant des modèles non publiés, les deux labos disent avoir trouvé des faiblesses dans des maths qui protègent internet. Ils jugent qu'il n'y a pas de menace immédiate.",
+  "en_clair": [
+    "Le 5 décembre, OpenAI et Anthropic publient une déclaration commune. En testant des modèles pas encore sortis, des chercheurs de chaque entreprise ont, séparément, trouvé des faiblesses dans une partie de la cryptographie, c'est-à-dire les calculs qui servent à protéger les échanges sur internet. Selon eux, ces faiblesses viennent des mathématiques elles-mêmes et ont toujours existé : l'IA n'a pas cassé quelque chose de neuf, elle a aidé à les repérer.",
+    "Les deux entreprises affirment que ces découvertes ne touchent pas les nouveaux standards de cryptographie « post-quantique » du NIST (l'organisme américain de normalisation) et ne constituent pas une menace immédiate pour le public. Elles disent avoir prévenu le gouvernement américain, qui y a fait référence dans une annonce du 2 décembre, et avancer la mise à jour de leurs propres systèmes à la première moitié de 2027, les systèmes critiques d'abord.",
+    "Ce qui est annoncé, pas vérifié : les méthodes et les dates exactes de découverte ne sont pas publiées, l'accès aux résultats est restreint, et aucune description technique ne permet donc à un tiers de contrôler ces affirmations pour l'instant. Le texte ne dit pas quels algorithmes précis sont concernés."
+  ],
+  "pour_toi": "Rien à faire de ton côté : aucun mot de passe à changer d'après cette déclaration. Retiens surtout que les mises à jour de tes appareils et de tes applis (téléphone, navigateur) sont le moyen normal de recevoir les protections modernes, donc laisse-les activées.",
+  "termes": [
+    {
+      "mot": "Cryptographie",
+      "def": "Les techniques mathématiques qui rendent un message illisible pour quelqu'un d'autre que son destinataire, par exemple sur un site en https."
+    },
+    {
+      "mot": "Post-quantique",
+      "def": "Une nouvelle génération d'algorithmes conçus pour résister aux futurs ordinateurs quantiques, très puissants."
+    },
+    {
+      "mot": "NIST",
+      "def": "L'organisme américain qui publie les standards techniques, dont ceux de cryptographie."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "OpenAI — Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "date": "2026-12-05",
+      "consulte": "2026-12-06",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
