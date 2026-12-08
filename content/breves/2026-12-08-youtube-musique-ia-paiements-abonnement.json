@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-08",
+  "heure": "08:15",
+  "rubrique": "entreprises",
+  "titre": "YouTube retire les titres 100 % IA des paiements d'abonnement musique",
+  "resume": "YouTube dit déployer un changement : les morceaux entièrement générés par IA ne comptent plus dans la répartition de l'argent des abonnements. Un outil repère aussi les voix chantées imitées.",
+  "en_clair": [
+    "Dans un billet publié le 4 décembre 2026, YouTube annonce trois évolutions autour de la musique et de l'IA. La première : les titres « entièrement IA » sont exclus des paiements issus des abonnements (l'argent versé par les fans qui paient pour la musique). YouTube écrit que ce changement est en cours de déploiement et vise à garder cet argent pour les artistes humains.",
+    "La deuxième : un outil de détection de voix chantées, en cours de lancement. Il cherche sur YouTube des contenus générés par IA qui imitent la voix d'un artiste participant, et l'artiste choisit de demander le retrait ou de laisser en ligne. La troisième : les recommandations visent à réduire la diffusion de titres IA de faible qualité, et les chansons où l'IA joue un rôle important sont désormais étiquetées.",
+    "Ce qui est annoncé : tout vient de YouTube, avec une citation d'Universal Music Group, partenaire de l'opération. Le billet ne précise pas à partir de quel degré d'IA un titre est jugé « entièrement IA », ni comment YouTube le détecte. Je n'ai pas lu de mesure indépendante de l'effet."
+  ],
+  "pour_toi": "Si tu publies de la musique sur YouTube, retiens que la part d'IA compte : un titre entièrement généré risque de ne rien toucher sur les abonnements. Si tu écoutes, cherche l'étiquette « IA » sur les chansons pour savoir ce que tu écoutes.",
+  "termes": [
+    {
+      "mot": "Paiements d'abonnement",
+      "def": "L'argent que les abonnés payants de YouTube Music et Premium versent, ensuite réparti entre les artistes selon les écoutes."
+    },
+    {
+      "mot": "Détection de ressemblance",
+      "def": "Un outil qui repère automatiquement des contenus générés par IA imitant le visage ou la voix d'une personne."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "YouTube Blog — How we're protecting and rewarding artists as AI changes music",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "date": "2026-12-04",
+      "consulte": "2026-12-08",
+      "type": "primaire"
+    },
+    {
+      "nom": "The Verge — YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "date": "2026-12-06",
+      "consulte": "2026-12-08",
+      "type": "presse"
+    }
+  ],
+  "revue": "humaine"
+}
