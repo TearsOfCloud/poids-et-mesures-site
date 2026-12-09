@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-09",
+  "heure": "08:20",
+  "rubrique": "regles",
+  "titre": "PANAME : un outil libre pour tester si une IA recrache des données personnelles",
+  "resume": "La CNIL, Inria, le PEReN et l'ANSSI publient PANAME, une librairie open source qui teste si un modèle d'IA a mémorisé des données personnelles de son entraînement.",
+  "en_clair": [
+    "Le 8 décembre 2026, la CNIL (autorité française des données personnelles), Inria, le PEReN et l'ANSSI publient la première version de PANAME. C'est une bibliothèque de code ouverte qui sert à auditer un modèle d'IA : peut-on, en l'interrogeant, lui faire ressortir des données personnelles vues pendant son entraînement ?",
+    "L'outil automatise les techniques d'attaque connues (savoir si une donnée faisait partie de l'entraînement, la reconstruire, ou en déduire des informations) et produit un rapport de risque. Il fonctionne avec un modèle hébergé chez soi ou accessible par une API. Il s'adresse aux industriels, chercheurs et régulateurs ; le code est sur github.com/paname-lib.",
+    "Ce que la CNIL dit elle-même : un test négatif ne prouve pas qu'il n'y a pas de fuite, car les attaques évoluent. La page ne donne ni licence, ni numéro de version, ni performances mesurées, et je n'ai pas lu le code."
+  ],
+  "pour_toi": "Rien à faire si tu utilises simplement un chatbot. Retiens surtout que « l'IA a été entraînée sur des données personnelles » peut être vérifié techniquement, et qu'un modèle n'est pas automatiquement considéré comme anonyme. Si tu développes ou achètes un modèle, demande si ce type d'audit a été fait.",
+  "termes": [
+    {
+      "mot": "Mémorisation",
+      "def": "Quand un modèle retient presque mot pour mot des éléments de ses données d'entraînement, par exemple un nom ou une adresse."
+    },
+    {
+      "mot": "Open source",
+      "def": "Un code publié ouvertement, que chacun peut lire, utiliser et vérifier."
+    },
+    {
+      "mot": "Audit",
+      "def": "Un contrôle méthodique pour mesurer un risque et le documenter."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "CNIL — PANAME : la librairie en source ouverte pour évaluer la confidentialité des modèles d'IA",
+      "url": "https://www.cnil.fr/fr/paname",
+      "date": "2026-12-08",
+      "consulte": "2026-12-09",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
