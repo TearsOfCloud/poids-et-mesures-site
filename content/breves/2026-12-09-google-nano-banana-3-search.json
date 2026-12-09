@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-09",
+  "heure": "08:20",
+  "rubrique": "outils",
+  "titre": "Google Search sait maintenant créer et retoucher des images avec Nano Banana 3",
+  "resume": "Google dit déployer dans le monde entier, dans Search, son modèle d'image Nano Banana 3 : génération, retouche de tes photos et fonds transparents, pour les adultes connectés.",
+  "en_clair": [
+    "Le 8 décembre 2026, Google annonce que Nano Banana 3, son modèle de création d'images, arrive dans Google Search. Il suffit de demander à Search de générer une image, ou d'envoyer une de tes photos pour la modifier, depuis le bouton (+) de la barre de recherche, dans le mode IA (AI Mode) ou avec la fonction Créer de Google Lens.",
+    "Google met en avant plusieurs progrès : plus de précision dans les modifications, meilleur respect des consignes, personnages qui restent cohérents d'une image à l'autre, et prise en charge des arrière-plans transparents (utile pour poser un objet sur un autre visuel).",
+    "Tout ceci est ce que Google annonce : je n'ai pas vu de test indépendant. La page indique aussi que c'est réservé aux utilisateurs connectés de 18 ans ou plus, dans les pays et langues où le mode IA existe. Elle ne parle ni de prix, ni de limite d'utilisation, ni de liste précise de pays."
+  ],
+  "pour_toi": "Si tu as un compte Google et que le mode IA est disponible chez toi, essaie avec une de tes photos : demande une seule modification précise (« enlève l'arrière-plan », « change la couleur du mur ») plutôt qu'une longue liste, et regarde si le résultat est fidèle. Rien à installer.",
+  "termes": [
+    {
+      "mot": "Mode IA (AI Mode)",
+      "def": "Un onglet de Google Search où l'on discute avec l'IA de Google au lieu de lire une liste de liens."
+    },
+    {
+      "mot": "Arrière-plan transparent",
+      "def": "Une image dont le fond est vide, pour pouvoir coller l'objet sur n'importe quel autre visuel."
+    },
+    {
+      "mot": "Google Lens",
+      "def": "L'outil de Google qui analyse une photo prise avec le téléphone."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google — Create and edit images in Search with Nano Banana 3",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "date": "2026-12-08",
+      "consulte": "2026-12-09",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
