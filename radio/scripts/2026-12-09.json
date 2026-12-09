@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-09",
+ "segments": [
+  {
+   "id": "journal-2026-12-09",
+   "format": "journal",
+   "titre": "Le journal du neuf décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-09-cnil-paname-fuite-donnees-modeles"
+    },
+    {
+     "type": "breve",
+     "slug": "2026-12-09-github-gh-secure"
+    },
+    {
+     "type": "breve",
+     "slug": "2026-12-09-google-nano-banana-3-search"
+    }
+   ],
+   "texte": "Bonjour, c'est le journal de Poids et Mesures pour le neuf décembre. Trois sujets au programme.\n\nPremier sujet : la CNIL, l'autorité française des données personnelles, publie avec Inria, le PEReN et l'ANSSI un outil libre qui s'appelle PANAME. Le huit décembre, ils en sortent la première version. C'est une bibliothèque de code ouverte qui sert à auditer un modèle d'intelligence artificielle : peut-on, en l'interrogeant, lui faire ressortir des données personnelles qu'il a vues pendant son entraînement ? Le mot à retenir, c'est la mémorisation : quand un modèle retient presque mot pour mot des éléments de ses données d'entraînement, par exemple un nom ou une adresse. L'outil automatise les techniques d'attaque connues et produit un rapport de risque. Attention, la CNIL le dit elle-même : un test négatif ne prouve pas qu'il n'y a pas de fuite, car les attaques évoluent. Si tu utilises simplement un chatbot, rien à faire. Retiens que cette question peut être vérifiée techniquement.\n\nDeuxième sujet : Google annonce que Nano Banana trois, son modèle de création d'images, arrive dans Google Search. Tu peux demander à Search de générer une image, ou lui envoyer une de tes photos pour la modifier, depuis le bouton plus de la barre de recherche, dans le mode IA ou avec la fonction Créer de Google Lens. Google met en avant des modifications plus précises, un meilleur respect des consignes, des personnages cohérents d'une image à l'autre et les fonds transparents. Tout ceci est ce que Google annonce, sans test indépendant. C'est réservé aux utilisateurs connectés, adultes, dans les pays où le mode IA existe. Si c'est ton cas, essaie avec une de tes photos, avec une seule modification précise à la fois, et regarde si le résultat est fidèle.\n\nTroisième sujet, plutôt pour les développeurs : GitHub présente gh secure, une extension gratuite créée par son équipe de sécurité. Elle contrôle les réglages de sécurité d'un dépôt public de code, c'est-à-dire le dossier en ligne qui contient le code d'un projet, et propose d'activer ceux qui manquent. Cinq points sont couverts : la protection de la branche principale, le signalement privé de vulnérabilités, la détection de mots de passe oubliés dans le code, les alertes de dépendances et l'analyse du code. Il faut être administrateur du dépôt, et l'outil ne change jamais le code, seulement les réglages. Si tu n'as pas de dépôt public, rien à faire.\n\nLes détails et la vérification sont dans les brèves, sur le site de Poids et Mesures. Bonne journée."
+  },
+  {
+   "id": "breve-cnil-paname",
+   "format": "breve",
+   "titre": "PANAME : tester si une IA mémorise des données personnelles",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-09-cnil-paname-fuite-donnees-modeles"
+    }
+   ],
+   "texte": "La CNIL, Inria, le PEReN et l'ANSSI publient PANAME, un outil libre pour tester si une intelligence artificielle recrache des données personnelles vues pendant son entraînement. C'est la première version, publiée le huit décembre. L'outil automatise les techniques d'attaque connues et produit un rapport de risque. La CNIL prévient elle-même : un test négatif ne prouve pas qu'il n'y a pas de fuite. Si tu utilises un chatbot, rien à faire. Retiens que ce genre de vérification existe, et que si tu développes ou achètes un modèle, tu peux demander si cet audit a été fait."
+  },
+  {
+   "id": "breve-nano-banana-search",
+   "format": "breve",
+   "titre": "Google Search crée et retouche des images",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-09-google-nano-banana-3-search"
+    }
+   ],
+   "texte": "Google annonce que Nano Banana trois arrive dans Google Search. Tu peux demander une image, ou envoyer une de tes photos pour la modifier, depuis le mode IA ou avec Google Lens. Selon Google : des modifications plus précises, des personnages cohérents d'une image à l'autre, et des fonds transparents. Aucun test indépendant n'a été lu. C'est réservé aux utilisateurs connectés, adultes, là où le mode IA existe. Si tu veux essayer, demande une seule modification précise à la fois et regarde si le résultat est fidèle à ta photo."
+  },
+  {
+   "id": "breve-github-gh-secure",
+   "format": "breve",
+   "titre": "GitHub : gh secure",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-09-github-gh-secure"
+    }
+   ],
+   "texte": "GitHub présente gh secure, une extension gratuite qui contrôle cinq réglages de sécurité d'un dépôt public et propose d'activer ceux qui manquent. Elle ne modifie jamais le code, seulement les réglages, et il faut être administrateur du dépôt. Limites annoncées par GitHub : une clé déjà publiée doit être révoquée, pas seulement supprimée du dernier envoi. L'outil n'a pas été testé ici. Si tu as un dépôt public, regarde d'abord ce qui changerait avant d'appliquer quoi que ce soit."
+  },
+  {
+   "id": "titres-2026-12-09",
+   "format": "titres",
+   "titre": "Les titres du neuf décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-09-cnil-paname-fuite-donnees-modeles"
+    },
+    {
+     "type": "breve",
+     "slug": "2026-12-09-github-gh-secure"
+    },
+    {
+     "type": "breve",
+     "slug": "2026-12-09-google-nano-banana-3-search"
+    }
+   ],
+   "texte": "Les titres du jour. La CNIL publie PANAME, un outil libre pour tester si une intelligence artificielle mémorise des données personnelles. Google Search crée et retouche maintenant des images avec Nano Banana trois. Et GitHub propose gh secure pour activer cinq protections d'un dépôt public. Tous les détails sont dans les brèves sur le site."
+  },
+  {
+   "id": "mot-pese-memorisation",
+   "format": "bases",
+   "titre": "Le mot pesé : mémorisation",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-09-cnil-paname-fuite-donnees-modeles"
+    }
+   ],
+   "texte": "Le mot pesé du jour : la mémorisation. Quand une intelligence artificielle s'entraîne, elle est censée apprendre des règles générales. Mais il arrive qu'elle retienne presque mot pour mot des éléments précis, comme un nom ou une adresse. C'est la mémorisation. Elle se teste, comme le montre l'outil de la CNIL. Retiens ceci : un test qui ne trouve rien ne prouve pas qu'il n'y a rien. Alors, évite de confier à une IA des informations que tu ne voudrais pas voir ressortir ailleurs."
+  }
+ ]
+}
