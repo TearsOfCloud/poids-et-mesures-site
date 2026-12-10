@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-10",
+  "heure": "08:30",
+  "rubrique": "regles",
+  "titre": "PANAME : un outil libre pour tester si une IA a mémorisé des données personnelles",
+  "resume": "La CNIL, Inria, le PEReN et l'ANSSI publient la première version de PANAME, une bibliothèque en source ouverte qui teste si un modèle d'IA peut recracher des données personnelles de son entraînement.",
+  "en_clair": [
+    "Le 8 décembre 2026, la CNIL (qui veille sur les données personnelles), Inria, le PEReN et l'ANSSI publient PANAME, annoncé comme un outil standardisé pour auditer le risque de « mémorisation ». Le problème : un modèle d'IA entraîné sur beaucoup de données peut retenir des exemples précis au lieu de seulement apprendre des règles générales, et risque alors de redonner des informations personnelles.",
+    "Selon la CNIL, tester cela était jusqu'ici dispersé et coûteux, surtout pour les petites entreprises. PANAME découpe l'audit en cinq étapes (connexion au modèle, jeux de données, méthode d'extraction, calcul des risques, rapport) et fonctionne avec des modèles hébergés chez soi ou accessibles par API. Il a été essayé par une trentaine d'industriels volontaires avant cette mise à disposition.",
+    "Le contexte juridique, selon la CNIL : le Comité européen de la protection des données a indiqué en décembre 2024 qu'un modèle entraîné sur des données personnelles ne peut pas être présumé anonyme, et que son concepteur doit le démontrer, le plus souvent avec des tests d'extraction. Limite rappelée par les partenaires : un test négatif ne prouve pas l'absence de toute fuite."
+  ],
+  "pour_toi": "Rien à faire de ton côté : l'outil s'adresse aux chercheurs, entreprises et régulateurs. Ce qu'il faut retenir : une IA peut parfois restituer des données apprises, et il existe désormais un test commun pour le vérifier. Les développeurs trouveront le dépôt du code via la page de la CNIL (je ne l'ai pas ouvert).",
+  "termes": [
+    {
+      "mot": "Mémorisation",
+      "def": "Quand un modèle retient des exemples précis de son entraînement et peut les restituer, au lieu de ne garder que des règles générales."
+    },
+    {
+      "mot": "Source ouverte",
+      "def": "Un code publié que chacun peut lire, utiliser et améliorer."
+    },
+    {
+      "mot": "Audit",
+      "def": "Un contrôle méthodique pour vérifier qu'un système respecte des exigences."
+    },
+    {
+      "mot": "Anonyme",
+      "def": "Qui ne permet plus de retrouver une personne, même avec des moyens raisonnables."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "CNIL — PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d'IA",
+      "url": "https://www.cnil.fr/fr/paname",
+      "date": "2026-12-08",
+      "consulte": "2026-12-10",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
