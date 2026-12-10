@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-10",
+ "segments": [
+  {
+   "id": "journal-2026-12-10",
+   "format": "journal",
+   "titre": "Le journal du dix décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-10-openai-eau-electricite-requete"
+    }
+   ],
+   "texte": "Bonjour, c'est le journal de Poids et Mesures pour le dix décembre. Un seul sujet aujourd'hui, une question que tout le monde se pose : combien d'eau et d'électricité coûte une question posée à ChatGPT ?\n\nLe neuf décembre, OpenAI publie une étude sur ce qu'il faut d'eau et d'électricité pour répondre à une requête dans ChatGPT ou dans Codex, son outil d'aide à la programmation. La mesure porte sur le mois de juillet deux mille vingt-six. Selon OpenAI, les estimations qui circulaient allaient de la bouteille d'eau par e-mail aux cinq gouttes par requête annoncées par d'autres entreprises, parce que chaque étude ne compte pas la même chose.\n\nVoici les chiffres d'OpenAI pour une requête typique, c'est-à-dire la médiane : la moitié des requêtes consomment moins, l'autre moitié plus. Zéro virgule trente-trois wattheure d'électricité, soit environ quinze secondes de télévision selon OpenAI, et zéro virgule zéro zéro deux millilitre d'eau consommée dans le centre de données. En moyenne, c'est plus : deux virgule neuf wattheures et zéro virgule quatre-vingt-dix-sept millilitre, parce qu'une petite part de longues tâches très lourdes tire la moyenne vers le haut. Et si on ajoute l'eau consommée pour produire l'électricité, aux États-Unis seulement, la médiane monte à zéro virgule quatre-vingt-onze millilitre et la moyenne à onze millilitres.\n\nAttention : ce sont des chiffres publiés par OpenAI sur lui-même, pas une mesure d'un tiers. Ils portent sur un peu plus d'un quart de ses capacités, sur un seul mois, et ils excluent l'entraînement des modèles, la construction des centres de données et la fabrication des puces. OpenAI le reconnaît, et précise que l'étude ne dit rien de l'effet d'un centre précis sur l'eau ou le réseau électrique d'une commune.\n\nCe que ça change pour toi : rien dans ton usage, pour une question simple la consommation annoncée est faible. Le bon réflexe, c'est que quand tu vois un chiffre du genre une requête égale tant de litres, tu te demandes s'il compte l'eau du centre seulement ou aussi celle de la production d'électricité, et de quel type de requête on parle.\n\nLa brève complète est sur le site de Poids et Mesures. Bonne journée."
+  },
+  {
+   "id": "breve-openai-eau-electricite",
+   "format": "breve",
+   "titre": "Eau et électricité d'une requête ChatGPT",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-10-openai-eau-electricite-requete"
+    }
+   ],
+   "texte": "OpenAI publie ce que consomme une requête ChatGPT ou Codex, mesuré en juillet deux mille vingt-six. Pour une requête typique, la médiane : zéro virgule trente-trois wattheure d'électricité, environ quinze secondes de télévision selon OpenAI, et zéro virgule zéro zéro deux millilitre d'eau dans le centre de données. En moyenne c'est plus, parce que quelques longues tâches très lourdes tirent la moyenne vers le haut. Ces chiffres viennent d'OpenAI sur lui-même : un seul mois, un peu plus d'un quart de ses capacités, et sans l'entraînement des modèles ni la fabrication des puces. Le réflexe : quand tu vois un chiffre d'eau par requête, demande-toi ce qu'il compte exactement."
+  },
+  {
+   "id": "titres-2026-12-10",
+   "format": "titres",
+   "titre": "Les titres du dix décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-10-openai-eau-electricite-requete"
+    }
+   ],
+   "texte": "Les titres du jour. OpenAI chiffre ce que coûte une requête ChatGPT en eau et en électricité, avec des mesures qui viennent de l'entreprise elle-même. Tous les détails sont dans la brève sur le site."
+  },
+  {
+   "id": "mot-pese-mediane",
+   "format": "bases",
+   "titre": "Le mot pesé : médiane",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-10-openai-eau-electricite-requete"
+    }
+   ],
+   "texte": "Le mot pesé du jour : la médiane. La médiane, c'est la valeur du milieu : la moitié des cas se situe en dessous, l'autre moitié au-dessus. Elle est très différente de la moyenne quand quelques cas sont énormes. C'est exactement ce que montre l'étude d'OpenAI : la requête typique consomme peu, mais une petite part de longues tâches très lourdes tire la moyenne vers le haut. Retiens ceci : quand on te donne un chiffre, demande si c'est une médiane ou une moyenne. Les deux ne racontent pas la même histoire."
+  }
+ ]
+}
