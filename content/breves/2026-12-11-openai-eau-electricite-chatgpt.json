@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-11",
+  "heure": "08:20",
+  "rubrique": "entreprises",
+  "titre": "OpenAI chiffre l'eau et l'électricité d'une requête ChatGPT : 0,33 Wh en médiane, 2,9 Wh en moyenne",
+  "resume": "OpenAI publie sa propre étude : une requête typique consomme 0,33 wattheure, mais la moyenne est près de neuf fois plus haute, tirée par quelques gros calculs.",
+  "en_clair": [
+    "Le 9 décembre, OpenAI publie une étude sur l'électricité, l'eau et les émissions de CO₂ nécessaires pour répondre à une requête dans ChatGPT et dans Codex (son outil de programmation), à partir de vraies requêtes de juillet 2026. Pour chaque mesure, l'entreprise donne trois chiffres : la médiane (la requête « typique » : la moitié consomme moins, la moitié plus), la moyenne, et le 90e centile (le seuil en dessous duquel se trouvent 9 requêtes sur 10).",
+    "Électricité : 0,33 Wh en médiane, 2,9 Wh en moyenne, 2,7 Wh au 90e centile. OpenAI compare 0,33 Wh à environ 15 secondes de télévision. L'écart entre médiane et moyenne vient d'une petite part de tâches très lourdes, par exemple demander à Codex de choisir un candidat-médicament à partir de données de laboratoire. Eau consommée dans le centre de données : 0,002 mL en médiane (une goutte de la taille d'une graine de sésame), 0,97 mL en moyenne. À cela s'ajoute l'eau consommée pour produire l'électricité, calculée pour les sites américains seulement : 0,91 mL en médiane, 11 mL en moyenne. Émissions : 0,15 g de CO₂ équivalent en médiane, 1,5 g en moyenne (États-Unis uniquement).",
+    "Ce sont des chiffres d'OpenAI sur ses propres centres, pas une mesure indépendante. OpenAI reconnaît les limites : l'échantillon couvre un peu plus d'un quart de sa capacité de calcul de réponse, un seul mois est étudié, et l'entraînement des modèles, le trafic via l'API, la construction des centres et la fabrication des puces sont exclus. L'étude mesure des requêtes, pas l'effet d'un centre sur l'eau ou le réseau électrique d'une commune. OpenAI indique aussi que, de mars à juillet, l'électricité moyenne par requête a baissé de 27 % et l'eau moyenne au centre de données de 49 %, tout en précisant que l'usage total peut quand même augmenter."
+  ],
+  "pour_toi": "Rien à changer à tes habitudes pour une question simple : selon OpenAI, la requête typique est très légère. Le réflexe à retenir : ce sont les très longues tâches (code, analyse de gros fichiers) qui pèsent, et un chiffre « par requête » ne dit rien de l'ensemble. Quand tu lis un chiffre d'empreinte de l'IA, regarde ce qui est compté (eau directe seulement ou aussi celle de l'électricité) et si c'est la médiane ou la moyenne.",
+  "termes": [
+    {
+      "mot": "Wattheure (Wh)",
+      "def": "Une unité d'énergie : une ampoule de 10 watts allumée une heure consomme 10 Wh."
+    },
+    {
+      "mot": "Médiane",
+      "def": "La valeur du milieu : la moitié des requêtes consomme moins, l'autre moitié plus."
+    },
+    {
+      "mot": "90e centile",
+      "def": "Le niveau sous lequel se trouvent 90 % des requêtes ; les 10 % les plus gourmandes sont au-dessus."
+    },
+    {
+      "mot": "CO₂ équivalent",
+      "def": "Une mesure qui ramène différents gaz à effet de serre à l'effet du dioxyde de carbone."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "OpenAI — How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "date": "2026-12-09",
+      "consulte": "2026-12-11",
+      "type": "primaire"
+    },
+    {
+      "nom": "Le Monde — IA : OpenAI livre des chiffres sur l'empreinte environnementale de ChatGPT",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html",
+      "date": "2026-12-10",
+      "consulte": "2026-12-11",
+      "type": "presse"
+    }
+  ],
+  "revue": "humaine"
+}

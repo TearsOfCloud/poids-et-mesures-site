@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-11",
+  "heure": "08:20",
+  "rubrique": "outils",
+  "titre": "Google : le SynthID Detector vérifie aussi les « Content Credentials » d'une image, d'une vidéo ou d'un son",
+  "resume": "L'outil de Google cherche désormais deux types de marques d'origine dans un fichier : son filigrane invisible SynthID et les Content Credentials (C2PA).",
+  "en_clair": [
+    "Le 10 décembre, Google annonce une mise à jour de son SynthID Detector, un outil qui regarde si un contenu envoyé porte une marque d'origine IA. Il vérifie désormais les images, vidéos et sons à la recherche des Content Credentials (norme C2PA), en plus des filigranes invisibles SynthID.",
+    "Deux mécanismes différents sont donc réunis : le filigrane est caché dans le contenu lui-même, tandis que les Content Credentials sont une étiquette d'origine attachée au fichier. Google indique que l'outil détecte les filigranes SynthID de Google et de partenaires : OpenAI, NVIDIA, Kakao, Apple, et HeyGen, nouveau partenaire. Côté entreprises, Google Cloud rend aussi disponible pour tous (disponibilité générale) l'API Verify AI pour les images, qui regroupe Content Credentials et détection d'images IA plus large.",
+    "Le billet de Google est court : il ne donne ni taux de détection ni test indépendant, et ne dit pas comment accéder à l'outil. Déduction de notre part, non écrite par Google : une marque absente ne prouve pas qu'un contenu est réel, car elle peut ne jamais avoir été posée ou avoir été retirée."
+  ],
+  "pour_toi": "Si tu doutes de l'origine d'une image ou d'une vidéo, un détecteur de ce type donne un indice de plus, jamais une preuve. Retiens : résultat positif = marque trouvée, résultat négatif = on ne sait pas. Recoupe toujours avec la source d'origine du contenu.",
+  "termes": [
+    {
+      "mot": "Filigrane (watermark)",
+      "def": "Une marque cachée dans un contenu, invisible à l'œil, qui permet de retrouver qu'il vient d'un outil précis."
+    },
+    {
+      "mot": "Content Credentials (C2PA)",
+      "def": "Une étiquette numérique attachée à un fichier qui indique d'où il vient et comment il a été fabriqué ou modifié."
+    },
+    {
+      "mot": "API",
+      "def": "Un point d'accès permettant à un logiciel d'utiliser un service d'un autre logiciel automatiquement."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google — New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "date": "2026-12-10",
+      "consulte": "2026-12-11",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
