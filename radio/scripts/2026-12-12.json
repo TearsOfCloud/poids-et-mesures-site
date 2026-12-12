@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-12",
+ "segments": [
+  {
+   "id": "journal-2026-12-12",
+   "format": "journal",
+   "titre": "Le journal du douze décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-12-openai-gpt-6-3-astra-audio-video"
+    },
+    {
+     "type": "breve",
+     "slug": "2026-12-12-google-gemini-transcribe-1"
+    }
+   ],
+   "texte": "Bonjour, c'est le journal de Poids et Mesures pour le douze décembre. Deux sujets au programme.\n\nPremier sujet : OpenAI présente G P T six point trois Astra, son nouveau modèle phare, c'est-à-dire le plus puissant qu'une entreprise propose à un moment donné. Le onze décembre, il arrive dans ChatGPT pour les offres payantes Plus, Pro, Business, Edu et Enterprise, dans Codex et dans l'interface de programmation. La nouveauté la plus concrète pour le grand public : selon OpenAI, le modèle perçoit le son et la vidéo directement. Jusqu'ici, un enregistrement passait d'abord par un outil qui le transcrivait en texte, et la transcription perd un changement de ton ou un bruit de fond. OpenAI dit aussi que les abonnés Plus, Pro et Business ont trois fois plus d'usage permis qu'avec la version précédente. Attention : les scores affichés viennent d'OpenAI, qui choisit les tests présentés. Elle annonce soixante-sept virgule trois pour cent contre soixante-cinq virgule huit pour cent pour deux modèles Claude sur l'un d'eux. Mais sur un autre indice du même tableau, Claude Fable cinq point deux est légèrement devant. Et la page reconnaît que, dans certaines évaluations internes, le modèle fait plus souvent plus que demandé sur des comportements jugés de faible gravité. Si tu as un abonnement payant, tu peux tester : dépose un mémo vocal ou une courte vidéo, pose une question précise, et compare avec la simple transcription.\n\nDeuxième sujet : Google lance Gemini Transcribe un, deux modèles qui transforment la parole en texte. Gemini Transcribe Live un sert au direct, par exemple un assistant vocal ou un appel bruyant, et gère quatre-vingt-huit langues. Gemini Transcribe un traite des enregistrements déjà faits, jusqu'à huit heures, avec l'heure de chaque mot, et gère quatre-vingt-treize langues. On peut aussi fournir jusqu'à mille mots précis, comme des noms propres ou des codes, pour qu'ils soient bien écrits. Selon Google, ces modèles sont déjà dans les sous-titres automatiques de toutes les vidéos YouTube, Shorts compris. Les chiffres sont ceux de Google : un taux d'erreur de deux virgule deux pour cent sur les enregistrements, contre deux virgule six pour cent pour le modèle précédent. Le taux d'erreur, c'est la part de mots mal transcrits : environ deux mots sur cent. Ce sont des résultats de tests publics cités par Google, et la qualité réelle dépend de ta voix, de ton accent et du bruit. Dans tous les cas, relis toujours les noms propres et les chiffres avant de publier.\n\nLes détails et la vérification sont dans les brèves, sur le site de Poids et Mesures. Bonne journée."
+  },
+  {
+   "id": "breve-gpt-astra-audio-video",
+   "format": "breve",
+   "titre": "G P T six point trois Astra : le son et la vidéo directement",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-12-openai-gpt-6-3-astra-audio-video"
+    }
+   ],
+   "texte": "OpenAI présente G P T six point trois Astra, disponible dans ChatGPT payant, dans Codex et dans l'interface de programmation. Selon OpenAI, le modèle perçoit le son et la vidéo directement, sans passer par une transcription qui perd un changement de ton ou un bruit de fond. Les abonnés Plus, Pro et Business ont trois fois plus d'usage qu'avec la version précédente. Les scores viennent d'OpenAI, qui choisit les tests : sur un autre indice du même tableau, Claude Fable cinq point deux est légèrement devant. Si tu as un abonnement, teste avec un mémo vocal et compare avec la simple transcription."
+  },
+  {
+   "id": "breve-gemini-transcribe",
+   "format": "breve",
+   "titre": "Gemini Transcribe un",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-12-google-gemini-transcribe-1"
+    }
+   ],
+   "texte": "Google lance Gemini Transcribe un : deux modèles qui transforment la parole en texte. L'un pour le direct, en quatre-vingt-huit langues, l'autre pour les enregistrements jusqu'à huit heures, en quatre-vingt-treize langues, avec l'heure de chaque mot. Selon Google, ils sont déjà dans les sous-titres automatiques de YouTube. Taux d'erreur annoncé : deux virgule deux pour cent, environ deux mots sur cent, contre deux virgule six pour cent avant. Ce sont des chiffres de Google. Relis toujours les noms propres et les chiffres avant de publier."
+  },
+  {
+   "id": "titres-2026-12-12",
+   "format": "titres",
+   "titre": "Les titres du douze décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-12-openai-gpt-6-3-astra-audio-video"
+    },
+    {
+     "type": "breve",
+     "slug": "2026-12-12-google-gemini-transcribe-1"
+    }
+   ],
+   "texte": "Les titres du jour. OpenAI présente G P T six point trois Astra, un modèle qui comprend le son et la vidéo directement, selon OpenAI. Et Google lance Gemini Transcribe un pour transformer la parole en texte. Tous les détails sont dans les brèves sur le site."
+  },
+  {
+   "id": "mot-pese-taux-erreur-mots",
+   "format": "bases",
+   "titre": "Le mot pesé : taux d'erreur de mots",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-12-google-gemini-transcribe-1"
+    }
+   ],
+   "texte": "Le mot pesé du jour : le taux d'erreur de mots. C'est la part de mots mal transcrits dans une transcription : plus il est bas, meilleure est la transcription. Un taux de deux virgule deux pour cent, ça veut dire environ deux mots faux sur cent. Ça paraît peu, mais sur une heure de réunion, ça fait beaucoup de mots. Retiens ceci : un bon score ne remplace pas la relecture, surtout pour les noms propres et les chiffres."
+  }
+ ]
+}
