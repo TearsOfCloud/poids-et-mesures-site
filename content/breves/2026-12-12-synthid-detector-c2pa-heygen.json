@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-12",
+  "heure": "07:50",
+  "rubrique": "outils",
+  "titre": "Le détecteur SynthID de Google lit aussi les « Content Credentials » C2PA",
+  "resume": "Google annonce que SynthID Detector vérifie maintenant les marques C2PA en plus de son filigrane invisible, et qu'une API de vérification d'images passe en disponibilité générale. L'annonce est courte et ne chiffre pas la fiabilité.",
+  "en_clair": [
+    "Le 10 décembre, Google a annoncé que son SynthID Detector, qui analyse une image, une vidéo ou un son envoyé, cherche désormais deux choses : le filigrane invisible SynthID, posé par Google et par des partenaires (Google cite OpenAI, NVIDIA, Kakao, Apple et un nouveau partenaire, HeyGen), et les « Content Credentials » C2PA, des informations attachées au fichier qui indiquent d'où il vient et comment il a été fabriqué ou modifié.",
+    "Google Cloud annonce aussi que son API Verify AI, qui réunit les Content Credentials C2PA et une détection d'images générées par IA plus large, est généralement disponible pour les images, c'est-à-dire ouverte à tous les clients et plus seulement en test.",
+    "Ce que l'annonce ne dit pas : à quel point la détection est fiable, ni ce qui se passe quand un fichier n'a ni filigrane ni Content Credentials. Ces marques peuvent aussi être perdues, par exemple si une image est recompressée ou capturée en capture d'écran. Un résultat vide ne prouve donc pas qu'un contenu est authentique."
+  ],
+  "pour_toi": "Un doute sur une image ou une vidéo ? Passe-la au détecteur, mais prends un résultat positif comme un indice, jamais comme un verdict. Dans tous les cas, cherche aussi la source d'origine du contenu (qui l'a publié en premier, et quand).",
+  "termes": [
+    {
+      "mot": "Filigrane invisible",
+      "def": "Un motif glissé dans l'image ou le son, invisible à l'œil et à l'oreille, qu'un outil peut retrouver."
+    },
+    {
+      "mot": "C2PA / Content Credentials",
+      "def": "Un standard qui attache au fichier des informations sur son origine et ses modifications, un peu comme une étiquette."
+    },
+    {
+      "mot": "Disponibilité générale",
+      "def": "Le service n'est plus en test : il est ouvert à tous ses clients."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google (blog IA) — New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "date": "2026-12-10",
+      "consulte": "2026-12-12",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
