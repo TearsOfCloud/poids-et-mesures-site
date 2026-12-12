@@ -1,0 +1,10 @@
+# Carrousel 4:5, 8 slides (analyse, pas une copie du Reel)
+
+1. **Titre : ChatGPT écoute le son, pas seulement le texte** Corps : OpenAI a présenté GPT-6.3 Astra le 11 décembre 2026. Ce qui change pour l'audio et la vidéo, selon sa page.
+2. **Titre : Avant : passer par un texte** Corps : Selon OpenAI, ses modèles s'appuyaient sur des outils : transcrire la parole, extraire des images fixes d'une vidéo.
+3. **Titre : Ce que la transcription perd** Corps : Un texte écrit ne dit pas si la voix est agacée ou ironique, ni ce qui s'entend derrière. Un client cité par OpenAI (LiveKit) parle de voix qui se chevauchent, de longs silences, de bruits de fond.
+4. **Titre : Maintenant : le son direct** Corps : Le son est traité comme le texte et les images, dit OpenAI. Elle annonce que le modèle relève les changements de ton, les bruits de fond, des mouvements trop fins pour des images fixes.
+5. **Titre : Comment l'utiliser** Corps : D'après OpenAI : déposer un audio ou une vidéo dans ChatGPT et poser une question. Annoncé pour Plus, Pro, Business, Édu et Entreprise, déploiement en cours. La page ne parle pas de l'offre gratuite.
+6. **Titre : L'exemple d'OpenAI** Corps : Vidéo de tennis générée par IA, une seule caméra : en écoutant chaque coup de raquette et en suivant la balle, le modèle aurait reconstitué sa trajectoire en 3D. Exemple choisi par OpenAI, pas un test indépendant.
+7. **Titre : Annoncé, pas vérifié** Corps : Chiffre cité : 204 clips sur 215 jugés comme les humains, 30 sur 30 pour des clips compressés façon téléphone. C'est un test de prononciation en anglais fait par un client (Fin). La page ne dit rien du français ni d'une réunion réelle.
+8. **Titre : À tester, avec prudence** Corps : Notre idée, pas un résultat : 20 s de ta voix sur deux tons, demande le ton et les secondes, puis réécoute pour vérifier. Pas d'enregistrement d'un tiers sans son accord. La page précise qu'OpenAI examine des transcriptions et des images des fichiers envoyés pour des risques de sécurité. Source : OpenAI, 11/12/2026.
