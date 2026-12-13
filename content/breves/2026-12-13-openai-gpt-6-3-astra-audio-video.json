@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-13",
+  "heure": "08:10",
+  "rubrique": "outils",
+  "titre": "GPT-6.3 Astra : ChatGPT peut maintenant écouter une vidéo ou un son, pas seulement le lire",
+  "resume": "OpenAI lance GPT-6.3 Astra dans ChatGPT et Codex. Nouveauté principale : le modèle traite directement le son et la vidéo, sans passer par une transcription.",
+  "en_clair": [
+    "Le 11 décembre 2026, OpenAI présente GPT-6.3 Astra, son nouveau modèle phare. Il est déployé dès maintenant dans ChatGPT et Codex pour les offres Plus, Pro, Business, Edu et Enterprise, et dans l'API sous le nom gpt-6.3-astra. Les prix de l'API ne changent pas par rapport à GPT-6.2 Astra : 8 $ le million de jetons en entrée et 40 $ en sortie.",
+    "Ce qui change le plus pour un utilisateur : jusqu'ici, pour analyser un enregistrement, les modèles d'OpenAI passaient par des outils (transcrire la parole, extraire des images fixes). Astra, lui, traite le son directement, comme il traite du texte ou des images. OpenAI explique que cela lui permet de repérer le ton d'une voix, des bruits de fond ou des mouvements trop fins pour être vus sur des images isolées. Il suffit de glisser une vidéo ou un enregistrement dans ChatGPT et de poser une question.",
+    "Ce qui est annoncé : OpenAI affirme qu'Astra dépasse ses concurrents sur plusieurs tests, par exemple 67,3 % contre 65,8 % (Claude Opus 5.5) sur Terminal-Bench 4.1, un test de programmation en ligne de commande. Ces chiffres sont ceux d'OpenAI, présentés dans sa propre annonce : je n'ai pas lu de mesure indépendante. OpenAI note aussi lui-même que le modèle va parfois plus loin que ce qu'on lui demande, dans des cas de faible gravité."
+  ],
+  "pour_toi": "Si tu as un abonnement ChatGPT payant, essaie avec un vrai cas : glisse l'enregistrement d'une réunion ou d'un message vocal et demande « qui a dit quoi, et sur quel ton ? ». Compare avec une transcription classique pour voir si le son apporte vraiment quelque chose. Sans abonnement payant, rien à faire pour l'instant : la fonction n'est annoncée que pour les offres payantes.",
+  "termes": [
+    {
+      "mot": "Modèle",
+      "def": "Le programme d'IA qui produit les réponses, par exemple GPT-6.3 Astra pour ChatGPT."
+    },
+    {
+      "mot": "API",
+      "def": "Une porte d'entrée qui permet à d'autres logiciels d'utiliser le modèle directement."
+    },
+    {
+      "mot": "Jeton",
+      "def": "Un petit morceau de texte (environ un mot ou moins) ; c'est l'unité avec laquelle l'IA compte et facture son travail."
+    },
+    {
+      "mot": "Benchmark",
+      "def": "Un test standardisé qui sert à comparer des modèles ; les résultats dépendent de qui l'exécute."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "OpenAI — Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-11",
+      "consulte": "2026-12-13",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}

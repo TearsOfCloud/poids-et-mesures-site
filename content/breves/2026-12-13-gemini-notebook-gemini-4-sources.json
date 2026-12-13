@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-13",
+  "heure": "08:20",
+  "rubrique": "outils",
+  "titre": "Gemini Notebook passe à Gemini 4 : Google annonce 93 % d'erreurs inventées en moins",
+  "resume": "Google met à jour Gemini Notebook avec Gemini 4 et annonce moins d'erreurs inventées, de meilleures citations, et un réglage pour couper la recherche web.",
+  "en_clair": [
+    "Gemini Notebook (l'outil de Google qui répond à tes questions à partir de documents que tu lui donnes) utilise désormais les modèles Gemini 4. Les améliorations sont réservées aux abonnés Google AI, sauf le nouveau réglage pour désactiver la recherche web, ouvert à tous.",
+    "Ce que Google annonce : sur NotebookBench, un test que Google désigne comme son évaluation interne, les erreurs inventées par l'IA (les « hallucinations ») baisseraient de 93 % par rapport à Gemini 3. Les réponses de Gemini 4 seraient préférées près de 9 fois sur 10, et les citations plus fréquentes de 21 %. Les réponses seraient aussi plus rapides : 13 % pour les questions simples, plus de 33 % pour les questions complexes. Un carnet peut contenir jusqu'à 600 sources.",
+    "Ce qui n'est pas mesuré par un tiers : ces chiffres viennent du billet de Google, pas d'un test indépendant. Un pourcentage de baisse ne dit pas non plus combien d'erreurs il reste. Le réglage le plus concret est ailleurs : tu peux couper la recherche web pour que le chat réponde uniquement à partir de tes fichiers."
+  ],
+  "pour_toi": "Dans un carnet, désactive la recherche web quand tu veux une réponse qui ne s'appuie que sur tes documents. Et même avec les citations, ouvre la source citée pour vérifier les chiffres importants avant de les reprendre.",
+  "termes": [
+    {
+      "mot": "Hallucination",
+      "def": "Quand une IA affirme avec assurance quelque chose de faux ou d'inventé."
+    },
+    {
+      "mot": "Source",
+      "def": "Un document que tu donnes à l'outil (PDF, page web, texte) et sur lequel il doit s'appuyer."
+    },
+    {
+      "mot": "Benchmark",
+      "def": "Un test standardisé qui sert à comparer des modèles ou des versions."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google — Gemini Notebook : meilleure qualité et vitesse avec Gemini 4",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+      "date": "2026-12-09",
+      "consulte": "2026-12-13",
+      "type": "primaire"
+    },
+    {
+      "nom": "Ars Technica — Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "date": "2026-12-10",
+      "consulte": "2026-12-13",
+      "type": "presse"
+    }
+  ],
+  "revue": "humaine"
+}
