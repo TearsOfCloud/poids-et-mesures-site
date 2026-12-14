@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-14",
+  "segments": [
+    {
+      "id": "journal-2026-12-14",
+      "format": "journal",
+      "titre": "Le journal du quatorze décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-14-aws-claude-managed-agents-bedrock"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-14-deepmind-canos-reseau-electrique"
+        }
+      ],
+      "texte": "Bonjour, c'est le journal de Poids et Mesures pour le quatorze décembre. Deux sujets au programme : un service pour faire tourner des agents, et une I A pour désengorger le réseau électrique.\n\nPremier sujet. Amazon Web Services propose Claude Managed Agents sur Bedrock, en préversion, c'est-à-dire en phase de test ouverte avant le lancement officiel. D'abord, un agent, c'est quoi ? C'est un modèle d'I A qui avance sur une tâche par étapes. Il demande à lancer une commande, lit un fichier, reçoit le résultat, puis décide de la suite. Le modèle ne garde aucune mémoire entre deux appels : l'application doit lui renvoyer tout l'historique à chaque fois. Ce cycle s'appelle la boucle de l'agent. Selon AWS, chaque équipe réécrit à peu près le même code pour la faire tourner. AWS en fait donc un service géré : il garde l'historique de chaque session et laisse l'équipe interrompre ou orienter l'agent en route. Ce sont les mots d'AWS, pas un test indépendant, et l'article ne donne ni mesure de fiabilité ni tarif. Un conseil de l'article : ne donne à l'agent que les fichiers, les accès réseau et les identifiants dont il a besoin pour sa tâche. Si tu ne développes pas, rien à faire de ton côté.\n\nDeuxième sujet. Un réseau électrique peut avoir assez de puissance pour couvrir la demande, et pourtant se retrouver bloqué : chaque ligne ne supporte qu'une quantité limitée de courant, au-delà de laquelle elle chauffe. C'est la congestion. Les opérateurs la règlent surtout en baissant la production d'un côté du goulot et en la montant de l'autre, ce qui coûte cher. Il existe des méthodes sans ce surcoût, comme orienter le courant avec des transformateurs déphaseurs, ou ouvrir et fermer des interrupteurs dans les postes. Mais les calculs sont trop lents pour l'exploitation au quotidien. Google DeepMind présente deux modèles d'I A qui prédisent ces réglages en quelques millisecondes. Selon DeepMind, ils réduisent les surcharges de lignes en simulation, autant qu'un optimiseur classique pour le premier, mais beaucoup plus vite. Le point important : ces tests sont faits sur des réseaux synthétiques, pas sur un vrai réseau. En simulation, ce n'est pas encore en service.\n\nVoilà pour le journal. À demain."
+    },
+    {
+      "id": "breve-aws-claude-managed-agents",
+      "format": "breve",
+      "titre": "Des agents Claude gérés par AWS, en préversion",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-14-aws-claude-managed-agents-bedrock"
+        }
+      ],
+      "texte": "Amazon Web Services propose Claude Managed Agents sur Bedrock, en préversion. Un agent, c'est un modèle d'I A qui avance par étapes : il lance une commande, lit le résultat, puis décide de la suite. Comme le modèle ne garde rien en mémoire entre deux appels, l'application lui renvoie tout l'historique à chaque fois. C'est ce qu'on appelle la boucle de l'agent. AWS la propose maintenant comme service géré, qui garde l'historique et permet d'orienter l'agent en cours de route. C'est la description d'AWS, sans test indépendant ni tarif. Si tu construis un agent, ne lui donne que les accès dont il a besoin, et évite le mode qui autorise tout automatiquement quand l'action modifie des fichiers ou des données."
+    },
+    {
+      "id": "breve-deepmind-reseau-electrique",
+      "format": "breve",
+      "titre": "Une I A pour désengorger le réseau électrique",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-14-deepmind-canos-reseau-electrique"
+        }
+      ],
+      "texte": "Un réseau électrique peut manquer de capacité sans manquer de puissance : chaque ligne a une limite, et quand elle est atteinte, c'est la congestion. Google DeepMind présente deux modèles d'I A qui prédisent en quelques millisecondes comment orienter le courant ou ouvrir et fermer des interrupteurs pour réduire ces surcharges. Selon DeepMind, ils y arrivent en simulation, sur des réseaux synthétiques, aussi bien qu'un optimiseur classique pour l'un d'eux, et beaucoup plus vite. Aucun test sur un vrai réseau n'est cité. À retenir : en simulation, ce n'est pas en service. Quand tu lis un chiffre de ce genre, cherche si le test a eu lieu sur un vrai système."
+    },
+    {
+      "id": "titres-2026-12-14",
+      "format": "titres",
+      "titre": "Les titres du quatorze décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-14-aws-claude-managed-agents-bedrock"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-14-deepmind-canos-reseau-electrique"
+        }
+      ],
+      "texte": "Les titres du jour. Amazon Web Services propose en préversion un service géré pour faire tourner des agents Claude. Et Google DeepMind présente deux modèles d'I A pour désengorger les réseaux électriques, pour l'instant seulement en simulation."
+    },
+    {
+      "id": "mot-pese-preversion",
+      "format": "bases",
+      "titre": "Le mot pesé : préversion",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-14-aws-claude-managed-agents-bedrock"
+        }
+      ],
+      "texte": "Le mot pesé du jour : la préversion. C'est une phase de test ouverte avant le lancement officiel d'un service. Tu peux déjà l'essayer, mais il peut encore changer, avoir des défauts, ou voir ses conditions évoluer, tarif compris. Aujourd'hui, le service d'agents d'Amazon Web Services est en préversion. Le bon réflexe : l'essayer pour apprendre, mais ne pas bâtir dessus quelque chose d'important sans vérifier ce qui peut encore bouger."
+    }
+  ]
+}
