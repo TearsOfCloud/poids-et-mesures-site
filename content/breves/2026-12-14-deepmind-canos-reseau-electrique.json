@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-14",
+  "heure": "08:20",
+  "rubrique": "recherche",
+  "titre": "Google DeepMind teste deux modèles pour désengorger les réseaux électriques en quelques millisecondes",
+  "resume": "Les modèles CANOS-PST et CANOS-Switch réduisent les surcharges de lignes dans des simulations. Ils ne sont pas encore utilisés sur de vrais réseaux.",
+  "en_clair": [
+    "Un réseau électrique peut avoir assez de puissance pour couvrir la demande et pourtant se retrouver bloqué : chaque ligne ne supporte qu'une quantité limitée, au-delà de laquelle elle chauffe. C'est la « congestion ». Les opérateurs la règlent surtout en baissant la production d'un côté du goulot et en la montant de l'autre, ce qui coûte cher. Google DeepMind avance des chiffres : plus de 17 milliards de dollars aux États-Unis en 2025, et environ 8,9 milliards d'euros estimés en Europe en 2024.",
+    "Il existe des méthodes sans ce surcoût : orienter le courant avec des transformateurs déphaseurs, ou ouvrir et fermer des interrupteurs dans les postes électriques. Mais les calculs sont trop lents pour l'exploitation au jour le jour. DeepMind présente deux modèles d'IA qui prédisent ces réglages en millisecondes : CANOS-PST pour les transformateurs, CANOS-Switch pour les interrupteurs.",
+    "Résultats annoncés par DeepMind, en simulation sur des réseaux synthétiques inspirés de réseaux américains : CANOS-PST réduit les surcharges de 31 % (autant qu'un optimiseur classique, mais 2 à 3 ordres de grandeur plus vite) ; CANOS-Switch les réduit de 21 %, contre 10 % pour un solveur rapide approximatif et 20 % pour un optimiseur lent et précis. Aucun test sur un vrai réseau n'est cité : DeepMind précise que les modèles doivent d'abord être évalués par des experts et comparés aux opérations réelles."
+  ],
+  "pour_toi": "Rien à faire de ton côté. À retenir : une IA peut aussi servir à résoudre des problèmes de réseau très concrets, mais « en simulation » n'est pas « en service ». Quand tu lis un chiffre de ce genre, cherche si le test a eu lieu sur un vrai système.",
+  "termes": [
+    {
+      "mot": "Congestion du réseau",
+      "def": "Situation où une ligne électrique atteint sa limite de transport et ne peut plus acheminer plus de courant."
+    },
+    {
+      "mot": "Transformateur déphaseur",
+      "def": "Un équipement qui permet d'orienter plus ou moins de courant vers une ligne plutôt qu'une autre."
+    },
+    {
+      "mot": "Ordre de grandeur",
+      "def": "Un facteur de 10 : deux à trois ordres de grandeur, c'est environ 100 à 1 000 fois plus rapide."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google DeepMind — Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "date": "2026-12-11",
+      "consulte": "2026-12-14",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
