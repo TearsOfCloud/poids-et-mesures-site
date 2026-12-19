@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-19",
+  "segments": [
+    {
+      "id": "journal-2026-12-19",
+      "format": "journal",
+      "titre": "Le journal du dix-neuf décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-19-anthropic-claude-conjectures-biologie"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-19-eff-just-the-links-ia-google"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-19-openai-gpt-live-12-video"
+        }
+      ],
+      "texte": "Bonjour, c'est le journal de Poids et Mesures pour le dix-neuf décembre. Trois sujets : des pistes de recherche en biologie trouvées par une I A, une extension pour masquer les résumés I A de Google, et la voix de ChatGPT qui apprend à voir.\n\nPremier sujet. Anthropic ouvre Claude Conjectures, un catalogue en ligne de quelques centaines de conjectures en biologie. Une conjecture, c'est une hypothèse à vérifier. Selon Anthropic, elles ont été triées parmi des dizaines de milliers de pistes produites par des équipes d'agents Claude, qui ont analysé des données publiques de génomes et de structures de protéines. D'autres agents ont critiqué chaque piste, puis des scientifiques d'Anthropic ont relu les meilleures. Anthropic finance des chercheurs pour les tester, jusqu'à cent millions de dollars au total, à condition d'être rattaché à une université ou à une association à but non lucratif, et les résultats, même négatifs, doivent être rendus publics. Attention : c'est annoncé, pas confirmé. Anthropic dit elle-même que certaines pistes seront fausses et d'autres déjà connues. Une piste générée par une I A n'est pas une découverte tant qu'une expérience ne l'a pas confirmée.\n\nDeuxième sujet. L'EFF, une association américaine de défense des libertés numériques, publie une extension de navigateur gratuite, Just The Links. Elle masque les résumés générés par I A dans les résultats de Google et de Bing. Elle fonctionne sur la plupart des navigateurs, y compris sur mobile. Selon l'EFF, elle ne collecte aucune donnée, ce que nous n'avons pas vérifié. L'association précise qu'elle ne retire pas toute l'I A, seulement les résumés, que c'est une solution provisoire, et qu'elle repose sur une astuce qui peut cesser de marcher. Si ces résumés te gênent, l'extension est sur la page de l'EFF. Sinon, rien d'urgent, et la source citée mérite un clic avant de t'y fier.\n\nTroisième sujet. OpenAI présente G P T Live un point deux, le modèle qui fait fonctionner la voix de ChatGPT. Nouveauté : il peut aussi regarder en direct, via la caméra ou l'écran du téléphone, pendant que tu lui parles. Cette vidéo n'est active que si tu la lances toi-même. Le nouveau modèle devient la voix par défaut des offres payantes, et les utilisateurs gratuits reçoivent une version plus légère. OpenAI affirme faire mieux ou aussi bien que ses concurrents sur la plupart de ses tests, mais ce sont ses propres résultats. Elle reconnaît des limites : le modèle peut rater un mouvement rapide ou mal lire un petit texte. Si tu as une offre payante, essaie sur un cas concret, comme un appareil en panne, et vérifie toujours les petits caractères lus à l'écran.\n\nVoilà pour le journal. À demain."
+    },
+    {
+      "id": "breve-claude-conjectures-biologie",
+      "format": "breve",
+      "titre": "Claude Conjectures : des pistes en biologie à tester",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-19-anthropic-claude-conjectures-biologie"
+        }
+      ],
+      "texte": "Anthropic ouvre Claude Conjectures, un catalogue en ligne de quelques centaines de conjectures en biologie, c'est-à-dire des hypothèses à vérifier. Selon Anthropic, elles ont été triées parmi des dizaines de milliers de pistes produites par des équipes d'agents Claude à partir de données publiques de génomes et de protéines, puis critiquées par d'autres agents et relues par des scientifiques. Anthropic finance des chercheurs pour les tester, et les résultats, même négatifs, doivent être rendus publics. Mais c'est annoncé, pas confirmé : Anthropic prévient que certaines pistes seront fausses et d'autres déjà connues. À retenir : une piste générée par une I A n'est pas une découverte tant qu'une expérience ne l'a pas confirmée."
+    },
+    {
+      "id": "breve-eff-just-the-links",
+      "format": "breve",
+      "titre": "Just The Links : masquer les résumés I A de Google",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-19-eff-just-the-links-ia-google"
+        }
+      ],
+      "texte": "L'EFF, association américaine de défense des libertés numériques, publie une extension gratuite, Just The Links, qui masque les résumés générés par I A dans les résultats de Google et de Bing. Elle fonctionne sur la plupart des navigateurs, y compris sur mobile. Selon l'EFF, elle ne collecte aucune donnée, ce que nous n'avons pas vérifié. Elle ne retire pas toute l'I A, seulement les résumés, et repose sur une astuce qui peut cesser de marcher. Si ces résumés te gênent, installe-la depuis la page de l'EFF. Sinon, rien d'urgent : ouvre simplement la source citée avant de te fier à un résumé."
+    },
+    {
+      "id": "breve-gpt-live-video",
+      "format": "breve",
+      "titre": "La voix de ChatGPT peut voir ta caméra",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-19-openai-gpt-live-12-video"
+        }
+      ],
+      "texte": "OpenAI présente G P T Live un point deux, le modèle de la voix de ChatGPT. Nouveauté : il peut aussi regarder en direct, via la caméra ou l'écran de ton téléphone, pendant que tu lui parles. La vidéo n'est active que si tu la lances toi-même, et elle est proposée aux offres payantes. Selon OpenAI, le modèle fait mieux ou aussi bien que ses concurrents sur la plupart de ses tests, mais ce sont ses propres résultats. OpenAI reconnaît des limites : il peut rater un mouvement rapide ou mal lire un petit texte. Si tu as une offre payante, pointe la caméra sur un appareil en panne et demande ce que tu dois faire ensuite, puis vérifie les petits caractères."
+    },
+    {
+      "id": "titres-2026-12-19",
+      "format": "titres",
+      "titre": "Les titres du dix-neuf décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-19-anthropic-claude-conjectures-biologie"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-19-eff-just-the-links-ia-google"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-19-openai-gpt-live-12-video"
+        }
+      ],
+      "texte": "Les titres du jour. Anthropic publie un catalogue de pistes de recherche en biologie trouvées par Claude, à tester par des chercheurs. L'EFF publie une extension gratuite pour masquer les résumés I A de Google et de Bing. Et OpenAI donne des yeux à la voix de ChatGPT, qui peut regarder ta caméra ou ton écran, selon OpenAI."
+    },
+    {
+      "id": "mot-pese-conjecture",
+      "format": "bases",
+      "titre": "Le mot pesé : conjecture",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-19-anthropic-claude-conjectures-biologie"
+        }
+      ],
+      "texte": "Le mot pesé du jour : la conjecture. C'est une hypothèse qu'on pense vraie, mais qu'on n'a pas encore démontrée ni vérifiée par l'expérience. Anthropic publie aujourd'hui un catalogue de conjectures en biologie trouvées par Claude : ce sont des pistes à tester, pas des découvertes. Une conjecture peut se révéler juste, fausse, ou déjà connue. Le bon réflexe : quand une I A annonce avoir trouvé quelque chose, demande si une expérience l'a confirmé."
+    }
+  ]
+}
