@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-19",
+  "heure": "08:20",
+  "rubrique": "recherche",
+  "titre": "Anthropic publie des pistes de découvertes en biologie trouvées par Claude, à tester",
+  "resume": "Des agents Claude ont fouillé des données génétiques publiques. Anthropic publie quelques centaines de pistes non confirmées et finance jusqu'à 100 millions de dollars pour que des labos les testent.",
+  "en_clair": [
+    "Le 17 décembre 2026, Anthropic ouvre « Claude Conjectures », un catalogue en ligne de quelques centaines de conjectures en biologie, c'est-à-dire des hypothèses à vérifier. Elles ont été triées parmi des dizaines de milliers de pistes produites par des équipes d'agents Claude qui ont analysé des données publiques de génomes et de structures de protéines. D'autres agents ont critiqué chaque piste, puis des scientifiques d'Anthropic ont relu les meilleures.",
+    "Anthropic finance des chercheurs pour les tester : jusqu'à 100 millions de dollars au total, soit 120 000 dollars en argent et 100 000 dollars en crédits Claude par piste. Il faut être rattaché à une université ou une association à but non lucratif. Les résultats, même négatifs, doivent être rendus publics sous six mois.",
+    "Ce qui est annoncé, pas confirmé : Anthropic dit les pistes appuyées par de solides indices mais non vérifiées par des expériences. Son propre labo a des indices préliminaires pour quatre d'entre elles, dans un article pas encore relu par des pairs. Elle prévient que certaines seront fausses et d'autres déjà connues."
+  ],
+  "pour_toi": "Rien à faire, sauf si tu es chercheur : la candidature est ouverte, avec examen des dossiers à partir de la première semaine de janvier. À retenir : une piste générée par IA n'est pas une découverte tant qu'une expérience ne l'a pas confirmée.",
+  "termes": [
+    {"mot": "Conjecture", "def": "Une hypothèse plausible qui n'est pas encore prouvée."},
+    {"mot": "Génome", "def": "L'ensemble de l'ADN d'un être vivant, qui contient ses instructions de fabrication."},
+    {"mot": "Agent", "def": "Une IA qui enchaîne seule plusieurs étapes pour atteindre un objectif, au lieu de répondre à une seule question."}
+  ],
+  "sources": [
+    {"nom": "Anthropic — Introducing Claude Conjectures", "url": "https://www.anthropic.com/conjectures", "date": "2026-12-17", "consulte": "2026-12-19", "type": "primaire"}
+  ],
+  "revue": "humaine"
+}
