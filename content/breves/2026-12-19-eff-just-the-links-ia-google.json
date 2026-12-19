@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-19",
+  "heure": "08:15",
+  "rubrique": "regles",
+  "titre": "Désactiver les résumés IA de Google et Bing : l'EFF publie une extension gratuite",
+  "resume": "L'EFF lance « Just The Links », une extension qui coupe les AI Overviews de Google et Bing, et demande à Google d'offrir ce réglage à tout le monde, pas seulement aux écoles.",
+  "en_clair": [
+    "Le 17 décembre 2026, l'EFF (une association américaine de défense des libertés numériques) publie une extension de navigateur gratuite, « Just The Links », qui masque les résumés générés par IA dans les résultats de Google et de Bing. Elle fonctionne sur Firefox, Chrome, Vivaldi, Brave, Edge et Safari, et sur mobile avec Firefox (Android) et Safari (iOS).",
+    "Le contexte : selon l'EFF, Google a accepté, dans un accord avec la FTC (le régulateur américain), de laisser les écoles choisir une version de la recherche sans fonctions d'IA. L'EFF demande que ce choix soit ouvert à tous, sans compte ni extension. Elle note que DuckDuckGo et Brave le proposent déjà.",
+    "Ce qui est dit par l'EFF et non vérifié ici : elle affirme que l'extension ne collecte aucune donnée. Elle précise aussi qu'elle ne retire pas toute l'IA, seulement les résumés, et que c'est une solution provisoire. L'extension s'appuie sur un paramètre d'adresse que l'EFF décrit comme une astuce découverte par des utilisateurs, qui peut donc cesser de marcher."
+  ],
+  "pour_toi": "Si les résumés IA te gênent, installe l'extension depuis la page de l'EFF pour ton navigateur ; sur Safari, il faut ensuite l'activer dans les réglages des extensions et lui donner accès à Google et Bing. Rien d'urgent sinon : ces résumés ne sont pas obligatoires à lire, et la source citée mérite un clic avant de t'y fier.",
+  "termes": [
+    {"mot": "AI Overviews", "def": "Le résumé rédigé par IA que Google affiche au-dessus des résultats de recherche."},
+    {"mot": "Extension de navigateur", "def": "Un petit programme qu'on ajoute à son navigateur pour modifier l'affichage des pages."},
+    {"mot": "FTC", "def": "La Federal Trade Commission, l'autorité américaine de protection des consommateurs et de la concurrence."}
+  ],
+  "sources": [
+    {"nom": "EFF — Google, don't stop at schools: give everyone the choice over AI in search", "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search", "date": "2026-12-17", "consulte": "2026-12-19", "type": "primaire"},
+    {"nom": "EFF — Just The Links", "url": "https://www.eff.org/pages/just-links", "date": "2026-12-17", "consulte": "2026-12-19", "type": "primaire"},
+    {"nom": "TechCrunch — EFF calls on Google to let everyone turn off AI in Search", "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/", "date": "2026-12-18", "consulte": "2026-12-19", "type": "presse"}
+  ],
+  "revue": "humaine"
+}
