@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-20",
+  "heure": "08:20",
+  "rubrique": "outils",
+  "titre": "Une extension gratuite de l'EFF pour désactiver les résumés IA de Google et Bing",
+  "resume": "L'EFF a lancé « Just the Links » le 14 décembre : une extension de navigateur qui empêche l'affichage des AI Overviews. Elle fonctionne sur Chrome, Firefox et Safari.",
+  "en_clair": [
+    "Les « AI Overviews » sont les résumés écrits par IA qui s'affichent en haut des résultats Google, et chez Bing. Il n'existe pas de réglage officiel pour les désactiver. L'Electronic Frontier Foundation (EFF), association américaine de défense des libertés numériques, a donc publié « Just the Links », une extension gratuite et open source.",
+    "Elle modifie l'adresse de recherche pour que le résumé n'apparaisse pas, sans toucher au reste (cartes, images). Selon l'EFF, elle marche sur les principaux navigateurs, dont Chrome, Firefox et Safari sur Mac et iPhone, et un bouton dans la barre d'outils permet de réactiver les résumés. Elle peut aussi être installée sur des appareils gérés par une école ou une bibliothèque.",
+    "C'est l'avis d'une association qui défend une position : elle juge ces résumés parfois inexacts et demande à Google de proposer lui-même cet interrupteur. L'EFF écrit aussi que, dans un règlement avec la FTC, Google a accepté de laisser les écoles choisir une version de la recherche sans fonctions IA. Je n'ai pas lu le règlement lui-même."
+  ],
+  "pour_toi": "Si les résumés IA te gênent, installe l'extension depuis la page officielle de l'EFF, pas depuis un site tiers, puis fais une recherche pour vérifier. Elle ne rend pas les résumés faux ou vrais : si tu les gardes, ouvre toujours les liens cités avant de t'y fier.",
+  "termes": [
+    {
+      "mot": "AI Overviews",
+      "def": "Résumé généré par IA affiché au-dessus des liens dans une recherche Google."
+    },
+    {
+      "mot": "Open source",
+      "def": "Logiciel dont le code est public, donc vérifiable par n'importe qui."
+    },
+    {
+      "mot": "FTC",
+      "def": "Autorité américaine chargée de protéger les consommateurs et de surveiller la concurrence."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "EFF — Just the Links: Giving You Control Over AI Overviews",
+      "url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
+      "date": "2026-12-14",
+      "consulte": "2026-12-20",
+      "type": "primaire"
+    },
+    {
+      "nom": "EFF — Google, Don't Stop with Schools. Give Everyone a Choice Over AI in Search.",
+      "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+      "date": "2026-12-17",
+      "consulte": "2026-12-20",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}

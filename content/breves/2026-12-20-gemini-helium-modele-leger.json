@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-20",
+  "heure": "08:15",
+  "rubrique": "outils",
+  "titre": "Google lance Gemini Helium, un modèle rapide qui remplace Hydrogen et abandonne les numéros de version",
+  "resume": "Gemini Helium arrive le 18 décembre dans l'appli Gemini, l'API et le mode IA de la recherche. Google annonce moins de texte généré pour le même niveau, au même prix.",
+  "en_clair": [
+    "Google a présenté Gemini Helium le 18 décembre 2026. C'est son modèle « léger » : pensé pour aller vite et coûter peu, pour des tâches répétées en grand nombre. Il succède à Gemini Hydrogen. Il est disponible dans l'appli Gemini, dans l'API et Google AI Studio (pour les développeurs), et pour les abonnés AI Pro et Ultra dans le mode IA de la recherche Google.",
+    "Ce que Google annonce, mesuré en interne : à réglage par défaut, Helium égale le meilleur score d'Hydrogen en produisant plus de 40 % de texte en moins, ce qui réduit la facture. Le prix reste de 1,50 $ par million de jetons en entrée et 7,50 $ en sortie, avec une fenêtre de 1 million de jetons. Sur l'indice d'Artificial Analysis, un classement indépendant que Google cite, il obtient 55 contre 50 pour Hydrogen.",
+    "À noter : la presse (Ars Technica) rapporte que Google abandonne les numéros de version et nommera désormais ses modèles par des noms d'éléments. La moitié des chiffres de l'annonce vient de tests internes de Google : les évaluations indépendantes viendront plus tard."
+  ],
+  "pour_toi": "Dans l'appli Gemini, rien à faire : Helium sera choisi automatiquement pour la plupart des questions des comptes gratuits. Si tu utilises l'API, compare avant de migrer : teste Helium sur tes propres requêtes plutôt que de te fier aux scores annoncés.",
+  "termes": [
+    {
+      "mot": "Jeton (token)",
+      "def": "Petit morceau de texte, environ un demi-mot à un mot, qui sert d'unité de mesure et de facturation pour une IA."
+    },
+    {
+      "mot": "API",
+      "def": "Porte d'accès permettant à un programme d'utiliser une IA sans passer par l'appli."
+    },
+    {
+      "mot": "Modèle léger",
+      "def": "Version d'IA plus petite, plus rapide et moins chère, un peu moins puissante que les grands modèles."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google — Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "date": "2026-12-18",
+      "consulte": "2026-12-20",
+      "type": "primaire"
+    },
+    {
+      "nom": "Ars Technica — Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "date": "2026-12-18",
+      "consulte": "2026-12-20",
+      "type": "presse"
+    }
+  ],
+  "revue": "humaine"
+}
