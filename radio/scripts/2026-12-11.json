@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-11",
+ "segments": [
+  {
+   "id": "journal-2026-12-11",
+   "format": "journal",
+   "titre": "Le journal du onze décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-11-google-search-live-reponses-visuelles"
+    },
+    {
+     "type": "breve",
+     "slug": "2026-12-11-google-synthid-detector-c2pa"
+    }
+   ],
+   "texte": "Bonjour, c'est le journal de Poids et Mesures pour le onze décembre. Deux sujets au programme, tous les deux chez Google.\n\nPremier sujet : Search Live. C'est la fonction de l'application Google qui permet de poser ses questions à voix haute et d'obtenir une réponse en conversation. Le dix décembre, Google annonce que des éléments visuels s'affichent désormais à l'écran pendant que tu parles : des instructions pas à pas, une comparaison ou une liste de commerces locaux, avec des liens web pour aller plus loin, sans interrompre la conversation. Google donne comme exemples construire une maison en pain d'épices ou trouver un magasin qui répare une veste en daim. La fonction s'appuie sur un nouveau modèle, Gemini quatre Live, et Google annonce un déploiement dans le monde entier. Pour l'essayer, ouvre l'application Google, touche l'icône Live, active la vidéo et pose ta question. Attention : c'est l'annonce de Google, le billet ne donne aucune mesure de qualité et aucun test indépendant n'existe à ce stade. Pour des étapes importantes, vérifie sur le lien source affiché.\n\nDeuxième sujet : le SynthID Detector, l'outil de Google qui regarde si un contenu porte une marque d'origine IA. Le dix décembre, Google annonce qu'il vérifie maintenant les images, les vidéos et les sons à la recherche de deux types de marques. D'abord le filigrane invisible SynthID, caché dans le contenu lui-même. Ensuite les Content Credentials, une étiquette d'origine attachée au fichier, selon la norme C deux P A. Google dit que l'outil détecte les filigranes de Google et de partenaires, dont OpenAI, NVIDIA, Kakao, Apple, et HeyGen, nouveau partenaire. Le billet de Google est court : il ne donne ni taux de détection ni test indépendant, et ne dit pas comment accéder à l'outil.\n\nLe point à retenir, et c'est notre déduction, pas celle de Google : une marque absente ne prouve pas qu'un contenu est réel, parce qu'elle peut ne jamais avoir été posée ou avoir été retirée. Résultat positif, une marque trouvée. Résultat négatif, on ne sait pas. Alors recoupe toujours avec la source d'origine du contenu.\n\nLes détails et la vérification sont dans les brèves, sur le site de Poids et Mesures. Bonne journée."
+  },
+  {
+   "id": "breve-search-live-visuel",
+   "format": "breve",
+   "titre": "Search Live affiche des réponses visuelles",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-11-google-search-live-reponses-visuelles"
+    }
+   ],
+   "texte": "Google annonce que Search Live, le mode vocal de l'application Google, affiche maintenant des éléments visuels pendant que tu parles : étapes, comparaisons ou liste de commerces, avec des liens pour aller plus loin. Selon Google, c'est un déploiement mondial, appuyé sur un nouveau modèle, Gemini quatre Live. Pour l'essayer : application Google, icône Live, vidéo activée, puis ta question. C'est l'annonce de Google, sans mesure de qualité ni test indépendant. Pour une étape importante, vérifie sur le lien source affiché."
+  },
+  {
+   "id": "breve-synthid-detector",
+   "format": "breve",
+   "titre": "SynthID Detector et Content Credentials",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-11-google-synthid-detector-c2pa"
+    }
+   ],
+   "texte": "Google met à jour son SynthID Detector : il cherche maintenant deux marques d'origine dans un fichier, le filigrane invisible SynthID et les Content Credentials, une étiquette attachée au fichier. Selon Google, l'outil détecte les filigranes de Google et de partenaires, dont OpenAI, NVIDIA, Apple et HeyGen. Aucun taux de détection n'est donné. Notre déduction : une marque absente ne prouve pas qu'un contenu est réel. Positif, une marque trouvée. Négatif, on ne sait pas. Recoupe toujours avec la source d'origine."
+  },
+  {
+   "id": "titres-2026-12-11",
+   "format": "titres",
+   "titre": "Les titres du onze décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-11-google-search-live-reponses-visuelles"
+    },
+    {
+     "type": "breve",
+     "slug": "2026-12-11-google-synthid-detector-c2pa"
+    }
+   ],
+   "texte": "Les titres du jour. Google ajoute des réponses visuelles à Search Live, sa conversation vocale. Et le SynthID Detector de Google vérifie aussi les Content Credentials d'une image, d'une vidéo ou d'un son. Tous les détails sont dans les brèves sur le site."
+  },
+  {
+   "id": "mot-pese-filigrane",
+   "format": "bases",
+   "titre": "Le mot pesé : filigrane",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-11-google-synthid-detector-c2pa"
+    }
+   ],
+   "texte": "Le mot pesé du jour : le filigrane. Un filigrane, c'est une marque cachée dans un contenu, invisible à l'œil, qui permet de retrouver qu'il vient d'un outil précis. Ne le confonds pas avec les Content Credentials, une étiquette attachée au fichier, qui peut disparaître si on le retravaille. Retiens ceci : trouver un filigrane, c'est un indice que le contenu vient de tel outil. Ne pas en trouver ne prouve rien du tout."
+  }
+ ]
+}
