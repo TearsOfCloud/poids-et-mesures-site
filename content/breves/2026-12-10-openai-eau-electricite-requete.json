@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-10",
+  "heure": "08:10",
+  "rubrique": "recherche",
+  "titre": "Eau et électricité : OpenAI chiffre ce que coûte une requête ChatGPT",
+  "resume": "OpenAI publie sa mesure de l'électricité et de l'eau consommées par une requête ChatGPT ou Codex en juillet 2026 : 0,33 Wh pour une requête typique. Chiffres de l'entreprise, sur un échantillon.",
+  "en_clair": [
+    "Le 9 décembre 2026, OpenAI publie une étude sur ce qu'il faut d'eau et d'électricité pour répondre à une requête dans ChatGPT ou Codex (son outil d'aide à la programmation), mesurée sur le mois de juillet 2026. Selon OpenAI, les estimations qui circulaient allaient de la « bouteille d'eau par e-mail » aux « cinq gouttes par requête » des autres entreprises, parce que chaque étude ne compte pas la même chose.",
+    "Les chiffres d'OpenAI pour une requête typique (la médiane : la moitié des requêtes consomment moins, l'autre moitié plus) : 0,33 Wh d'électricité, soit environ 15 secondes de télévision selon OpenAI, et 0,002 ml d'eau consommée dans le centre de données. En moyenne, c'est plus : 2,9 Wh et 0,97 ml, parce qu'une petite part de longues tâches très lourdes tire la moyenne vers le haut. Si on ajoute l'eau consommée pour produire l'électricité (centres américains seulement), la médiane monte à 0,91 ml et la moyenne à 11 ml.",
+    "À garder en tête : ce sont des chiffres publiés par OpenAI sur lui-même, pas une mesure d'un tiers. Ils portent sur un peu plus d'un quart de ses capacités, sur un seul mois, et excluent l'entraînement des modèles, la construction des centres de données et la fabrication des puces. OpenAI le reconnaît, et précise que l'étude ne dit rien de l'effet d'un centre précis sur l'eau ou le réseau électrique d'une commune."
+  ],
+  "pour_toi": "Rien à changer dans ton usage : pour une question simple, la consommation annoncée est faible. Le réflexe utile : quand tu vois un chiffre « une requête = X litres », demande-toi s'il compte l'eau du centre seulement ou aussi celle de la production d'électricité, et de quel type de requête il s'agit. Le rapport technique complet est lié depuis la page d'OpenAI.",
+  "termes": [
+    {
+      "mot": "Médiane",
+      "def": "La valeur du milieu : la moitié des requêtes consomment moins, l'autre moitié plus."
+    },
+    {
+      "mot": "Wh (wattheure)",
+      "def": "Une unité d'énergie : un appareil de 1 000 watts qui tourne une heure consomme 1 000 Wh."
+    },
+    {
+      "mot": "Eau consommée",
+      "def": "L'eau qui s'évapore ou n'est pas rendue au milieu, à la différence de l'eau qui circule en boucle fermée."
+    },
+    {
+      "mot": "Centre de données",
+      "def": "Un bâtiment rempli de serveurs qui font tourner les services en ligne, dont l'IA."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "OpenAI — How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "date": "2026-12-09",
+      "consulte": "2026-12-10",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
