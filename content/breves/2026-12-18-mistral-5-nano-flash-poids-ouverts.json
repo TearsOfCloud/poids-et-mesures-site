@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-18",
+  "heure": "07:20",
+  "rubrique": "outils",
+  "titre": "Mistral 5 : deux modèles à poids ouverts, dont un pour une seule carte graphique",
+  "resume": "Mistral publie en préversion Mistral 5 Nano (95 milliards de paramètres) et Flash (422 milliards). Les scores cités sont ceux de Mistral.",
+  "en_clair": [
+    "Le 17 décembre 2026, Mistral annonce la préversion de Mistral 5, avec deux modèles : Nano (95 milliards de paramètres, dont 7 milliards actifs à chaque requête) et Flash (422 milliards, dont 24 milliards actifs). Mistral dit les avoir développés avec NVIDIA. Les fichiers (les « poids ») sont téléchargeables sur Hugging Face, et les modèles sont aussi disponibles sur l'API de Mistral et sur OpenRouter.",
+    "Ce que veut dire « actifs » : ces modèles sont découpés en parties spécialisées, et seule une fraction travaille à chaque mot produit. C'est ce qui les rend moins lourds à faire tourner qu'un modèle classique de même taille. Mistral affirme que Nano tient sur une seule carte graphique NVIDIA Hopper (un modèle de carte de centre de données). Les tarifs de l'API sont de 0,105 $ par million de tokens en entrée et 0,30 $ en sortie pour Nano, 0,21 $ et 0,60 $ pour Flash.",
+    "Ce qui est annoncé, pas mesuré par un tiers indépendant : Mistral écrit que Flash obtient 40,4 sur l'indice d'intelligence d'Artificial Analysis et se place au niveau de modèles chinois récents comme DeepSeek, GLM et Qwen. Une partie des tests (code, tâches d'agents) sont des benchmarks internes à Mistral. La licence est une licence MIT modifiée : Mistral résume que c'est gratuit tant que tu ne gagnes pas beaucoup d'argent avec, et que les hébergeurs et grandes entreprises sont concernés par la limite."
+  ],
+  "pour_toi": "Rien à installer pour la plupart des gens : ce sont des modèles pour développeurs. Si tu veux juste essayer, regarde si ton outil habituel (OpenRouter, Mistral Vibe pour les abonnés payants) les propose. Si tu comptes les intégrer à un produit, lis d'abord la licence « Mistral Ecosystem Open-Weight 5 » : c'est elle qui fixe ce que tu as le droit de faire.",
+  "termes": [
+    {
+      "mot": "Poids ouverts",
+      "def": "Les fichiers du modèle sont téléchargeables, mais ce n'est pas forcément « libre » : la licence peut poser des limites."
+    },
+    {
+      "mot": "Paramètres",
+      "def": "Les réglages internes d'un modèle d'IA : plus il y en a, plus il est en général lourd à faire tourner."
+    },
+    {
+      "mot": "Paramètres actifs",
+      "def": "La part des paramètres réellement utilisée pour produire chaque morceau de réponse."
+    },
+    {
+      "mot": "Token",
+      "def": "Un morceau de mot, l'unité dans laquelle on compte la longueur d'un texte et le prix d'un service d'IA."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Mistral — Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "date": "2026-12-17",
+      "consulte": "2026-12-18",
+      "type": "primaire"
+    },
+    {
+      "nom": "Numerama — Mistral 5 : deux nouveaux modèles de 422 milliards et 95 milliards de paramètres sont disponibles",
+      "url": "https://www.numerama.com/tech/2403697-mistral-publie-deux-nouveaux-modeles-dia-en-torrent-258-go-et-63-go-a-telecharger.html",
+      "date": "2026-12-17",
+      "consulte": "2026-12-18",
+      "type": "presse"
+    }
+  ],
+  "revue": "humaine"
+}
