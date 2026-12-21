@@ -1,0 +1,44 @@
+{
+  "heure": "08:05",
+  "rubrique": "outils",
+  "titre": "Google : bloquer l'entraînement de son IA sans couper l'historique de recherche",
+  "resume": "Google annonce un réglage qui permet de garder l'historique des services de recherche tout en refusant que son activité serve à entraîner l'IA générative. Déploiement dans les mois à venir.",
+  "en_clair": [
+    "Le 30 novembre 2026, Google annonce un nouveau réglage dans « Historique des services de recherche ». Jusqu'ici, selon The Verge, il fallait désactiver cet historique pour que votre activité ne serve pas à entraîner l'IA de Google.",
+    "Avec le nouveau réglage, vous pouvez laisser l'historique activé et refuser que votre activité future dans la Recherche, Maps et Shopping serve à entraîner des modèles d'IA générative. L'historique reste utile pour retrouver ses anciennes recherches et pour l'autocomplétion.",
+    "Ce que Google annonce : un déploiement mondial « dans les prochains mois ». Ce que je ne sais pas : la date exacte pour votre compte, et la liste complète des services couverts au-delà de ceux cités (Google parle de Recherche, Maps et Shopping). Le réglage ne concerne que l'activité future, pas celle déjà enregistrée."
+  ],
+  "pour_toi": "Dans les prochaines semaines, ouvre la page « Historique des services de recherche » de ton compte Google (myactivity.google.com/search-services/settings) et regarde si l'option d'exclusion de l'entraînement IA est apparue. En attendant, rien n'est disponible partout : inutile de chercher, tout le monde ne l'a pas encore.",
+  "termes": [
+    {
+      "mot": "IA générative",
+      "def": "Une IA qui produit du texte, des images ou du son, par exemple un chatbot."
+    },
+    {
+      "mot": "Entraîner un modèle",
+      "def": "Lui faire analyser beaucoup de données pour qu'il apprenne à répondre."
+    },
+    {
+      "mot": "Autocomplétion",
+      "def": "Les suggestions qui apparaissent pendant que l'on tape une recherche."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google — Opt out of AI training for Google Search history",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "date": "2026-11-30",
+      "consulte": "2026-12-03",
+      "type": "primaire"
+    },
+    {
+      "nom": "The Verge — Google will allow you to opt out of AI training without losing your search history",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "date": "2026-12-01",
+      "consulte": "2026-12-03",
+      "type": "presse"
+    }
+  ],
+  "date": "2026-12-03",
+  "revue": "humaine"
+}

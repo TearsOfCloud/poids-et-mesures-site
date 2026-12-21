@@ -83,6 +83,7 @@
  "https://blogs.nvidia.com/blog/telco-open-source-tools-research-6g-networks/",
  "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents/",
  "https://claude.com/resources/articles/introducing-claude-ship",
+ "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content",
  "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
  "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
  "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
@@ -90,6 +91,7 @@
  "https://developer.apple.com/news/?id=yxkh08us",
  "https://digital-strategy.ec.europa.eu/en/events/local-digital-twins-citiverse-edic-joins-smart-city-expo-world-congress-2026",
  "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-eu-ai-media-platform-modular-multilingual-public-interest-infrastructure-european",
+ "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
  "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617",
  "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2618",
  "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/",
@@ -118,6 +120,7 @@
  "https://openai.com/index/a-thousand-fewer-paths-to-root",
  "https://openai.com/index/accelerating-engineering-for-the-physical-world",
  "https://openai.com/index/australian-universities-ai-native-graduates",
+ "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
  "https://openai.com/index/cisco-cyber",
  "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
  "https://openai.com/index/cultfit-builds-with-codex",
@@ -246,6 +249,8 @@
  "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
  "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
  "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+ "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+ "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
  "https://techcrunch.com/podcast/how-a-blue-wave-midterm-might-reshape-the-ai-industry/",
  "https://techcrunch.com/video/after-the-midterms-is-the-ai-industry-in-for-a-rough-two-years/",
  "https://techcrunch.com/video/open-source-ai-is-booming-hugging-face-explains-who-profits/",
@@ -284,6 +289,7 @@
  "https://www.lemonde.fr/pixels/article/2026/11/28/plongee-dans-le-monde-des-ia-debridees-ces-intelligences-artificielles-dechainees-pouvant-servir-des-desseins-illegaux_6816059_4408996.html",
  "https://www.lemonde.fr/pixels/article/2026/11/30/comment-les-jeux-video-developpes-avec-l-ia-envahissent-la-plateforme-steam_6816680_4408996.html",
  "https://www.lemonde.fr/pixels/article/2026/12/01/ia-anthropic-annonce-ralentir-de-six-semaines-le-rythme-de-developpement-de-son-nouveau-modele_6816814_4408996.html",
+ "https://www.lemonde.fr/pixels/article/2026/12/02/les-applications-qui-denudent-les-personnes-sont-desormais-interdites-dans-toute-l-union-europeenne_6817567_4408996.html",
  "https://www.lemonde.fr/pixels/article/2026/12/02/les-contenus-generes-par-ia-doivent-desormais-etre-marques-d-un-filigrane-dans-l-union-europeenne_6817488_4408996.html",
  "https://www.lemonde.fr/sciences/article/2026/10/29/conscience-artificielle-si-l-ia-devient-sentiente-saurons-nous-reconnaitre-ses-droits_6802310_1650684.html",
  "https://www.lemonde.fr/sciences/article/2026/11/05/le-grand-danger-serait-une-vision-de-la-recherche-mathematique-cantonnee-a-sa-partie-la-plus-vulnerable-a-l-ia_6806850_1650684.html",
@@ -392,5 +398,6 @@
  "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
  "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
  "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
- "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+ "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+ "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
 ]
