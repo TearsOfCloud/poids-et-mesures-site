@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-16",
+  "heure": "08:10",
+  "rubrique": "outils",
+  "titre": "Lyria 4 : Google veut une IA musicale qu'on retouche morceau par morceau",
+  "resume": "Le nouveau modèle musical de Google planifie le morceau avant de le générer et permet de refaire une seule section ou un seul instrument. Accès limité pour l'instant.",
+  "en_clair": [
+    "Le 15 décembre, Google DeepMind présente Lyria 4, son modèle de génération de musique. Jusqu'ici, ce genre d'outil produisait un extrait à partir d'une phrase, et il fallait tout recommencer si le résultat ne convenait pas. Lyria 4 établit d'abord un plan du morceau (sections, tempo, instruments, paroles), puis génère l'audio à partir de ce plan.",
+    "Concrètement, Google annonce qu'on peut partir de ses propres enregistrements (une boucle de batterie, un riff, un air fredonné), réécrire une seule partie du morceau sans toucher au reste, remplacer un instrument, ou changer le genre complet d'un titre. Les morceaux vont de 45 secondes à cinq minutes, en 48 kHz. Chaque piste générée ou modifiée porte un filigrane audio invisible (SynthID) que Google dit pouvoir vérifier dans l'appli Gemini.",
+    "Ce qui est annoncé, pas mesuré : ces capacités sont décrites par Google, sans test indépendant dans cet article. Google reconnaît lui-même des limites : retouches très courtes dans un mix dense, réglages fins du mixage, changements de mesure complexes, prononciation des paroles dans certaines langues. L'accès est progressif : l'appli Gemini est réservée à l'offre Google AI Ultra pour l'instant, et les envois de voix varient selon les produits et les régions."
+  ],
+  "pour_toi": "Si tu veux essayer, regarde d'abord Google AI Studio ou Google Flow Music : Google dit que Lyria 4 y est disponible. Pour de la musique de vidéo, vérifie les conditions d'utilisation avant de publier : la brève ne dit rien sur les droits d'usage commercial. Sinon, rien à faire : retiens surtout que l'IA musicale passe de « un clip à refaire » à « un morceau qu'on édite ».",
+  "termes": [
+    {
+      "mot": "Stem",
+      "def": "Une piste isolée d'un morceau, par exemple seulement la batterie ou seulement la voix."
+    },
+    {
+      "mot": "SynthID",
+      "def": "Un filigrane invisible que Google ajoute au son généré pour qu'on puisse savoir qu'il vient d'une IA."
+    },
+    {
+      "mot": "BPM",
+      "def": "Le tempo d'un morceau, en battements par minute."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google DeepMind — Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "date": "2026-12-15",
+      "consulte": "2026-12-16",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
