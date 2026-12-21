@@ -1,0 +1,8 @@
+Titre : Une IA « résout » des problèmes de maths ? Ce que Google revendique
+Catégorie : Innovation
+Description : Google Research présente Cogentic, un système d'agents IA qui revendique des avancées sur huit problèmes ouverts de maths. Selon Google, chaque résultat est vérifié par des experts ou contrôlé dans Lean. Nous n'avons pas trouvé de relecture indépendante. Une grille simple pour juger toute percée annoncée par une IA.
+Légende Reel : Google dit que son IA a fait avancer huit problèmes de maths. « Dit » n'est pas « prouvé ». Vérification annoncée par Google (experts ou Lean), relecture indépendante pas trouvée. Le réflexe : article complet, avis extérieur, relecture par des pairs. Source : Google Research, 18/12/2026.
+Hashtags : #IA #maths #Google #Gemini #intelligenceartificielle #PoidsEtMesures
+Sources :
+- Google Research, Mathematical proof discovery with Gemini, 18/12/2026, https://research.google/blog/mathematical-proof-discovery-with-gemini/
+- arXiv, Cogentic: Multi-Agent Orchestration for Automated Proof Discovery, 30/09/2026, https://arxiv.org/abs/2609.40324

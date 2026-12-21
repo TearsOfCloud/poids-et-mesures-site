@@ -1,0 +1,14 @@
+Catégorie : Flash Actualité
+
+Titre : Claude change ce soir : ce que ça donne au gratuit
+
+Description : Anthropic a présenté Claude Opus 5.6 et Sonnet 5.6 le 21 décembre 2026. Selon l'éditeur, Sonnet 5.6 devient le modèle par défaut du plan gratuit ; Opus 5.6 reste sur les offres payantes. Ce que dit Anthropic, ce qui n'est pas précisé, et un essai concret à faire ce soir (conseil de Poids & Mesures).
+
+Légende Reel : Claude vient de changer. Selon Anthropic, Sonnet 5.6 devient le modèle par défaut du plan gratuit. Essai du soir : colle un vrai texte, demande « résume, puis liste ce dont tu n'es pas sûr », vérifie trois points. Disponibilité par pays : vérifie dans ton appli. Source : Anthropic, 21/12/2026.
+
+Hashtags : #Claude #Anthropic #IA #intelligenceartificielle #PoidsEtMesures
+
+Sources :
+- https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 (primaire)
+- https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6 (primaire)
+- https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/ (recoupement)
