@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-19",
+  "heure": "08:10",
+  "rubrique": "outils",
+  "titre": "ChatGPT : la voix peut maintenant voir ce que montre ta caméra ou ton écran",
+  "resume": "OpenAI lance GPT-Live-1.2, un modèle de voix qui écoute, parle et regarde en même temps. Vidéo en direct et partage d'écran arrivent sur iOS et Android pour les offres payantes.",
+  "en_clair": [
+    "Le 18 décembre 2026, OpenAI présente GPT-Live-1.2, le modèle qui fait fonctionner la voix de ChatGPT. Nouveauté : il peut aussi regarder en direct, via la caméra ou l'écran du téléphone, pendant que tu lui parles. Cette vidéo n'est active que si tu la lances toi-même.",
+    "Qui y a droit : GPT-Live-1.2 devient le modèle vocal par défaut des offres Plus, Pro, Business et Enterprise. Les utilisateurs gratuits et Go reçoivent une version nommée Quip. La vidéo en direct et le partage d'écran sont proposés sur iOS et Android pour les offres payantes citées ci-dessus, et l'ancienne « voix avancée » disparaît. ChatGPT passe à 41 voix dans 11 langues.",
+    "Ce qui est annoncé, pas mesuré par un tiers : OpenAI affirme que son modèle fait mieux ou égal à ses concurrents sur 4 tests vidéo sur 5, et mieux sur 4 tests de voix sur 5. Les témoignages de clients (Fin, HubSpot, Sable) viennent d'eux-mêmes. OpenAI reconnaît des limites : le modèle peut rater un mouvement rapide, mal lire un petit texte, ou dire qu'une étape sautée a été faite."
+  ],
+  "pour_toi": "Si tu as une offre payante, essaie sur un cas où tu es bloqué : pointe la caméra sur un écran de box ou un appareil en panne et demande « qu'est-ce que je fais ensuite ? ». Vérifie toujours les petits caractères lus à l'écran, c'est une faiblesse reconnue. Offre gratuite : rien ne change pour la vidéo.",
+  "termes": [
+    {"mot": "Full-duplex", "def": "Le modèle peut écouter et parler en même temps, comme dans une vraie conversation, sans attendre que tu aies fini."},
+    {"mot": "Modèle vocal", "def": "Le programme qui comprend ta voix et y répond à voix haute, sans passer par du texte tapé."},
+    {"mot": "API", "def": "Une porte d'accès qui permet à d'autres logiciels d'utiliser le modèle."}
+  ],
+  "sources": [
+    {"nom": "OpenAI — Introducing GPT-Live-1.2 with full-duplex video", "url": "https://openai.com/index/introducing-gpt-live-1-2", "date": "2026-12-18", "consulte": "2026-12-19", "type": "primaire"}
+  ],
+  "revue": "humaine"
+}
