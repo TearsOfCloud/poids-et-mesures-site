@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-11",
+  "heure": "08:20",
+  "rubrique": "outils",
+  "titre": "Google : Search Live affiche désormais des réponses visuelles pendant la conversation vocale",
+  "resume": "Dans l'application Google, le mode vocal Search Live montre à l'écran étapes, comparaisons ou commerces pendant que tu parles. Google annonce un déploiement mondial.",
+  "en_clair": [
+    "Le 10 décembre, Google annonce une mise à jour de Search Live, la fonction de l'application Google qui permet de discuter à voix haute avec la recherche. Jusqu'ici, la réponse était surtout parlée. Désormais, des éléments visuels s'affichent en même temps à l'écran.",
+    "Concrètement, selon Google, des détails clés apparaissent en direct pendant que tu parles, avec des liens web pour aller plus loin. Le texte et les visuels dépendent de la question : des instructions pas à pas, une comparaison ou une liste de commerces locaux, sans interrompre la conversation. Google donne comme exemples construire une maison en pain d'épices ou trouver un magasin qui répare une veste en daim. La fonction s'appuie sur un nouveau modèle, Gemini 4 Live.",
+    "Pour l'essayer, Google indique d'ouvrir l'application Google (Android et iOS), de toucher l'icône Live, d'activer la vidéo, puis de poser la question. La mise à jour est annoncée comme disponible dans le monde entier. C'est l'annonce de Google : le billet ne donne aucune mesure de qualité et aucun test indépendant n'existe à ce stade."
+  ],
+  "pour_toi": "Si tu utilises déjà Search Live, ouvre l'icône Live, active la vidéo et pose une question qui demande des étapes (une réparation, une recette) : tu verras directement si les affichages t'aident. Sinon, rien à faire. Pense à vérifier les étapes importantes sur le lien source affiché, car Google ne publie pas de chiffre de fiabilité.",
+  "termes": [
+    {
+      "mot": "Search Live",
+      "def": "Le mode de l'application Google où l'on pose ses questions à voix haute et où la recherche répond en conversation."
+    },
+    {
+      "mot": "Gemini 4 Live",
+      "def": "Le nom que Google donne au modèle d'IA qui alimente ces réponses vocales et visuelles."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google — Search Live adds new visual responses for your voice conversations",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "date": "2026-12-10",
+      "consulte": "2026-12-11",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
