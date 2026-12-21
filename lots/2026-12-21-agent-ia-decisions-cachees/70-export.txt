@@ -1,0 +1,7 @@
+Titre : Ton agent IA décide sans te le dire (étude OpenAI)
+Catégorie : Comprendre l'IA
+Description : OpenAI a mesuré, sur ses propres chercheurs, combien de décisions son agent de code prend seul : multipliées par 16 entre avril et novembre, et des chercheurs qui ne savent pas répondre dans 43 % des cas. Le geste : demander la liste des décisions et des hypothèses à la fin de sa consigne. Mesures d'OpenAI sur ses équipes, pas d'une étude indépendante.
+Légende Reel : Ton agent IA prend des décisions sans te le dire. OpenAI l'a mesuré : décisions x16 entre avril et novembre, chercheurs perdus dans 43 % des cas. Le geste : finis ta consigne par « Termine par la liste des décisions que tu as prises et des hypothèses que tu as faites ». Mesures d'OpenAI, pas d'un tiers. Source : OpenAI, 18/12/2026.
+Hashtags : #IA #agentIA #intelligenceartificielle #OpenAI #Codex #PoidsEtMesures
+Sources :
+- OpenAI, Staying in the loop: Measuring human oversight of agent-mediated AI research, 18/12/2026, https://openai.com/index/human-oversight-of-ai-research

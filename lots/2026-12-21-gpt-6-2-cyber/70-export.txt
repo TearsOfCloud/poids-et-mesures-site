@@ -1,0 +1,15 @@
+Catégorie : Décryptage
+
+Titre : GPT-6.2 Cyber : pourquoi tu n'y auras pas accès
+
+Description : OpenAI a annoncé GPT-6.2 Cyber le 21 décembre 2026, un modèle pour trouver des failles, corriger les bugs et tester les correctifs, réservé à des clients sélectionnés de son programme Daybreak Red. Pourquoi l'accès est fermé, ce qu'OpenAI dit, ce qu'on ignore (prix, France), et deux gestes à faire ce soir (conseil de Poids & Mesures).
+
+Légende Reel : Une IA qui trouve des failles, et tu n'y auras pas accès. Selon OpenAI, GPT-6.2 Cyber est réservé à des clients sélectionnés. Notre déduction : les correctifs arrivent par les mises à jour, alors active-les en automatique et ajoute la double authentification. Prix et France : non annoncés. Source : OpenAI, 21/12/2026.
+
+Hashtags : #OpenAI #cybersécurité #IA #intelligenceartificielle #PoidsEtMesures
+
+Sources :
+- https://openai.com/index/introducing-gpt-6-2-cyber/ (primaire)
+- https://openai.com/daybreak/access/ (primaire, contexte du programme)
+- https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/ (recoupement)
+- https://thenewstack.io/gpt62-cyber-binary-scanning/ (recoupement)

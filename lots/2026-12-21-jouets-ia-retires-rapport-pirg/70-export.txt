@@ -1,0 +1,11 @@
+Titre : Jouet avec IA pour Noël : ce qu'il y a dedans et 3 vérifs avant d'offrir
+Catégorie : Analyse
+Description : Après un test de l'association américaine PIRG, plusieurs vendeurs américains ont retiré des jouets à chatbot. Ce qui est confirmé (Amazon, Macy's, Walmart), ce qui est annoncé (eBay), ce que contient un jouet avec IA, et trois gestes avant d'en offrir un. Tout est américain : rien ne dit que ces modèles sont vendus en France.
+Légende Reel : Un jouet qui te répond avec une IA, qu'est-ce qu'il y a dedans ? Un micro, internet et un chatbot. Avant d'offrir : lis la politique de données, teste-le toi-même, éteins-le quand il ne sert pas. Sources : PIRG, AP/CBS, CNIL.
+Hashtags : #IA #jouets #Noël #intelligenceartificielle #parents #PoidsEtMesures
+Sources :
+- https://pirg.org/edfund/media-center/retailers-stop-ai-toy-sales/ (PIRG, primaire)
+- https://pirg.org/edfund/resources/trouble-in-toyland-2026/ (PIRG, primaire, 17/11/2026)
+- https://pirg.org/edfund/resources/ai-toys/ (PIRG, conseils)
+- https://cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys (CBS/AP, 18/12/2026)
+- https://www.cnil.fr/fr/jouets-connectes-quels-conseils-pour-les-securiser (CNIL, 2017)

@@ -1,0 +1,11 @@
+Titre : Copié aujourd'hui, lu plus tard ? Microsoft avance à fin 2027
+
+Description : Le 18 décembre 2026, Microsoft a annoncé avancer de 2029 à fin 2027 son objectif de passer ses produits et services critiques à une cryptographie hybride, avec du post-quantique. On explique « récolter maintenant, déchiffrer plus tard », le mode hybride, et les gestes d'un particulier (versions de Windows et d'Edge, mises à jour). C'est un objectif annoncé, pas un fait accompli. Aucune date connue pour l'ordinateur quantique dans les textes lus. Messageries (hors Signal) et gestionnaires de mots de passe : non vérifiés.
+
+Légende Reel : Quelqu'un peut-il copier tes messages chiffrés aujourd'hui pour les lire plus tard ? Ce que Microsoft a annoncé le 18/12, ce qu'on sait, ce qu'on ignore, et deux gestes simples. Pas de panique. Source : Microsoft, 18/12/2026.
+
+Hashtags : #cybersécurité #chiffrement #Microsoft #postquantique #PoidsEtMesures
+
+Sources : https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/ (primaire) ; https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/ (primaire) ; https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/ (recoupe) ; https://signal.org/blog/spqr/ (Signal)
+
+Catégorie : Décryptage
