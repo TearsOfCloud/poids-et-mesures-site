@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-21",
+  "heure": "08:15",
+  "rubrique": "outils",
+  "titre": "ChatGPT peut maintenant te voir et te parler en même temps, avec la caméra ou l'écran",
+  "resume": "OpenAI lance GPT-Live-1.2 : en conversation vocale, ChatGPT peut regarder ta caméra ou ton écran de téléphone et réagir en direct, sur iOS et Android.",
+  "en_clair": [
+    "OpenAI présente GPT-Live-1.2, un modèle de voix qui écoute, parle et regarde en même temps (OpenAI parle de « full-duplex »). Pendant une conversation vocale, tu peux activer la vidéo pour montrer ce qui est devant ton téléphone, ou partager l'écran de ton téléphone.",
+    "Concrètement, OpenAI cite des usages comme se faire guider pas à pas pour monter un meuble ou changer une roue, traduire un menu ou un panneau à l'étranger, ou se faire expliquer un formulaire ou un réglage affiché à l'écran. La caméra n'est active que quand tu lances la vidéo. Le modèle devient le modèle vocal par défaut pour les offres Plus, Pro, Business et Enterprise, avec vidéo et partage d'écran sur iOS et Android. Les offres gratuites et Go reçoivent une variante, GPT-Live-1.2 Quip, sans que l'article ne dise si la vidéo y est incluse.",
+    "Ce qui est annoncé, pas mesuré par un tiers : OpenAI affirme que son modèle fait mieux que les autres sur 4 des 5 tests vidéo et 4 des 5 tests vocaux qu'elle a choisis. Ces résultats viennent d'OpenAI elle-même. Les témoignages de clients de la page (Fin, HubSpot, Sable) sont des tests de leurs équipes, cités par OpenAI."
+  ],
+  "pour_toi": "Si tu as un abonnement payant, ouvre une conversation vocale dans l'appli, touche l'icône vidéo en haut à droite et montre un objet ou un panneau pour tester. Pour partager l'écran : menu « + » pendant la conversation puis « Partager l'écran ». Évite de montrer des documents avec des données personnelles que tu ne veux pas partager.",
+  "termes": [
+    {
+      "mot": "Full-duplex",
+      "def": "La capacité d'écouter et de parler en même temps, comme dans une vraie conversation où l'on peut s'interrompre."
+    },
+    {
+      "mot": "Modèle vocal",
+      "def": "Le programme d'IA qui comprend ta voix et te répond à voix haute."
+    },
+    {
+      "mot": "Benchmark",
+      "def": "Un test standardisé qui sert à comparer des modèles d'IA entre eux."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "OpenAI — Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "date": "2026-12-18",
+      "consulte": "2026-12-21",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
