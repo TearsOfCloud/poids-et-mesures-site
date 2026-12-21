@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-14",
+  "heure": "08:30",
+  "rubrique": "outils",
+  "titre": "AWS propose Claude Managed Agents sur Bedrock, en préversion, pour faire tourner des agents IA longs",
+  "resume": "AWS exploite la boucle de travail de l'agent à la place des équipes. L'outil est en préversion, annoncé le 1er décembre.",
+  "en_clair": [
+    "Un agent IA, c'est un modèle qui avance sur une tâche par étapes : il demande à lancer une commande, lit un fichier, puis reçoit le résultat et décide de la suite. Le modèle ne garde aucune mémoire entre deux appels : l'application lui renvoie à chaque fois tout l'historique. Ce cycle s'appelle la « boucle de l'agent ». AWS explique que chaque équipe qui construit un agent réécrit à peu près le même code pour la faire tourner.",
+    "AWS annonce avoir mis cette boucle à disposition comme service géré : Claude Managed Agents for Amazon Bedrock, en préversion depuis le 1er décembre. Le service garde l'historique de chaque session et laisse l'équipe interrompre ou orienter l'agent en cours de route. Les outils de l'agent (commandes, fichiers) tournent dans un environnement que le client contrôle, et les accès sont gérés par les droits AWS habituels. L'usage est facturé via le compte AWS du client.",
+    "C'est la description d'AWS, pas un test indépendant : l'article ne donne ni mesure de fiabilité ni tarif. Il précise que l'exécuteur d'outils ne limite pas ce qu'une commande peut faire : le client doit donc ne lui donner que les fichiers, accès réseau et identifiants nécessaires à la tâche."
+  ],
+  "pour_toi": "Si tu ne développes pas, rien à faire. Si tu construis un agent : donne-lui le minimum d'accès, comme le conseille AWS, et choisis le mode de contrôle des outils (« Auto », « toujours demander », « toujours autoriser » ou « toujours refuser ») selon le risque ; pour une action qui modifie des fichiers ou des données, évite « toujours autoriser ».",
+  "termes": [
+    {
+      "mot": "Agent IA",
+      "def": "Un programme où un modèle d'IA enchaîne des étapes et utilise des outils pour accomplir une tâche, au lieu de répondre une seule fois."
+    },
+    {
+      "mot": "Préversion (preview)",
+      "def": "Une phase de test ouverte avant le lancement officiel : le service peut encore changer."
+    },
+    {
+      "mot": "Amazon Bedrock",
+      "def": "Le service d'AWS qui donne accès à des modèles d'IA de plusieurs éditeurs, dont Claude."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "AWS — Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "date": "2026-12-11",
+      "consulte": "2026-12-14",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
