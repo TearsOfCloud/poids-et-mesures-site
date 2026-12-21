@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-16",
+  "segments": [
+    {
+      "id": "journal-2026-12-16",
+      "format": "journal",
+      "titre": "Le journal du seize décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-16-gemini-mac-controle-ordinateur-gratuit"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-16-google-lyria-4-musique"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-16-wikimedia-couts-materiel-triples"
+        }
+      ],
+      "texte": "Bonjour, c'est le journal de Poids et Mesures pour le seize décembre. Trois sujets au programme : Gemini sur Mac, une I A pour la musique, et Wikipédia face à la hausse du prix du matériel.\n\nPremier sujet. Google annonce, dans ses notes de version, que la fonction d'utilisation de l'ordinateur de l'application Gemini pour Mac n'est plus réservée aux abonnés payants. Elle permet à Gemini d'exécuter des tâches répétitives à ta place : remplir des formulaires web à partir d'un P D F, retoucher des photos en série, préparer des annonces à partir d'un dossier d'images. Selon Google, tout se passe dans un écran virtuel séparé, c'est-à-dire un écran simulé : ton écran et ta souris restent libres. Tu choisis les applications auxquelles Gemini a accès, tu regardes le déroulé en direct, tu peux arrêter en un clic, et tu dois confirmer les actions sensibles. Attention : c'est seulement dans quelques pays, en anglais, et la France n'en fait pas partie. Ces promesses viennent de Google, sans test indépendant.\n\nDeuxième sujet. Google DeepMind présente Lyria quatre, son modèle de génération de musique. Jusqu'ici, ces outils produisaient un extrait à partir d'une phrase, et il fallait tout recommencer si le résultat ne convenait pas. Lyria quatre établit d'abord un plan du morceau, avec les sections, le tempo, les instruments et les paroles, puis génère l'audio à partir de ce plan. Selon Google, tu peux partir de tes propres enregistrements, réécrire une seule partie du morceau sans toucher au reste, ou remplacer un instrument. Chaque piste porte un filigrane audio invisible. Google reconnaît lui-même des limites, par exemple sur les réglages fins du mixage. L'accès est progressif, et la brève ne dit rien des droits d'usage commercial : si tu veux publier de la musique ainsi générée, lis d'abord les conditions d'utilisation.\n\nTroisième sujet. La Fondation Wikimedia, qui gère Wikipédia, écrit que ses coûts de matériel ont triplé en un an. Elle relie cela à la pénurie mondiale de mémoire, de processeurs et de stockage, qu'elle attribue à l'essor des centres de données d'I A. À cela s'ajoute le trafic des robots de collecte automatique, qui provoque des pics de charge. Ce sont les chiffres de la Fondation elle-même, non vérifiés par un tiers. Elle répond en multipliant les fournisseurs, en achetant en groupe et en allongeant la durée d'usage de ses machines. Ce qu'on retient : le boom de l'I A se répercute sur le prix du matériel, y compris pour ton prochain téléphone ou ordinateur.\n\nVoilà pour le journal. À demain."
+    },
+    {
+      "id": "breve-gemini-mac-ordinateur-gratuit",
+      "format": "breve",
+      "titre": "Gemini sur Mac prend la main, gratuitement dans quelques pays",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-16-gemini-mac-controle-ordinateur-gratuit"
+        }
+      ],
+      "texte": "Google annonce que la fonction d'utilisation de l'ordinateur de l'application Gemini pour Mac n'est plus réservée aux abonnés payants. Elle permet à Gemini d'exécuter des tâches répétitives à ta place, comme remplir des formulaires à partir d'un P D F ou retoucher des photos en série. Selon Google, tout se passe dans un écran virtuel séparé : ton écran et ta souris restent libres, tu peux arrêter en un clic, et tu confirmes les actions sensibles. Mais c'est limité à quelques pays et à l'anglais, et la France n'en fait pas partie. Si tu y as accès, commence par une tâche sans risque, ne donne l'accès qu'aux applications nécessaires, et relis de près toute demande de confirmation qui touche à de l'argent ou à des messages."
+    },
+    {
+      "id": "breve-google-lyria-4",
+      "format": "breve",
+      "titre": "Lyria quatre : une I A musicale qu'on retouche",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-16-google-lyria-4-musique"
+        }
+      ],
+      "texte": "Google DeepMind présente Lyria quatre, un modèle de génération de musique qu'on retouche morceau par morceau. Au lieu de produire un extrait puis de tout recommencer, il établit d'abord un plan du morceau : sections, tempo, instruments, paroles. Selon Google, tu peux partir de tes propres enregistrements, réécrire une seule partie ou remplacer un instrument, et chaque piste porte un filigrane audio invisible. Google reconnaît des limites, notamment sur le mixage fin. Ces capacités ne sont pas mesurées par un tiers. Et si tu veux utiliser cette musique dans une vidéo, vérifie d'abord les conditions d'utilisation : la brève ne dit rien des droits d'usage commercial."
+    },
+    {
+      "id": "breve-wikimedia-couts-materiel",
+      "format": "breve",
+      "titre": "Wikipédia : les coûts de matériel ont triplé",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-16-wikimedia-couts-materiel-triples"
+        }
+      ],
+      "texte": "La Fondation Wikimedia, qui gère Wikipédia, écrit que ses coûts de matériel ont triplé en un an. Elle relie cela à la pénurie mondiale de mémoire, de processeurs et de stockage, qu'elle attribue à l'essor des centres de données d'I A, et au trafic des robots de collecte automatique. Ce sont ses propres chiffres, non vérifiés par un tiers. Elle répond en multipliant les fournisseurs, en achetant en groupe et en gardant ses machines plus longtemps. À retenir : le boom de l'I A se répercute sur le prix du matériel, y compris pour ton prochain téléphone ou ordinateur."
+    },
+    {
+      "id": "titres-2026-12-16",
+      "format": "titres",
+      "titre": "Les titres du seize décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-16-gemini-mac-controle-ordinateur-gratuit"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-16-google-lyria-4-musique"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-16-wikimedia-couts-materiel-triples"
+        }
+      ],
+      "texte": "Les titres du jour. Google ouvre gratuitement à Gemini sur Mac la prise en main de l'ordinateur, dans quelques pays seulement, dont pas la France. Google DeepMind présente Lyria quatre, une I A musicale qu'on retouche morceau par morceau. Et Wikipédia explique que ses coûts de matériel ont triplé en un an, selon la Fondation Wikimedia."
+    },
+    {
+      "id": "mot-pese-robot-de-collecte",
+      "format": "bases",
+      "titre": "Le mot pesé : robot de collecte",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-16-wikimedia-couts-materiel-triples"
+        }
+      ],
+      "texte": "Le mot pesé du jour : le robot de collecte. C'est un programme automatique qui parcourt des sites pour en copier le contenu, souvent pour nourrir une I A. Un robot de collecte ne se fatigue pas : il peut envoyer d'un coup énormément de requêtes, ce qui provoque des pics de charge sur le site visité. Selon la Fondation Wikimedia, ce trafic oblige parfois ses équipes à intervenir. Le bon réflexe : quand un service gratuit ralentit ou change de règles, pense aussi à ce que coûte le fait de le faire tourner."
+    }
+  ]
+}
