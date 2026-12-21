@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-01",
+  "heure": "08:25",
+  "rubrique": "recherche",
+  "titre": "Ai2 publie Olmicro, cinq petits modèles de langage entièrement ouverts",
+  "resume": "L'institut Ai2 diffuse cinq petits modèles de 275 millions à 2,7 milliards de paramètres, avec les données, le code et les étapes d'entraînement, pour la recherche.",
+  "en_clair": [
+    "Le 30 novembre, l'institut de recherche Ai2 présente Olmicro : cinq modèles de langage de base, de 275 millions à 2,7 milliards de paramètres (les « réglages » internes d'un modèle). Ils sont pensés pour la recherche et l'expérimentation sur du matériel modeste. Ai2 publie tout : les modèles, les données d'entraînement, le code, les résultats d'évaluation et 1 707 points de sauvegarde intermédiaires pris pendant l'entraînement.",
+    "L'idée technique : au lieu de tout faire avec le mécanisme d'« attention » classique, qui garde en mémoire tout le texte déjà lu, Olmicro en mélange deux types de couches, quatre « récurrentes » pour une « d'attention ». Ai2 estime qu'avec un texte de 65 536 jetons (environ la taille d'un long document), le plus gros modèle a besoin de 1,55 Gio de mémoire de contexte, contre 7,50 Gio pour un modèle équivalent tout en attention.",
+    "Ce qui est annoncé, par Ai2 elle-même : sur son propre banc d'essai, Olmicro 2,7B obtient 56,5, à peu près comme SmolLM3 3B (56,7), avec moins de la moitié des données d'entraînement. Ai2 reconnaît que des modèles plus récents comme Qwen3.5, Gemma 4 ou Granite 4.0 H font mieux sur les longs textes. Ces chiffres n'ont pas été recoupés ici par un tiers."
+  ],
+  "pour_toi": "Rien à faire si tu utilises l'IA au quotidien : ce sont des modèles de recherche, pas un assistant prêt à discuter. À retenir : « ouvert » peut vouloir dire plus que des poids téléchargeables. Ici, données et code sont publiés aussi, ce qui permet de vérifier comment le modèle a été fabriqué. Si tu es développeur, les modèles sont téléchargeables sur Hugging Face.",
+  "termes": [
+    {
+      "mot": "Paramètres",
+      "def": "Les valeurs internes qu'un modèle ajuste pendant son entraînement ; plus il y en a, plus le modèle est gros."
+    },
+    {
+      "mot": "Modèle de base",
+      "def": "Un modèle entraîné à prédire la suite d'un texte, avant d'être adapté pour discuter comme un assistant."
+    },
+    {
+      "mot": "Jeton (token)",
+      "def": "Un petit morceau de texte, souvent un mot ou une partie de mot, que le modèle lit et produit."
+    },
+    {
+      "mot": "Mémoire de contexte (cache KV)",
+      "def": "La mémoire que le modèle utilise pour se souvenir du texte déjà lu pendant qu'il en génère la suite."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Ai2 (Hugging Face) — Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "date": "2026-11-30",
+      "consulte": "2026-12-01",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
