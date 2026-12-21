@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-20",
+  "segments": [
+    {
+      "id": "journal-2026-12-20",
+      "format": "journal",
+      "titre": "Le journal du vingt décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-20-gemini-helium-modele-leger"
+        }
+      ],
+      "texte": "Bonjour, c'est le journal de Poids et Mesures pour le vingt décembre. Un seul sujet neuf aujourd'hui : Google lance Gemini Helium.\n\nGoogle a présenté Gemini Helium, son nouveau modèle dit léger. Un modèle léger, c'est un modèle pensé pour aller vite et coûter peu, utile pour des tâches répétées en très grand nombre. Helium succède à Gemini Hydrogen. Il est disponible dans l'application Gemini, dans l'interface de programmation et dans Google AI Studio pour les développeurs, et pour les abonnés payants dans le mode I A de la recherche Google.\n\nCe que Google annonce, mesuré en interne : avec le réglage par défaut, Helium égalerait le meilleur score d'Hydrogen en produisant nettement moins de texte, ce qui réduit la facture. Le prix reste le même que celui d'Hydrogen. Google cite aussi un classement indépendant, celui d'Artificial Analysis, où Helium obtiendrait un meilleur score qu'Hydrogen. Mais la moitié des chiffres de l'annonce vient de tests internes de Google : les évaluations indépendantes viendront plus tard.\n\nAutre détail, rapporté par la presse et pas par l'annonce de Google : Google abandonnerait les numéros de version, et nommerait désormais ses modèles par des noms d'éléments chimiques.\n\nPour toi : dans l'application Gemini, rien à faire, Helium sera choisi automatiquement pour la plupart des questions des comptes gratuits. Si tu utilises l'interface de programmation, teste Helium sur tes propres requêtes avant de migrer, plutôt que de te fier aux scores annoncés.\n\nVoilà pour le journal. À demain."
+    },
+    {
+      "id": "breve-gemini-helium",
+      "format": "breve",
+      "titre": "Gemini Helium : le nouveau modèle léger de Google",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-20-gemini-helium-modele-leger"
+        }
+      ],
+      "texte": "Google présente Gemini Helium, son nouveau modèle léger, c'est-à-dire pensé pour aller vite et coûter peu. Il succède à Gemini Hydrogen. Selon Google, avec le réglage par défaut, Helium égale le meilleur score d'Hydrogen en produisant nettement moins de texte, au même prix. Mais la moitié des chiffres vient de tests internes de Google, et les évaluations indépendantes viendront plus tard. La presse rapporte aussi que Google abandonne les numéros de version au profit de noms d'éléments chimiques. Dans l'application Gemini, rien à faire. Si tu utilises l'interface de programmation, teste Helium sur tes propres requêtes avant de migrer."
+    },
+    {
+      "id": "titres-2026-12-20",
+      "format": "titres",
+      "titre": "Les titres du vingt décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-20-gemini-helium-modele-leger"
+        }
+      ],
+      "texte": "Les titres du jour. Google lance Gemini Helium, un modèle léger qui remplace Gemini Hydrogen, avec des résultats annoncés en grande partie par Google lui-même. Pas d'autre sujet neuf aujourd'hui."
+    },
+    {
+      "id": "mot-pese-modele-leger",
+      "format": "bases",
+      "titre": "Le mot pesé : modèle léger",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-20-gemini-helium-modele-leger"
+        }
+      ],
+      "texte": "Le mot pesé du jour : le modèle léger. C'est une version d'I A conçue pour répondre vite et coûter peu, au prix d'une puissance moindre que les grands modèles. On l'utilise pour les tâches simples et répétées, comme trier des messages ou résumer des textes courts. Gemini Helium est le modèle léger de Google. Le bon réflexe : pour une tâche simple, un modèle léger suffit souvent, et il est moins cher. Pour un raisonnement difficile, mieux vaut un grand modèle."
+    }
+  ]
+}
