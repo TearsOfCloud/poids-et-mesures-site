@@ -1,0 +1,8 @@
+Titre : 1 million de tokens : combien de pages, combien ça coûte ?
+Catégorie : Comprendre l'IA
+Description : Google a annoncé Gemini Helium le 18/12/2026 à 1,50 $ par million de tokens en entrée et 7,50 $ en sortie (prix annoncé, à vérifier sur la page tarifs de l'API). Ce qu'est un token, ce que représente un million de tokens en pages (estimation) et deux exemples de coût pour un particulier. Valable pour l'API, pas pour l'appli Gemini.
+Légende Reel : Un million de tokens, ça fait environ 1 200 pages de français (estimation). Prix annoncé par Google pour Gemini Helium : 1,50 $ en entrée, 7,50 $ en sortie par million. Résumer un livre de 300 pages : environ 0,39 $. Vérifie le prix sur la page de Google. Source : Google, 18/12/2026.
+Hashtags : #IA #Gemini #tokens #Google #intelligenceartificielle #PoidsEtMesures
+Sources :
+- Google, Introducing Gemini Helium, 18/12/2026, https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+- Google AI for Developers, tarifs de l'API (Helium non listé dans la copie lue le 21/12/2026), https://ai.google.dev/gemini-api/docs/pricing

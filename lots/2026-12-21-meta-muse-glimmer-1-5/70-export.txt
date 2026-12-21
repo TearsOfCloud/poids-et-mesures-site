@@ -1,0 +1,11 @@
+Titre : Une IA chez toi, sans abonnement ? Meta Glimmer 1.5
+
+Description : Meta a publié le 18 décembre 2026 Muse Glimmer 1.5, un modèle de 30 milliards de paramètres sous licence Apache 2.0. On explique poids ouverts, paramètres et quantification, la mémoire requise selon Meta (environ 22 Go en 4 bits, GPU 24 Go ou 32 Go de RAM), et comment tester un modèle local avec LM Studio ou Ollama. Les scores sont ceux de Meta, non vérifiés par un tiers. Glimmer 1.5 dans LM Studio ou Ollama : pas vérifié.
+
+Légende Reel : Une IA qui tourne chez toi, sans abonnement ? Meta a publié Muse Glimmer 1.5 : poids à télécharger, licence Apache 2.0. Ce que ça demande de mémoire, selon Meta, et comment essayer un petit modèle local. Source : Meta, 18/12/2026.
+
+Hashtags : #IA #intelligenceartificielle #Meta #OpenSource #IAlocale #PoidsEtMesures
+
+Sources : https://research.meta.ai/blog/muse-glimmer-1-5 (primaire) ; https://lmstudio.ai/docs/basics (étapes LM Studio) ; https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models (recoupe)
+
+Catégorie : Innovation
