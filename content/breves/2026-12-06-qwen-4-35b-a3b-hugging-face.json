@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-06",
+  "heure": "08:25",
+  "rubrique": "outils",
+  "titre": "Qwen 4 : Alibaba publie un modèle libre qui lit texte, images et vidéo",
+  "resume": "Qwen4-35B-A3B, sous licence Apache 2.0, accepte jusqu'à 1 million de jetons de contexte. Hugging Face l'a rendu utilisable dès le premier jour.",
+  "en_clair": [
+    "Le 4 décembre, l'équipe Qwen d'Alibaba publie Qwen4-35B-A3B sur Hugging Face, la plateforme où l'on partage des modèles d'IA. Il comprend du texte, des images et de la vidéo, et répond en texte. Il peut lire un contexte de 1 million de jetons (des morceaux de mots), soit de très longs documents d'un coup. Sa licence, Apache 2.0, autorise en général l'usage libre, y compris commercial.",
+    "Le nom se lit ainsi : environ 35 milliards de paramètres principaux, mais seulement environ 3,8 milliards « actifs » à chaque mot produit. C'est le principe du « mélange d'experts » : le modèle contient de nombreux petits spécialistes et n'en consulte que quelques-uns à chaque fois, ce qui économise du calcul. L'article précise que le niveau de réflexion se règle (« xhigh », « high », « low » ou « off »).",
+    "Ce qui est annoncé : l'équipe Qwen publie ses résultats de tests et le billet de Hugging Face dit que le modèle fait mieux qu'on ne l'attend pour sa taille. Ces comparaisons viennent des auteurs, pas d'un test indépendant. Le billet cite des machines de type NVIDIA H100 ou H200 pour le faire tourner dans sa version complète ; il ne dit pas qu'il tourne sur un ordinateur ou téléphone ordinaire."
+  ],
+  "pour_toi": "Rien à faire si tu utilises ChatGPT ou Claude. Retiens qu'un modèle « ouvert » peut être téléchargé et utilisé par n'importe qui, et que la lecture de documents très longs ou d'images arrive aussi dans ce camp. Avant d'utiliser un modèle libre, vérifie sa licence : ici, Apache 2.0.",
+  "termes": [
+    {
+      "mot": "Modèle ouvert",
+      "def": "Un modèle d'IA dont les fichiers sont publics : on peut les télécharger et les faire tourner soi-même."
+    },
+    {
+      "mot": "Mélange d'experts (MoE)",
+      "def": "Une architecture où seule une petite partie du modèle travaille à chaque mot, ce qui réduit le calcul."
+    },
+    {
+      "mot": "Jeton (token)",
+      "def": "Un petit morceau de texte, mot ou partie de mot, qui sert d'unité de comptage."
+    },
+    {
+      "mot": "Hugging Face",
+      "def": "Un site où l'on partage et télécharge des modèles d'IA et des outils pour les utiliser."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Hugging Face — Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "date": "2026-12-04",
+      "consulte": "2026-12-06",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}

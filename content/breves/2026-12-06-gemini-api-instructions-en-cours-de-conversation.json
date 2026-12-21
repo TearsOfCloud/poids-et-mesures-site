@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-06",
+  "heure": "08:30",
+  "rubrique": "outils",
+  "titre": "Gemini API : changer les consignes en pleine conversation sans tout relire",
+  "resume": "En préversion, Google permet aux développeurs d'ajouter une consigne ou de changer les outils d'un agent en cours de session sans en faire payer le coût de relecture.",
+  "en_clair": [
+    "Le 3 décembre, Google annonce, en préversion dans l'API Gemini, la possibilité de donner une nouvelle consigne système ou de modifier les outils d'une IA au milieu d'une conversation. Une consigne système est la règle de fond donnée à l'assistant, par exemple « tu es un assistant de dépannage ».",
+    "Le problème décrit par Google : jusqu'ici, changer cette règle obligeait le modèle à relire toute la conversation, ce qui ajoute du coût et du délai, car le « cache » (la mémoire de ce qui a déjà été lu) était invalidé. L'alternative, glisser la règle dans un message d'utilisateur, a moins de poids et peut être imitée par un utilisateur. Le nouveau mécanisme, une étape « system_input », garde l'autorité d'une vraie consigne et laisse le cache intact.",
+    "Exemple de Google : une équipe passe en « gel des déploiements » en cours de session, et l'agent doit alors refuser de lancer une mise en production. Seuls les outils de type fonction sont gérés. Google ne chiffre pas ici l'économie réalisée."
+  ],
+  "pour_toi": "Rien à faire si tu utilises un chatbot. Retiens que, dans une appli à base d'IA, les règles peuvent désormais changer en cours de route sans repartir de zéro. Si tu développes avec Gemini, la page de Google donne le code d'exemple.",
+  "termes": [
+    {
+      "mot": "Consigne système",
+      "def": "La règle de fond donnée à une IA avant la conversation, qui prime sur les demandes de l'utilisateur."
+    },
+    {
+      "mot": "Cache de prompt",
+      "def": "Une mémoire de ce que le modèle a déjà lu, qui évite de tout retraiter à chaque message."
+    },
+    {
+      "mot": "Agent",
+      "def": "Une IA qui enchaîne plusieurs étapes et utilise des outils pour accomplir une tâche."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google (blog IA) — Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "date": "2026-12-03",
+      "consulte": "2026-12-06",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
