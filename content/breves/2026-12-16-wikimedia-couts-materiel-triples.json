@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-16",
+  "heure": "08:14",
+  "rubrique": "entreprises",
+  "titre": "Wikipédia : les coûts de matériel ont triplé en un an, bots et pénurie de puces en cause",
+  "resume": "La Fondation Wikimedia dit que ses coûts d'achat de serveurs ont triplé depuis décembre 2025, à cause de la pénurie de composants et du trafic des robots.",
+  "en_clair": [
+    "Dans un billet du 11 décembre, la Fondation Wikimedia (qui gère Wikipédia) écrit que ses coûts de matériel ont triplé depuis décembre 2025. Elle relie cela à la pénurie mondiale de mémoire, de processeurs et de stockage, qu'elle attribue à l'essor des centres de données d'IA.",
+    "Chiffres donnés par la Fondation : ses achats de matériel coûtaient 4 à 5 millions de dollars par an ; ils montent à 13 millions cette année fiscale. À cela s'ajoute le trafic de robots et d'outils de collecte automatique, qui provoque des pics obligeant parfois ses équipes à intervenir. Wikimedia héberge ses sites sur environ 2 500 serveurs à elle, au lieu de louer du cloud.",
+    "La Fondation décrit ses réponses : plus de fournisseurs, achats groupés et anticipés, durée d'usage allongée. Elle ne chiffre pas ici l'impact sur son budget futur et note seulement que les coûts vont probablement encore monter. Ce sont ses propres chiffres, non vérifiés par un tiers."
+  ],
+  "pour_toi": "Rien à faire d'urgent. À retenir : le boom de l'IA se répercute sur le prix du matériel, y compris pour ton prochain téléphone ou ordinateur. Le billet ne demande pas de don : il explique surtout pourquoi la Fondation doit revoir ses dépenses.",
+  "termes": [
+    {
+      "mot": "Scraper (robot de collecte)",
+      "def": "Un programme qui parcourt des sites en masse pour copier leur contenu, souvent pour entraîner des IA."
+    },
+    {
+      "mot": "Fondation Wikimedia",
+      "def": "L'association à but non lucratif qui héberge Wikipédia et ses projets frères."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Wikimedia Diff — Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
+      "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
+      "date": "2026-12-11",
+      "consulte": "2026-12-16",
+      "type": "primaire"
+    },
+    {
+      "nom": "The Verge — Wikimedia says its hardware costs have 'tripled'",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "date": "2026-12-15",
+      "consulte": "2026-12-16",
+      "type": "presse"
+    }
+  ],
+  "revue": "humaine"
+}

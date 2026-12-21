@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-03",
+ "segments": [
+  {
+   "id": "journal-2026-12-03",
+   "format": "journal",
+   "titre": "Le journal du trois décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-03-instagram-ia-realiste-non-signale-recommandations"
+    },
+    {
+     "type": "breve",
+     "slug": "2026-12-03-openai-dots-chatgpt-plus-europe"
+    }
+   ],
+   "texte": "Bonjour, c'est le journal de Poids et Mesures pour le trois décembre. Deux sujets au programme.\n\nPremier sujet : Instagram durcit ses règles sur les contenus faits avec l'intelligence artificielle. Le deux décembre, la plateforme annonce que les créateurs, qui devaient déjà signaler les vidéos photoréalistes et les voix réalistes générées par l'IA, doivent désormais aussi signaler les photos photoréalistes. Photoréaliste, ça veut dire : qui ressemble à s'y méprendre à une vraie photo. Si les systèmes d'Instagram repèrent un contenu de ce type sans label, il n'est plus éligible aux recommandations, c'est-à-dire aux contenus proposés à des gens qui ne suivent pas encore le compte. Le créateur est prévenu que sa portée est limitée, et il peut ajouter le label ou demander une révision s'il pense qu'Instagram s'est trompé. Si cela se répète, le profil entier peut être exclu des recommandations. Instagram précise qu'un label n'est pas une pénalité en soi. Les contenus clairement stylisés, comme un dessin animé, n'ont pas besoin de label. Attention : Instagram reconnaît lui-même qu'il est impossible d'identifier tous les contenus faits par IA et que ses systèmes peuvent se tromper. Le réflexe : si quelqu'un peut raisonnablement prendre ton image pour une vraie photo, ajoute le label avant de publier.\n\nDeuxième sujet : OpenAI ouvre les « dots » à plus de monde. Un dot, c'est, selon OpenAI, un assistant personnel proactif : il prend en charge des responsabilités dans la durée et cherche à t'aider avant que tu demandes. Proactif, ça veut dire qu'il propose de lui-même des actions au lieu d'attendre une question. Le deux décembre, OpenAI annonce leur arrivée dans ChatGPT Plus partout dans le monde, et leur extension à l'Espace économique européen, au Royaume-Uni et à la Suisse. Exemple donné par OpenAI : repérer une hausse inattendue de ta facture internet et chercher un meilleur tarif. Précision importante : ces usages sont les propres exemples d'OpenAI, pas des résultats mesurés par un tiers, et nous n'avons pas lu de test indépendant. Si tu as ChatGPT Plus, regarde si l'option est apparue, vérifie à quoi le dot demande l'accès, et garde ta validation avant toute action qui engage de l'argent.\n\nLes détails et la vérification sont dans les brèves, sur le site de Poids et Mesures. Bonne journée."
+  },
+  {
+   "id": "breve-instagram-label-ia",
+   "format": "breve",
+   "titre": "Instagram et les photos réalistes faites par IA",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-03-instagram-ia-realiste-non-signale-recommandations"
+    }
+   ],
+   "texte": "Instagram exige maintenant un label pour les photos réalistes faites avec l'intelligence artificielle, comme c'était déjà le cas pour les vidéos réalistes et les voix. Selon Instagram, un contenu réaliste non signalé n'apparaît plus dans les recommandations, c'est-à-dire chez les gens qui ne te suivent pas encore. Tu es prévenu, tu peux ajouter le label ou demander une révision. Si cela se répète, c'est tout ton profil qui peut être exclu des recommandations. Les contenus clairement stylisés, comme un dessin animé, n'en ont pas besoin. Instagram admet que sa détection peut se tromper et qu'elle ne repère pas tout. Le réflexe : si on peut prendre ton image pour une vraie photo, mets le label avant de publier."
+  },
+  {
+   "id": "breve-openai-dots",
+   "format": "breve",
+   "titre": "OpenAI ouvre les dots",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-03-openai-dots-chatgpt-plus-europe"
+    }
+   ],
+   "texte": "OpenAI ouvre les « dots » à ChatGPT Plus, partout dans le monde, y compris en Europe, au Royaume-Uni et en Suisse. Selon OpenAI, un dot est un assistant proactif : il suit des responsabilités dans la durée et cherche à t'aider avant que tu le demandes. L'exemple donné : repérer une hausse de facture internet et chercher un meilleur tarif. Ce sont les exemples d'OpenAI, pas des résultats vérifiés par un tiers. Si tu as Plus, regarde si l'option est là, vérifie ce à quoi le dot a accès, et garde ta validation avant toute action qui engage de l'argent."
+  },
+  {
+   "id": "titres-2026-12-03",
+   "format": "titres",
+   "titre": "Les titres du trois décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-03-instagram-ia-realiste-non-signale-recommandations"
+    },
+    {
+     "type": "breve",
+     "slug": "2026-12-03-openai-dots-chatgpt-plus-europe"
+    }
+   ],
+   "texte": "Les titres du jour. Instagram retire des recommandations les contenus réalistes faits par intelligence artificielle quand ils ne sont pas signalés. Et OpenAI ouvre ses assistants proactifs, les dots, à ChatGPT Plus et à l'Europe. Tous les détails sont dans les brèves sur le site."
+  },
+  {
+   "id": "mot-pese-proactif",
+   "format": "bases",
+   "titre": "Le mot pesé : proactif",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-03-openai-dots-chatgpt-plus-europe"
+    }
+   ],
+   "texte": "Le mot pesé du jour : proactif. Un assistant proactif, c'est un assistant qui propose de lui-même des actions, au lieu d'attendre que tu poses une question. Pratique, mais ça change une chose : c'est lui qui prend l'initiative, donc c'est à toi de fixer les limites. Retiens ceci : avant d'activer un assistant proactif, regarde à quoi il a accès, et garde toujours la main sur ce qui engage de l'argent ou qui part en ton nom."
+  }
+ ]
+}

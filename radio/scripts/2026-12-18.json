@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-18",
+  "segments": [
+    {
+      "id": "journal-2026-12-18",
+      "format": "journal",
+      "titre": "Le journal du dix-huit décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-18-mistral-5-nano-flash-poids-ouverts"
+        }
+      ],
+      "texte": "Bonjour, c'est le journal de Poids et Mesures pour le dix-huit décembre. Aujourd'hui, un seul sujet neuf : Mistral, l'entreprise française d'I A, présente Mistral cinq.\n\nMistral annonce la préversion de Mistral cinq, avec deux modèles. Le premier s'appelle Nano, le second Flash. Mistral dit les avoir développés avec NVIDIA. Les fichiers du modèle, ce qu'on appelle les poids, sont téléchargeables sur Hugging Face, et les modèles sont aussi disponibles sur l'interface de programmation de Mistral et sur OpenRouter. On parle de poids ouverts : tu peux récupérer le modèle et le faire tourner chez toi ou chez ton hébergeur.\n\nUn mot sur la taille. Nano compte quatre-vingt-quinze milliards de paramètres, mais sept milliards seulement sont actifs à chaque requête. Flash en compte quatre cent vingt-deux milliards, dont vingt-quatre milliards actifs. Que veut dire actif ? Ces modèles sont découpés en parties spécialisées, et seule une fraction travaille à chaque mot produit. C'est ce qui les rend moins lourds à faire tourner qu'un modèle classique de même taille. Mistral affirme que Nano tient sur une seule carte graphique de centre de données de chez NVIDIA.\n\nAttention, ce qui est annoncé n'est pas mesuré par un tiers indépendant. Mistral écrit que Flash se place au niveau de modèles chinois récents sur un indice d'Artificial Analysis, et une partie des tests, sur le code et les agents, sont des tests internes à Mistral.\n\nEnfin, la licence. C'est une licence M I T modifiée : en gros, c'est gratuit tant que tu ne gagnes pas beaucoup d'argent avec. Si tu comptes intégrer ces modèles à un produit, lis d'abord la licence, c'est elle qui fixe ce que tu as le droit de faire. Pour la plupart des gens, rien à installer : ce sont des modèles pour développeurs.\n\nVoilà pour le journal. À demain."
+    },
+    {
+      "id": "breve-mistral-5-nano-flash",
+      "format": "breve",
+      "titre": "Mistral cinq : deux modèles à poids ouverts",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-18-mistral-5-nano-flash-poids-ouverts"
+        }
+      ],
+      "texte": "Mistral présente la préversion de Mistral cinq, avec deux modèles à poids ouverts, Nano et Flash, développés avec NVIDIA. Les poids, c'est-à-dire les fichiers du modèle, sont téléchargeables sur Hugging Face. Ces modèles sont découpés en parties spécialisées : seule une fraction travaille à chaque mot produit, ce qui les rend moins lourds à faire tourner. Mistral affirme que Nano tient sur une seule carte graphique de centre de données. Les performances annoncées viennent de Mistral, avec des tests en partie internes, sans mesure indépendante. La licence est une licence M I T modifiée, gratuite tant que tu ne gagnes pas beaucoup d'argent avec. Si tu comptes l'intégrer à un produit, lis d'abord la licence."
+    },
+    {
+      "id": "titres-2026-12-18",
+      "format": "titres",
+      "titre": "Les titres du dix-huit décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-18-mistral-5-nano-flash-poids-ouverts"
+        }
+      ],
+      "texte": "Les titres du jour. Mistral présente Mistral cinq, deux modèles à poids ouverts dont un annoncé pour une seule carte graphique, selon Mistral. Pas d'autre sujet neuf aujourd'hui."
+    },
+    {
+      "id": "mot-pese-poids-ouverts",
+      "format": "bases",
+      "titre": "Le mot pesé : poids ouverts",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-18-mistral-5-nano-flash-poids-ouverts"
+        }
+      ],
+      "texte": "Le mot pesé du jour : les poids ouverts. Les poids, ce sont les fichiers qui contiennent tout ce que le modèle a appris. Quand ils sont ouverts, tu peux les télécharger et faire tourner le modèle toi-même, au lieu de passer par le service de l'éditeur. Attention : poids ouverts ne veut pas dire libre de tout usage. Pour Mistral cinq, la licence est une licence M I T modifiée, gratuite tant que tu ne gagnes pas beaucoup d'argent avec. Le bon réflexe : avant d'intégrer un modèle à un produit, lis sa licence."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-16",
+  "heure": "08:12",
+  "rubrique": "outils",
+  "titre": "Gemini sur Mac peut maintenant manipuler ton ordinateur, gratuitement dans 4 pays",
+  "resume": "Google ouvre à tous les comptes personnels l'agent qui clique et tape à ta place dans l'appli Gemini pour Mac, mais seulement en anglais et dans quatre pays.",
+  "en_clair": [
+    "Dans ses notes de version du 15 décembre, Google annonce que la fonction « computer use » de l'appli Gemini pour Mac n'est plus réservée aux abonnés payants. Elle permet à Gemini d'exécuter des tâches répétitives sur ton ordinateur : remplir des formulaires web à partir d'un PDF, retoucher des photos en série, ou préparer des annonces à partir d'un dossier d'images.",
+    "Selon Google, tout se passe dans un écran virtuel séparé : ton écran et ta souris restent libres. Tu choisis les applications auxquelles Gemini a accès, tu regardes le déroulé en direct dans la conversation, tu peux arrêter en un clic, et tu dois confirmer les actions sensibles.",
+    "Conditions : en anglais, comptes Google personnels de plus de 18 ans, aux États-Unis, en Inde, au Japon et en Corée. La France n'est pas dans la liste. La même mise à jour relie aussi Gemini à Mail, Notes, Rappels, Calendrier et Messages d'Apple (États-Unis, anglais). Ces promesses viennent de Google : aucun test indépendant n'est cité ici."
+  ],
+  "pour_toi": "Hors des quatre pays cités, rien à faire pour l'instant. Si tu y as accès, commence par une tâche sans risque (renommer des fichiers, comparer deux PDF) et ne donne l'accès qu'aux applications nécessaires. Refuse ou relis de près toute demande de confirmation qui touche à de l'argent, des mails ou des messages.",
+  "termes": [
+    {
+      "mot": "Computer use",
+      "def": "Une fonction où l'IA regarde l'écran, déplace la souris et tape au clavier pour faire une tâche à ta place."
+    },
+    {
+      "mot": "Écran virtuel",
+      "def": "Une fenêtre de travail séparée où l'IA agit, pour ne pas bloquer ton propre écran."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google — Gemini Apps release notes (15 décembre 2026)",
+      "url": "https://gemini.google/release-notes/",
+      "date": "2026-12-15",
+      "consulte": "2026-12-16",
+      "type": "primaire"
+    },
+    {
+      "nom": "The Verge — Gemini's computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "date": "2026-12-15",
+      "consulte": "2026-12-16",
+      "type": "presse"
+    }
+  ],
+  "revue": "humaine"
+}

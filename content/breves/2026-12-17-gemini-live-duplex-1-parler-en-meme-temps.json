@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-17",
+  "heure": "07:31",
+  "rubrique": "outils",
+  "titre": "Google présente Gemini Live Duplex 1, une IA vocale qui t'écoute et te voit pendant qu'elle parle",
+  "resume": "Google DeepMind dit que son nouveau modèle vocal peut écouter, regarder la caméra et parler en même temps, sans attendre son tour. Essai possible dans AI Studio.",
+  "en_clair": [
+    "Le 16 décembre, Google DeepMind a présenté deux modèles pour les conversations en direct : Gemini Live 1 et Gemini Live Duplex 1. Aujourd'hui, la plupart des assistants vocaux fonctionnent au tour par tour : tu finis ta phrase, ils répondent, et un simple « ouais » de ta part peut les couper. Duplex 1 est conçu pour parler, écouter et voir (caméra ou écran partagé) en même temps. Google dit qu'il peut glisser de petits signes d'écoute (« mm-hmm »), te laisser l'interrompre, ou intervenir pour relever une erreur.",
+    "Côté disponibilité, selon Google : les deux modèles sont à essayer dans Google AI Studio, un outil web pour tester les modèles de Google. Gemini Live 1 arrive en plus dans l'application Gemini sur mobile. Duplex 1 est surtout optimisé pour l'anglais. Pour Duplex 1, l'annonce ne mentionne que AI Studio et l'API pour développeurs.",
+    "Les performances sont des chiffres annoncés par Google : Duplex 1 est classé premier sur l'indice Speech-to-Speech d'Artificial Analysis, un comparateur tiers, et obtient 88,4 % de moyenne sur Full-Duplex-Bench v1.5, un test d'interruptions et de bruits de fond. Google introduit aussi son propre test, LiveAV-Bench, pour mesurer l'audio et la vidéo ensemble. Nous n'avons pas vérifié ces résultats de façon indépendante."
+  ],
+  "pour_toi": "Rien à faire tout de suite si tu utilises l'application Gemini : la mise à jour de Gemini Live 1 se déploie. Si tu veux voir la différence, ouvre Google AI Studio et teste Duplex 1 en anglais : interromps-le, ou montre-lui un croquis à la caméra pendant qu'il parle.",
+  "termes": [
+    {
+      "mot": "Full-duplex",
+      "def": "Comme un vrai téléphone : chacun peut parler et écouter en même temps, au lieu de parler chacun son tour."
+    },
+    {
+      "mot": "Google AI Studio",
+      "def": "Un site de Google où l'on essaie ses modèles d'IA sans écrire de programme complet."
+    },
+    {
+      "mot": "Benchmark",
+      "def": "Un test standardisé qui sert à comparer des modèles entre eux."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google DeepMind — Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "date": "2026-12-16",
+      "consulte": "2026-12-17",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}

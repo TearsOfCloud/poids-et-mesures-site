@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-10",
+  "heure": "08:20",
+  "rubrique": "outils",
+  "titre": "Google lance Nano Banana 3 : modifier un objet d'une image sans toucher au reste",
+  "resume": "Le nouveau modèle d'images de Google permet, selon l'entreprise, d'isoler un objet, de séparer une image en calques et d'obtenir des fonds transparents. Disponible dès le 8 décembre 2026.",
+  "en_clair": [
+    "Le 8 décembre 2026, Google annonce Nano Banana 3, son nouveau modèle pour créer et retoucher des images. Selon Google, il reconnaît les objets d'une image : un tap, un dessin ou une description suffit pour en isoler un et le modifier pendant que le reste de la scène reste intact.",
+    "Google annonce aussi la découpe d'une image « à plat » en calques (fond, objets, texte), la génération de fonds transparents pour des stickers ou des logos, le choix d'une couleur par code hexadécimal, des retouches enchaînées en gardant personnages et produits reconnaissables, et un agrandissement jusqu'à 4K ou 8K. Pour des fichiers vectoriels à texte modifiable, il faut passer par l'API ou l'outil Flow.",
+    "Tout ceci est ce que Google annonce : je n'ai pas vu de test indépendant, donc rien ne dit encore à quel point ces fonctions marchent bien en pratique. Chaque image créée ou modifiée porte un filigrane invisible (SynthID) et des informations d'origine (C2PA), vérifiables dans l'application Gemini, Google Search ou Chrome."
+  ],
+  "pour_toi": "Si tu retouches des visuels, essaie dans l'application Gemini ou dans Google Search (ouverts à tous selon Google, avec des fonctions variables selon le produit) : demande de changer un seul élément, par exemple la couleur d'un objet, et vérifie que le reste n'a pas bougé. Certaines fonctions et outils demandent un abonnement Google AI Pro ou Ultra.",
+  "termes": [
+    {
+      "mot": "Calque",
+      "def": "Une couche transparente d'une image : on peut modifier une couche sans toucher aux autres."
+    },
+    {
+      "mot": "Fond transparent",
+      "def": "Une image sans arrière-plan, qu'on peut poser sur n'importe quel autre visuel."
+    },
+    {
+      "mot": "SynthID",
+      "def": "Un filigrane invisible que Google ajoute aux images créées par son IA, pour les reconnaître ensuite."
+    },
+    {
+      "mot": "C2PA",
+      "def": "Un standard qui joint à une image des informations sur son origine et ses modifications."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google DeepMind — Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "date": "2026-12-08",
+      "consulte": "2026-12-10",
+      "type": "primaire"
+    },
+    {
+      "nom": "Google — Create and edit images in Search with Nano Banana 3",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "date": "2026-12-08",
+      "consulte": "2026-12-10",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}

@@ -166,8 +166,31 @@ def card_html(a, root):
     )
 
 
-def head(title, desc, root, path, extra=""):
+def seo_desc(desc, n=158):
+    """Description de recherche : sans la mention « Source : … », coupée proprement vers 160 caractères."""
+    d = re.sub(r"\s+", " ", desc.split(". Source")[0]).strip()
+    if not d.endswith((".", "!", "?", "…")) and desc != d:
+        d += "."
+    if len(d) <= n:
+        return d
+    cut = d[:n].rsplit(" ", 1)[0].rstrip(",;:. ")
+    return cut + "…"
+
+
+def seo_title(title, suffix=" · Poids & Mesures", n=65):
+    """Titre de recherche : garde le suffixe de marque seulement s'il tient dans ~60 caractères."""
+    if title.endswith(suffix) and len(title) > n:
+        return title[: -len(suffix)]
+    return title
+
+
+def head(title, desc, root, path, extra="", og_type="website", published=None, noindex=False):
     url = SITE["url"].rstrip("/") + "/" + path
+    title = seo_title(title)
+    desc = seo_desc(desc)
+    robots = '<meta name="robots" content="noindex,follow">\n' if noindex else ""
+    canon = "" if noindex else f'<link rel="canonical" href="{esc(url)}">\n'
+    pub = f'<meta property="article:published_time" content="{esc(published)}">\n' if published else ""
     return f"""<!doctype html>
 <html lang="fr">
 <head>
@@ -175,15 +198,20 @@ def head(title, desc, root, path, extra=""):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
-<link rel="canonical" href="{esc(url)}">
-<meta property="og:type" content="website">
+{robots}{canon}<meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="Poids &amp; Mesures">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{esc(SITE['url'].rstrip('/'))}/assets/og.png">
 <meta property="og:url" content="{esc(url)}">
 <meta property="og:locale" content="fr_FR">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Poids &amp; Mesures, on pèse ce que l'IA fait vraiment">
+{pub}<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{esc(SITE['url'].rstrip('/'))}/assets/og.png">
 <link rel="alternate" type="application/rss+xml" title="Poids &amp; Mesures" href="{root}rss.xml">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{root}assets/site.css">
@@ -191,7 +219,7 @@ def head(title, desc, root, path, extra=""):
 """
 
 
-def page(path, title, desc, view_id, view_html, ctx, nav="", extra=""):
+def page(path, title, desc, view_id, view_html, ctx, nav="", extra="", og_type="website", published=None):
     root = "../" * path.count("/") if path.endswith("/") else "../" * path.count("/")
     root = root or ""
     fil = ctx["fil"]
@@ -200,7 +228,7 @@ def page(path, title, desc, view_id, view_html, ctx, nav="", extra=""):
         fil_html=fil, social_html=social_html(root), editeur=esc(SITE["editeur"]),
     )
     body = body.replace("{{root}}", root)
-    out = head(title, desc, root, path, extra) + f'<body data-page="{nav}">\n' + body + f'\n<script src="{root}assets/site.js"></script>\n<script src="{root}assets/radio.js"></script>\n</body>\n</html>\n'
+    out = head(title, desc, root, path, extra, og_type, published) + f'<body data-page="{nav}">\n' + body + f'\n<script src="{root}assets/site.js"></script>\n<script src="{root}assets/radio.js"></script>\n</body>\n</html>\n'
     dest = DIST / path / "index.html" if path else DIST / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(out, encoding="utf8")
@@ -208,6 +236,27 @@ def page(path, title, desc, view_id, view_html, ctx, nav="", extra=""):
 
 def jsonld(d):
     return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>\n"
+
+
+def crumbs(items):
+    base = SITE["url"].rstrip("/")
+    return {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i, "name": n, "item": base + "/" + u} for i, (n, u) in enumerate(items, 1)]}
+
+
+def pub_org():
+    base = SITE["url"].rstrip("/")
+    return {"@type": "Organization", "name": "Poids & Mesures", "url": base + "/",
+            "logo": {"@type": "ImageObject", "url": base + "/assets/og.png"}}
+
+
+def article_ld(kind, titre, date, desc, path, section):
+    base = SITE["url"].rstrip("/")
+    return jsonld({"@context": "https://schema.org", "@graph": [
+        {"@type": kind, "headline": titre, "datePublished": date, "dateModified": date, "inLanguage": "fr",
+         "description": seo_desc(desc), "image": base + "/assets/og.png", "mainEntityOfPage": base + "/" + path,
+         "author": {"@type": "Organization", "name": "Poids & Mesures", "url": base + "/"}, "publisher": pub_org()},
+        crumbs([("Accueil", ""), (section[0], section[1]), (titre, path)])]})
 
 
 # ---------- pages ----------
@@ -239,7 +288,7 @@ def build():
     fil_items = "".join(f'<a href="{{{{root}}}}breves/{b["slug"]}/">{esc(b["titre"])}</a>' for b in last) or '<a href="{{root}}methode/">Les premières brèves arrivent bientôt</a>'
     ctx = {"fil": fil_items * 2}
     une = next((a for a in articles if a.get("une")), articles[0] if articles else None)
-    base_desc = "L'actu de l'IA expliquée pour tout le monde, sources à l'appui. Et une radio à venir."
+    base_desc = "L'actu de l'IA expliquée pour tout le monde, sources à l'appui. Articles, brèves sourcées et une webradio."
 
     # accueil
     others = [a for a in articles if a is not une][:2]
@@ -271,7 +320,11 @@ def build():
     home = home.replace('<div class="sec-h"><h2>Les <em>brèves</em></h2>', '<div class="sec-h"><h2>Les <em>brèves</em></h2>', 1)
     if len(breves) > len(last):
         home = home.replace('<aside class="mot', '<p style="margin:0 0 18px"><a class="mono" href="{{root}}breves/" style="text-decoration:underline">Toutes les brèves →</a></p>\n   <aside class="mot', 1) if False else home
-    page("", "Poids & Mesures · On pèse ce que l'IA fait vraiment", base_desc, "v-home", home, ctx, "home")
+    base = SITE["url"].rstrip("/")
+    home_ld = jsonld({"@context": "https://schema.org", "@graph": [
+        {"@type": "WebSite", "name": "Poids & Mesures", "url": base + "/", "inLanguage": "fr", "description": SITE["accroche"]},
+        {**pub_org(), "sameAs": list(SITE.get("reseaux", {}).values())}]})
+    page("", "Poids & Mesures · On pèse ce que l'IA fait vraiment", base_desc, "v-home", home, ctx, "home", home_ld)
 
     # articles
     page("articles/", "Les articles · Poids & Mesures", "Tout ce qu'on a pesé : les bases, les anecdotes, les tests.", "v-articles",
@@ -288,10 +341,9 @@ def build():
             vid = (f'<a class="piece video" href="{esc(a["video"])}" rel="noopener" target="_blank" aria-label="Voir la vidéo" style="padding:16px;display:grid;margin-bottom:24px">'
                    f'<span class="phone"><span class="t">{esc(a["titre"])}</span><img src="{{{{root}}}}assets/img/laptop.png" alt=""><span class="pl">▶</span><span class="ru"></span></span>'
                    '<span><span class="mono c-corail">Voir en vidéo</span><b style="display:block;font-size:19px;letter-spacing:-.02em;line-height:1.15;margin:6px 0">L\'histoire en 80 secondes</b><span class="mono c-gris">Reel · @poidsetmesuresia</span></span></a>')
-        ld = jsonld({"@context": "https://schema.org", "@type": "Article", "headline": a["titre"], "datePublished": a["date"], "inLanguage": "fr",
-                     "description": a["description"], "publisher": {"@type": "Organization", "name": "Poids & Mesures"}})
+        ld = article_ld("Article", a["titre"], a["date"], a["description"], f"articles/{a['slug']}/", ("Articles", "articles/"))
         page(f"articles/{a['slug']}/", a["titre"] + " · Poids & Mesures", a["description"], "v-article",
-             fill(a["page"], video_html=vid, next_html=nxt), ctx, "articles", ld)
+             fill(a["page"], video_html=vid, next_html=nxt), ctx, "articles", ld, "article", a["date"])
 
     # brèves
     lst = "".join(breve_html(b, "{{root}}") for b in breves) or '<p class="empty">Les premières brèves arrivent bientôt.</p>'
@@ -326,9 +378,8 @@ def build():
    <div class="transp"><b>Comment cette brève a été faite.</b> Écrite par une IA à partir des sources ci-dessus, sous la responsabilité de l'éditeur. {relu} <a href="{{{{root}}}}correctifs/" style="text-decoration:underline">Voir les correctifs</a>.</div>
   </div>
  </article></div>"""
-        ld = jsonld({"@context": "https://schema.org", "@type": "NewsArticle", "headline": b["titre"], "datePublished": b["date"], "inLanguage": "fr",
-                     "description": b["resume"], "publisher": {"@type": "Organization", "name": "Poids & Mesures"}})
-        page(f"breves/{b['slug']}/", b["titre"] + " · Poids & Mesures", b["resume"], "v-breve", view, ctx, "home", ld)
+        ld = article_ld("NewsArticle", b["titre"], b["date"], b["resume"], f"breves/{b['slug']}/", ("Brèves", "breves/"))
+        page(f"breves/{b['slug']}/", b["titre"] + " · Poids & Mesures", b["resume"], "v-breve", view, ctx, "home", ld, "article", b["date"])
 
 
     # pages de prompts à copier (URL courte et stable, ex. lien en bio)
@@ -380,9 +431,10 @@ def build():
          f'<h2>Hébergeur</h2><p>{esc(SITE["hebergeur"])}</p><h2>Contenus</h2><p>Ce média est produit par une intelligence artificielle : les articles et brèves sont écrits par l\'IA à partir de sources citées, sous la responsabilité de l\'éditeur. '
          'La voix de la radio est une voix de synthèse et la musique est générée par IA. Les marques citées appartiennent à leurs propriétaires. Aucun cookie de suivi n\'est déposé ; les polices sont hébergées sur ce site.</p></div></div></div>',
          ctx, "")
+    base404 = SITE["url"].rstrip("/") + "/"
     (DIST / "404.html").write_text(
-        head("Page introuvable · Poids & Mesures", "Cette page n'existe pas.", "/" + SITE["url"].split("/", 3)[-1].strip("/") + "/" if "github.io" in SITE["url"] else "/", "404.html")
-        + '<body><main style="max-width:640px;margin:20vh auto;padding:0 20px"><h1 style="font-size:56px">Page <em>introuvable</em></h1><p style="margin-top:16px"><a href="./" style="text-decoration:underline">Retour à l\'accueil</a></p></main></body></html>', encoding="utf8")
+        head("Page introuvable · Poids & Mesures", "Cette page n'existe pas.", "/" + SITE["url"].split("/", 3)[-1].strip("/") + "/" if "://" in SITE["url"] and SITE["url"].split("/", 3)[-1].strip("/") else "/", "404.html", noindex=True)
+        + f'<body><main style="max-width:640px;margin:20vh auto;padding:0 20px"><h1 style="font-size:56px">Page <em>introuvable</em></h1><p style="margin-top:16px"><a href="{base404}" style="text-decoration:underline">Retour à l\'accueil</a></p></main></body></html>', encoding="utf8")
 
     # RSS + sitemap
     base = SITE["url"].rstrip("/")
@@ -393,11 +445,13 @@ def build():
         f"<item><title>{esc(t)}</title><link>{u}</link><guid>{u}</guid><pubDate>{format_datetime(datetime.fromisoformat(d + 'T' + h + ':00+00:00'))}</pubDate><description>{esc(desc)}</description></item>"
         for d, h, t, u, desc in items[:40])
     (DIST / "rss.xml").write_text(
-        '<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Poids &amp; Mesures</title>'
+        f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><atom:link href="{base}/rss.xml" rel="self" type="application/rss+xml"/><title>Poids &amp; Mesures</title>'
         f"<link>{base}/</link><description>{esc(SITE['accroche'])}. L'actu de l'IA expliquée pour tout le monde, sources à l'appui.</description><language>fr-fr</language>{rss}</channel></rss>", encoding="utf8")
+    lastmod = {f"articles/{a['slug']}/": a["date"] for a in articles}
+    lastmod.update({f"breves/{b['slug']}/": b["date"] for b in breves})
     urls = [""] + ["articles/", "breves/", "radio/", "methode/", "correctifs/", "mentions-legales/"] + [f"articles/{a['slug']}/" for a in articles] + [f"breves/{b['slug']}/" for b in breves] + [f"{x}/" for x in prompt_slugs]
     (DIST / "sitemap.xml").write_text(
-        '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{base}/{u}</loc></url>" for u in urls) + "</urlset>", encoding="utf8")
+        '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{base}/{u}</loc>" + (f"<lastmod>{lastmod[u]}</lastmod>" if u in lastmod else "") + "</url>" for u in urls) + "</urlset>", encoding="utf8")
     (DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n")
     print(f"site construit dans {DIST} ({len(urls)} pages)")
 

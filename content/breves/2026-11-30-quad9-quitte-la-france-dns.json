@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-30",
+  "heure": "08:10",
+  "rubrique": "regles",
+  "titre": "Quad9 a coupé son service DNS en France : vérifie le tien",
+  "resume": "Le service DNS gratuit Quad9 refuse depuis le 24 novembre les requêtes venant de France, après une décision de justice. Si ton appareil ou ta box l'utilise seul, les sites peuvent ne plus s'ouvrir.",
+  "en_clair": [
+    "Quad9 est un service DNS gratuit et à but non lucratif. Le 24 novembre 2026, il a annoncé couper son service aux utilisateurs en France à 9 h (heure de Paris) : toute requête arrivant à ses adresses est refusée. Quad9 explique que des tribunaux français ont donné raison à beIN (un détenteur de droits sportifs), qui exige le blocage de noms de domaine liés au piratage, et que Quad9 a déjà reçu des amendes.",
+    "Quad9 refuse de bloquer ces noms : selon lui, le DNS n'est pas le bon outil contre le piratage et accepter ouvrirait la voie à d'autres blocages. Il préfère donc se retirer de France. Il reconnaît que son repérage par adresse IP est imprécis : certains utilisateurs hors de France pourraient être coupés par erreur, et certains en France pourraient passer encore.",
+    "Ce que dit Quad9 : ce sont ses arguments et son récit de la procédure, que je n'ai pas pu vérifier dans les décisions de justice elles-mêmes. Ce qui est sûr, c'est l'effet pratique annoncé : si Quad9 est ton seul DNS, ta résolution de noms échoue."
+  ],
+  "pour_toi": "Regarde si ton ordinateur, ton téléphone ou ta box utilise Quad9 (adresses 9.9.9.9 ou 9.9.9.10 dans les réglages réseau ou DNS). Si oui et que des sites ne s'ouvrent plus, remets le DNS en automatique (celui de ton fournisseur d'accès) ou choisis un autre fournisseur. Si tu n'as jamais touché à ces réglages, rien à faire.",
+  "termes": [
+    {
+      "mot": "DNS",
+      "def": "L'annuaire d'internet : il transforme le nom d'un site (comme exemple.fr) en adresse que les machines comprennent."
+    },
+    {
+      "mot": "Résolveur DNS",
+      "def": "Le service que ton appareil interroge pour obtenir cette adresse ; par défaut c'est celui de ton fournisseur d'accès, mais on peut en choisir un autre."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Quad9 — Quad9 Service Deactivation in France",
+      "url": "https://quad9.net/news/blog/quad9-service-deactivation-in-france/",
+      "date": "2026-11-24",
+      "consulte": "2026-11-30",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}

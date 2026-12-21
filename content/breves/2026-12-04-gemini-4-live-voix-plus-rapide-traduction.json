@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-04",
+  "heure": "08:40",
+  "rubrique": "outils",
+  "titre": "Gemini 4 Live : une voix qui répond plus vite et une traduction en direct accélérée",
+  "resume": "Google présente Gemini 4 Live et Live Translate : réponse vocale en 0,39 s selon Google, traduction en direct dans plus de 70 langues. Chiffres de Google.",
+  "en_clair": [
+    "Le 2 décembre, Google présente Gemini 4 Live (conversation vocale avec l'IA) et Gemini 4 Live Translate (traduction de la parole en direct). Gemini 4 Live est déjà dans l'application Gemini et dans Antigravity, et arrive dans la recherche Google. Live Translate arrive dans Google Traduction et Google Meet.",
+    "Ce que Google dit : le délai avant le premier son passe de plus d'une seconde à 0,39 seconde, soit plus de trois fois plus vite que Gemini 3.8 Live. Pour la traduction, l'attente passe de plus de trois secondes à moins de deux, dans plus de 70 langues. Les développeurs peuvent aussi régler le niveau de réflexion, et utiliser plus de 2 000 voix prédéfinies ou cloner une voix.",
+    "Ce qui est mesuré : ces chiffres viennent de tests menés par Google lui-même (par exemple un score de 79,6 % contre 65,1 % pour la version précédente sur un test de tâches vocales, et 1 500 extraits sur 12 paires de langues pour la traduction). Aucune mesure indépendante n'est citée dans l'annonce."
+  ],
+  "pour_toi": "Essaie toi-même : ouvre la conversation vocale de l'application Gemini et pose une question à voix haute, puis compare avec ton assistant habituel. Pour la traduction, teste-la sur une phrase réelle avant de t'y fier pour un échange important.",
+  "termes": [
+    {
+      "mot": "Latence",
+      "def": "Le temps d'attente entre ce que tu dis et le début de la réponse."
+    },
+    {
+      "mot": "Traduction en direct",
+      "def": "Une traduction produite pendant que la personne parle, sans attendre la fin de la phrase."
+    },
+    {
+      "mot": "Clonage de voix",
+      "def": "Reproduire la voix d'une personne à partir d'un échantillon ; ici proposé aux développeurs."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google (blog) — Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "date": "2026-12-02",
+      "consulte": "2026-12-04",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}

@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-17",
+  "segments": [
+    {
+      "id": "journal-2026-12-17",
+      "format": "journal",
+      "titre": "Le journal du dix-sept décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-17-adobe-interrupteur-ia-generative-photoshop-lightroom"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-17-gemini-live-duplex-1-parler-en-meme-temps"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-17-hugging-face-tokenizers-v1-50-fois-plus-rapide"
+        }
+      ],
+      "texte": "Bonjour, c'est le journal de Poids et Mesures pour le dix-sept décembre. Trois sujets : un interrupteur chez Adobe, une I A vocale qui t'écoute pendant qu'elle parle, et un outil discret mais important pour les modèles de langage.\n\nPremier sujet. Adobe ajoute un réglage pour couper d'un coup l'I A générative dans Photoshop et Lightroom. Il s'appelle Enable generative AI features. Une fois décoché, les fonctions qui créent des images, comme le remplissage génératif ou la suppression générative, sont coupées. Il faut avoir mis le logiciel à jour. Attention, selon Adobe, ce réglage ne supprime pas les informations d'I A déjà présentes dans tes anciens fichiers, et il ne coupe pas les fonctions d'I A des modules complémentaires d'autres éditeurs. Les outils d'I A qui ne génèrent pas d'image, comme la sélection automatique du sujet, restent disponibles. Et l'I A générative reste activée par défaut. Adobe annonce la suite pour Illustrator, InDesign, puis Premiere, mais ce n'est pas encore livré. Si ton client ou ton média exige du travail sans I A générative, c'est le réglage à connaître.\n\nDeuxième sujet. Google DeepMind présente Gemini Live Duplex un, une I A vocale conçue pour parler, écouter et voir en même temps. Aujourd'hui, la plupart des assistants vocaux fonctionnent au tour par tour : tu finis ta phrase, ils répondent, et un simple oui de ta part peut les couper. Selon Google, Duplex un peut glisser de petits signes d'écoute, te laisser l'interrompre, ou intervenir pour relever une erreur. Il est à essayer dans Google AI Studio, surtout en anglais. Google annonce des résultats très bons sur des tests d'interruptions, mais ces chiffres viennent de Google, et nous ne les avons pas vérifiés de façon indépendante.\n\nTroisième sujet, plus technique. Avant qu'un modèle de langage lise ton texte, un programme le découpe en petits morceaux et les transforme en numéros. C'est le rôle de tokenizers, une bibliothèque libre de Hugging Face, qui publie sa première version stable. Selon Hugging Face, elle est jusqu'à cinquante fois plus rapide que la précédente et consomme beaucoup moins de mémoire. Ces chiffres viennent de Hugging Face. L'équipe reconnaît aussi des limites : certaines fonctions manquent encore, et la bibliothèque transformers utilise toujours l'ancienne version. Si tu n'es qu'utilisateur, rien à faire. Si tu développes, lis le guide de migration avant de passer à la nouvelle version.\n\nVoilà pour le journal. À demain."
+    },
+    {
+      "id": "breve-adobe-interrupteur-ia-generative",
+      "format": "breve",
+      "titre": "Adobe : un interrupteur pour couper l'I A générative",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-17-adobe-interrupteur-ia-generative-photoshop-lightroom"
+        }
+      ],
+      "texte": "Adobe ajoute un réglage pour couper d'un coup l'I A générative dans Photoshop et Lightroom. Il s'appelle Enable generative AI features, et il faut avoir mis le logiciel à jour. Une fois décoché, les fonctions qui créent des images, comme le remplissage génératif, sont coupées. Selon Adobe, il ne supprime pas les informations d'I A déjà présentes dans tes anciens fichiers, et il ne coupe pas les fonctions d'I A des modules complémentaires d'autres éditeurs. L'I A générative reste activée par défaut. Si ton client ou ton média exige du travail sans I A générative : mets à jour, ouvre les préférences, décoche le réglage, et vérifie aussi tes anciens fichiers."
+    },
+    {
+      "id": "breve-gemini-live-duplex",
+      "format": "breve",
+      "titre": "Gemini Live Duplex un : une I A qui écoute en parlant",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-17-gemini-live-duplex-1-parler-en-meme-temps"
+        }
+      ],
+      "texte": "Google DeepMind présente Gemini Live Duplex un, une I A vocale qui parle, écoute et voit en même temps. La plupart des assistants fonctionnent au tour par tour : un simple oui de ta part peut les couper. Selon Google, Duplex un peut glisser de petits signes d'écoute, te laisser l'interrompre, ou intervenir pour relever une erreur. Il est à essayer dans Google AI Studio, surtout en anglais. Les bons résultats annoncés sur des tests d'interruptions viennent de Google, et nous ne les avons pas vérifiés de façon indépendante. Si tu veux voir la différence : interromps-le, ou montre-lui un croquis à la caméra pendant qu'il parle."
+    },
+    {
+      "id": "breve-hugging-face-tokenizers",
+      "format": "breve",
+      "titre": "Hugging Face publie tokenizers un point zéro",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-17-hugging-face-tokenizers-v1-50-fois-plus-rapide"
+        }
+      ],
+      "texte": "Hugging Face publie la première version stable de tokenizers, la bibliothèque libre qui découpe ton texte en petits morceaux, les tokens, avant qu'un modèle de langage le lise. Selon Hugging Face, elle est jusqu'à cinquante fois plus rapide que la précédente et utilise beaucoup moins de mémoire. Ces chiffres viennent de Hugging Face. L'équipe note des limites : certaines fonctions manquent, et transformers utilise encore l'ancienne version. Si tu n'es qu'utilisateur, rien à faire. Si tu développes, lis le guide de migration avant de passer à la nouvelle version."
+    },
+    {
+      "id": "titres-2026-12-17",
+      "format": "titres",
+      "titre": "Les titres du dix-sept décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-17-adobe-interrupteur-ia-generative-photoshop-lightroom"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-17-gemini-live-duplex-1-parler-en-meme-temps"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-17-hugging-face-tokenizers-v1-50-fois-plus-rapide"
+        }
+      ],
+      "texte": "Les titres du jour. Adobe ajoute un interrupteur pour couper l'I A générative dans Photoshop et Lightroom, activée par défaut. Google présente Gemini Live Duplex un, une I A vocale qui t'écoute pendant qu'elle parle, selon ses propres tests. Et Hugging Face publie tokenizers un point zéro, annoncé jusqu'à cinquante fois plus rapide."
+    },
+    {
+      "id": "mot-pese-full-duplex",
+      "format": "bases",
+      "titre": "Le mot pesé : full-duplex",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-17-gemini-live-duplex-1-parler-en-meme-temps"
+        }
+      ],
+      "texte": "Le mot pesé du jour : le full-duplex. C'est un mode de conversation où chacun peut parler et écouter en même temps, comme au téléphone entre deux personnes. À l'inverse, le tour par tour fonctionne comme un talkie-walkie : l'un parle, l'autre attend. Selon Google, son nouveau modèle vocal Duplex un est conçu en full-duplex, ce qui lui permet de te laisser l'interrompre. Le bon réflexe : quand une I A vocale se dit naturelle, teste-la en l'interrompant en pleine phrase."
+    }
+  ]
+}

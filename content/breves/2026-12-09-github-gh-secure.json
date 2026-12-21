@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-09",
+  "heure": "08:20",
+  "rubrique": "outils",
+  "titre": "GitHub propose gh secure pour activer cinq protections d'un dépôt public d'un coup",
+  "resume": "Le GitHub Security Lab publie gh secure, une extension gratuite qui vérifie et active les réglages de sécurité de base d'un dépôt public.",
+  "en_clair": [
+    "Le 8 décembre 2026, GitHub présente gh secure, une extension gratuite de sa commande gh, créée par son équipe de sécurité (GitHub Security Lab). Elle contrôle les réglages de sécurité d'un dépôt public de code et propose d'activer ceux qui manquent.",
+    "Elle couvre cinq points : protection de la branche principale, signalement privé de vulnérabilités, détection de mots de passe et clés oubliés dans le code (avec blocage à l'envoi), Dependabot (alertes et mises à jour de sécurité des dépendances) et l'analyse de code CodeQL. Il faut être administrateur du dépôt. L'outil ne change jamais le code, seulement les réglages.",
+    "Limites données par GitHub : les alertes ne bloquent pas les fusions sans réglage à part, aucun fichier SECURITY.md n'est créé, et une clé déjà publiée doit être révoquée, pas seulement supprimée du dernier commit. Je n'ai pas testé l'outil."
+  ],
+  "pour_toi": "Si tu as un dépôt public sur GitHub : installe avec « gh extension install GitHubSecurityLab/gh-secure », lance d'abord « gh secure --dry-run » pour voir ce qui changerait sans rien appliquer, puis « gh secure --yes » si tout te convient. Sinon, rien à faire.",
+  "termes": [
+    {
+      "mot": "Dépôt",
+      "def": "Le dossier en ligne qui contient le code d'un projet et son historique."
+    },
+    {
+      "mot": "Dependabot",
+      "def": "Un robot de GitHub qui prévient quand une brique de code utilisée par ton projet a une faille connue."
+    },
+    {
+      "mot": "CodeQL",
+      "def": "Un outil qui lit le code à la recherche de failles de sécurité typiques."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "GitHub Blog — Secure your repository in two minutes with gh secure",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "date": "2026-12-08",
+      "consulte": "2026-12-09",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}

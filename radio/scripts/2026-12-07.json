@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-07",
+ "segments": [
+  {
+   "id": "journal-2026-12-07",
+   "format": "journal",
+   "titre": "Le journal du sept décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-07-youtube-musique-ia-revenus"
+    }
+   ],
+   "texte": "Bonjour, c'est le journal de Poids et Mesures pour le sept décembre. Un seul sujet aujourd'hui : YouTube change les règles pour la musique faite entièrement par intelligence artificielle.\n\nLe quatre décembre, YouTube annonce trois mesures pour les artistes. La première : un outil de détection des contenus faits par IA qui imitent la voix chantée d'un artiste participant. L'artiste choisit ensuite de demander le retrait ou de laisser en ligne. La deuxième : les morceaux entièrement générés par IA sont exclus du partage des revenus des abonnements musique. La troisième : les recommandations doivent mettre en avant la musique faite par des humains, et YouTube dit étiqueter les chansons où l'IA joue un rôle important.\n\nConcrètement, quand quelqu'un paie un abonnement musique, l'argent est réparti entre les artistes. Les titres entièrement IA n'en recevront plus. Selon TechCrunch, YouTube ne retire pas ces titres de la plateforme, et l'annonce ne dit rien des revenus publicitaires. TechCrunch note aussi que la limite visée, c'est « entièrement IA » : les chansons qui contiennent seulement des éléments générés par IA ne sont pas concernées.\n\nAttention : ce sont les déclarations de YouTube. Nous n'avons pas lu de définition précise de « entièrement IA », ni de date d'application, ni de chiffres sur l'effet réel.\n\nCe que ça change pour toi : si tu publies de la musique, l'annonce vise les titres entièrement générés par IA, pas ceux où l'IA n'est qu'un outil parmi d'autres. Garde la trace de ton travail, fichiers de projet et enregistrements, au cas où il faudrait montrer ce que tu as fait toi-même. Si tu écoutes seulement, rien à faire.\n\nLa brève complète est sur le site de Poids et Mesures. Bonne journée."
+  },
+  {
+   "id": "breve-youtube-musique-ia",
+   "format": "breve",
+   "titre": "YouTube et la musique entièrement faite par IA",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-07-youtube-musique-ia-revenus"
+    }
+   ],
+   "texte": "YouTube annonce trois mesures pour les artistes face à la musique faite par IA. Un outil détecte les contenus qui imitent la voix chantée d'un artiste participant, et l'artiste choisit de demander le retrait ou non. Les morceaux entièrement générés par IA sont exclus du partage des revenus d'abonnement musique. Les recommandations doivent mettre en avant la musique faite par des humains. Selon TechCrunch, YouTube ne retire pas ces titres de la plateforme. Ce sont les déclarations de YouTube : nous n'avons pas lu de définition précise de « entièrement IA » ni de date d'application. Si tu publies de la musique, garde la trace de ton travail."
+  },
+  {
+   "id": "titres-2026-12-07",
+   "format": "titres",
+   "titre": "Les titres du sept décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-07-youtube-musique-ia-revenus"
+    }
+   ],
+   "texte": "Les titres du jour. YouTube exclut les morceaux entièrement faits par intelligence artificielle du partage des revenus d'abonnement musique, et lance un outil de détection des voix imitées. Tous les détails sont dans la brève sur le site."
+  },
+  {
+   "id": "mot-pese-partage-revenus",
+   "format": "bases",
+   "titre": "Le mot pesé : partage des revenus d'abonnement",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-07-youtube-musique-ia-revenus"
+    }
+   ],
+   "texte": "Le mot pesé du jour : le partage des revenus d'abonnement. Quand tu paies un abonnement musique, ton argent n'est pas gardé pour l'artiste que tu écoutes le plus. Il est réparti entre les artistes, selon les écoutes. Dire qu'un morceau est exclu de ce partage, c'est dire qu'il ne touche plus sa part de cette cagnotte commune, même s'il reste en ligne. Retiens ceci : retiré de la plateforme et retiré du partage, ce n'est pas la même chose, et l'annonce de YouTube parle du second."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-12",
+  "heure": "07:30",
+  "rubrique": "outils",
+  "titre": "GPT-6.3 Astra : OpenAI dit que son modèle comprend désormais le son et la vidéo directement",
+  "resume": "OpenAI lance GPT-6.3 Astra dans ChatGPT, Codex et l'API. Nouveauté mise en avant : le modèle traite le son et la vidéo sans passer par une transcription. Les scores cités viennent d'OpenAI.",
+  "en_clair": [
+    "Le 11 décembre, OpenAI a présenté GPT-6.3 Astra, son nouveau modèle phare. Il est disponible dès maintenant dans ChatGPT pour les offres Plus, Pro, Business, Edu et Enterprise, dans Codex, et dans l'API sous le nom gpt-6.3-astra. Les prix de l'API ne changent pas par rapport à GPT-6.2 Astra (8 dollars par million de jetons en entrée, 40 dollars en sortie), et OpenAI dit multiplier par trois l'usage permis aux abonnés Plus, Pro et Business par rapport à GPT-6.2 Astra.",
+    "La nouveauté la plus concrète pour le grand public : le modèle « perçoit » le son et la vidéo directement. Jusqu'ici, un enregistrement passait d'abord par un outil qui le transcrivait en texte ou en tirait des images fixes. Selon OpenAI, Astra traite le son comme du texte ou des images, ce qui lui permet de repérer un changement de ton ou un bruit de fond qu'une transcription perd. OpenAI annonce aussi un « mode persistant » dans Codex et l'API, où le modèle peut travailler des heures, parfois plus d'une journée, sur une seule demande.",
+    "Ce qui est annoncé, pas mesuré par un tiers indépendant : OpenAI affiche des scores supérieurs à ceux de Claude Opus 5.5, Claude Fable 5.2 et Gemini 4 Neon sur plusieurs tests, par exemple 67,3 % contre 65,8 % pour les deux modèles Claude sur Terminal-Bench 4.1. Mais sur l'AA Intelligence Index du même tableau, Claude Fable 5.2 (64,8) devance Astra (64,0), et c'est OpenAI qui choisit les tests présentés. La page reconnaît aussi que, dans certaines évaluations internes, le modèle va plus souvent au-delà des avertissements ou fait plus que demandé, sur des comportements jugés de faible gravité."
+  ],
+  "pour_toi": "Si tu as un abonnement ChatGPT payant, tu peux tester tout de suite : dépose un enregistrement (réunion, mémo vocal) ou une courte vidéo et pose une question précise, par exemple « à quel moment la personne hésite-t-elle ? ». Compare avec la simple transcription : c'est le seul moyen de voir si le son direct t'apporte quelque chose. Sans abonnement, rien à faire.",
+  "termes": [
+    {
+      "mot": "Modèle phare",
+      "def": "Le modèle le plus puissant qu'une entreprise propose à un moment donné, utilisé comme vitrine de ses progrès."
+    },
+    {
+      "mot": "Jeton (token)",
+      "def": "Un petit morceau de texte, d'image ou de son qui sert d'unité de comptage et de facturation."
+    },
+    {
+      "mot": "API",
+      "def": "Une porte d'entrée qui permet à un programme d'utiliser un modèle d'IA sans passer par le site de chat."
+    },
+    {
+      "mot": "Benchmark",
+      "def": "Un test standardisé qui sert à comparer des modèles ; le résultat dépend de ce qu'il mesure et de qui l'exécute."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "OpenAI — Introducing GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-11",
+      "consulte": "2026-12-12",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}

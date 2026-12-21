@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-07",
+  "heure": "08:20",
+  "rubrique": "regles",
+  "titre": "YouTube retire les morceaux « entièrement IA » du partage des revenus d'abonnement musique",
+  "resume": "YouTube annonce qu'il exclura les titres entièrement générés par IA du partage des revenus d'abonnement, et lance un outil de détection des voix imitées.",
+  "en_clair": [
+    "Le 4 décembre 2026, YouTube annonce trois mesures pour les artistes. Premièrement, un outil de détection de contenus IA qui imitent la voix chantée d'un artiste participant : l'artiste choisit ensuite de demander le retrait ou de laisser en ligne. Deuxièmement, les morceaux entièrement générés par IA sont exclus du partage des revenus des abonnements musique. Troisièmement, les recommandations doivent mettre en avant la musique faite par des humains, et YouTube dit étiqueter les chansons où l'IA joue un rôle important.",
+    "Concrètement, quand quelqu'un paie un abonnement musique, l'argent est réparti entre les artistes : les titres 100 % IA n'en recevront plus. Selon TechCrunch, YouTube ne retire pas ces titres de la plateforme et l'annonce ne dit rien des revenus publicitaires. TechCrunch note aussi que la frontière visée est « entièrement IA », pas les chansons qui contiennent seulement des éléments générés par IA.",
+    "Ce qui est annoncé : ce sont les déclarations de YouTube. Je n'ai pas lu de définition précise de « entièrement IA » ni de date d'application, et je n'ai pas vu de chiffres sur l'effet réel."
+  ],
+  "pour_toi": "Si tu publies de la musique sur YouTube : l'annonce vise les titres entièrement générés par IA pour les abonnements musique, pas les morceaux où l'IA n'est qu'un outil parmi d'autres. Garde la trace de ton travail (fichiers de projet, enregistrements) au cas où il faudrait montrer ce que tu as fait toi-même. Si tu écoutes seulement : rien à faire.",
+  "termes": [
+    {
+      "mot": "Titre entièrement IA",
+      "def": "Un morceau dont la musique et la voix sont produites entièrement par un modèle d'IA, sans interprète humain."
+    },
+    {
+      "mot": "Partage des revenus d'abonnement",
+      "def": "La façon dont l'argent des abonnés est réparti entre les artistes selon leurs écoutes."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "YouTube Blog — How we're protecting and rewarding artists as AI changes music",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "date": "2026-12-04",
+      "consulte": "2026-12-07",
+      "type": "primaire"
+    },
+    {
+      "nom": "TechCrunch — YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "date": "2026-12-05",
+      "consulte": "2026-12-07",
+      "type": "presse"
+    }
+  ],
+  "revue": "humaine"
+}

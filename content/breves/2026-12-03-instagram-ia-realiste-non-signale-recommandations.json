@@ -1,0 +1,44 @@
+{
+  "heure": "08:00",
+  "rubrique": "regles",
+  "titre": "Instagram : un contenu IA réaliste non signalé n'apparaîtra plus dans les recommandations",
+  "resume": "Depuis le 2 décembre, Instagram exige un label IA aussi pour les photos réalistes, et retire de ses recommandations ce qui est réaliste, généré par IA et non signalé.",
+  "en_clair": [
+    "Le 2 décembre 2026, Instagram annonce une règle plus stricte sur les contenus faits avec l'IA. Les créateurs devaient déjà signaler les vidéos photoréalistes et les voix réalistes générées par IA. Ils doivent désormais aussi signaler les photos photoréalistes.",
+    "Si les systèmes d'Instagram repèrent un contenu de ce type sans label, il devient inéligible aux recommandations (les contenus proposés à des gens qui ne vous suivent pas). Le créateur est prévenu que sa portée est limitée. Il peut ajouter le label, ou demander une révision s'il pense qu'Instagram s'est trompé. Si cela se répète, le profil entier peut être exclu des recommandations. Instagram précise qu'un label n'est pas une pénalité en soi.",
+    "Ce qu'Instagram annonce : ces règles et leur mise en place « à partir d'aujourd'hui ». Ce que personne n'a mesuré : l'efficacité de la détection. Instagram écrit lui-même qu'il est impossible d'identifier tous les contenus IA et que ses systèmes peuvent se tromper. Il n'y a pas de chiffre sur le nombre de contenus concernés. Le critère d'Instagram : si quelqu'un peut raisonnablement prendre le contenu pour une vraie photo, vidéo ou voix enregistrée, il faut un label. Les contenus clairement stylisés (dessin animé, animation) ou avec seulement de petites retouches IA n'en ont pas besoin."
+  ],
+  "pour_toi": "Si tu publies des images faites avec l'IA : demande-toi si quelqu'un pourrait les prendre pour une vraie photo. Si oui, ajoute le label IA avant de publier. Avant de publier, Instagram et l'application Edits affichent désormais un avis si le fichier contient des signaux IA, regarde-le. Si ton contenu est bloqué à tort, tu peux demander une révision depuis ton profil.",
+  "termes": [
+    {
+      "mot": "Recommandations",
+      "def": "Les contenus qu'Instagram montre à des gens qui ne suivent pas encore le compte."
+    },
+    {
+      "mot": "C2PA et IPTC",
+      "def": "Des normes qui inscrivent dans un fichier des informations sur sa fabrication, par exemple le fait qu'une IA l'a produit."
+    },
+    {
+      "mot": "Photoréaliste",
+      "def": "Qui ressemble à s'y méprendre à une vraie photo."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Instagram pour les créateurs — Evolving Our Approach to Labeling AI-Generated Content on Instagram",
+      "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content",
+      "date": "2026-12-02",
+      "consulte": "2026-12-03",
+      "type": "primaire"
+    },
+    {
+      "nom": "The Verge — Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "date": "2026-12-02",
+      "consulte": "2026-12-03",
+      "type": "presse"
+    }
+  ],
+  "date": "2026-12-03",
+  "revue": "humaine"
+}

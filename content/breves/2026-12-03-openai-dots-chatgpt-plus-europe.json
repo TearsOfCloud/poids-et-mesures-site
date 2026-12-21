@@ -1,0 +1,33 @@
+{
+  "heure": "08:15",
+  "rubrique": "outils",
+  "titre": "OpenAI ouvre les « dots », ses assistants proactifs, à ChatGPT Plus et à l'Europe",
+  "resume": "OpenAI annonce que les dots sont disponibles dans le monde sur Plus, Pro, Business, y compris en Espace économique européen, au Royaume-Uni et en Suisse.",
+  "en_clair": [
+    "Le 2 décembre 2026, OpenAI annonce l'arrivée des « dots » dans ChatGPT Plus partout dans le monde, et leur extension à l'Espace économique européen (UE plus Islande, Liechtenstein, Norvège), au Royaume-Uni et à la Suisse. Ils sont disponibles sur les offres Plus, Pro, Business Standard et Business Premium, et activés par défaut sur ChatGPT Enterprise.",
+    "OpenAI décrit un dot comme un assistant personnel « proactif » qui prend en charge des responsabilités dans la durée : il apprend ce qui compte pour vous et cherche à aider avant que vous demandiez. Exemples cités par OpenAI : repérer une hausse inattendue de facture internet et chercher un meilleur tarif, ou noter qu'un produit acheté est moins cher et lancer une demande de remboursement une fois que vous approuvez.",
+    "Ce qu'OpenAI annonce : ces usages sont ses propres exemples, pas des résultats mesurés par un tiers. Je n'ai pas lu de test indépendant, ni le détail de ce à quoi le dot accède (courriels, agenda, etc.). Le prix n'est pas détaillé dans l'annonce lue."
+  ],
+  "pour_toi": "Si tu as ChatGPT Plus, regarde si l'option est apparue dans ton compte. Avant d'en confier une tâche, vérifie à quoi le dot demande l'accès (courriels, messages) et garde la validation avant toute action qui engage de l'argent : l'exemple d'OpenAI lui-même demande ton accord avant un remboursement.",
+  "termes": [
+    {
+      "mot": "Assistant proactif",
+      "def": "Un assistant qui propose de lui-même des actions au lieu d'attendre une question."
+    },
+    {
+      "mot": "Espace économique européen",
+      "def": "L'UE plus l'Islande, le Liechtenstein et la Norvège."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "OpenAI — Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "date": "2026-12-02",
+      "consulte": "2026-12-03",
+      "type": "primaire"
+    }
+  ],
+  "date": "2026-12-03",
+  "revue": "humaine"
+}
