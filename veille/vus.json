@@ -19,6 +19,7 @@
  "https://arstechnica.com/google/2026/11/google-rolls-out-gemini-4-hydrogen-finally-replacing-3-8-flash/",
  "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
  "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/",
+ "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
  "https://arstechnica.com/tech-policy/2026/10/dartmouths-provost-warned-us-about-ai-cheating-but-his-own-ai-use-cost-him-his-job/",
  "https://arstechnica.com/tech-policy/2026/10/doj-exposes-ghost-students-using-ai-to-complete-courses-steal-student-loans/",
  "https://arstechnica.com/tech-policy/2026/11/big-tech-claims-voters-ai-backlash-is-anti-trump-not-anti-tech/",
@@ -244,6 +245,7 @@
  "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
  "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
  "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+ "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
  "https://techcrunch.com/podcast/how-a-blue-wave-midterm-might-reshape-the-ai-industry/",
  "https://techcrunch.com/video/after-the-midterms-is-the-ai-industry-in-for-a-rough-two-years/",
  "https://techcrunch.com/video/open-source-ai-is-booming-hugging-face-explains-who-profits/",
@@ -282,6 +284,7 @@
  "https://www.lemonde.fr/pixels/article/2026/11/28/plongee-dans-le-monde-des-ia-debridees-ces-intelligences-artificielles-dechainees-pouvant-servir-des-desseins-illegaux_6816059_4408996.html",
  "https://www.lemonde.fr/pixels/article/2026/11/30/comment-les-jeux-video-developpes-avec-l-ia-envahissent-la-plateforme-steam_6816680_4408996.html",
  "https://www.lemonde.fr/pixels/article/2026/12/01/ia-anthropic-annonce-ralentir-de-six-semaines-le-rythme-de-developpement-de-son-nouveau-modele_6816814_4408996.html",
+ "https://www.lemonde.fr/pixels/article/2026/12/02/les-contenus-generes-par-ia-doivent-desormais-etre-marques-d-un-filigrane-dans-l-union-europeenne_6817488_4408996.html",
  "https://www.lemonde.fr/sciences/article/2026/10/29/conscience-artificielle-si-l-ia-devient-sentiente-saurons-nous-reconnaitre-ses-droits_6802310_1650684.html",
  "https://www.lemonde.fr/sciences/article/2026/11/05/le-grand-danger-serait-une-vision-de-la-recherche-mathematique-cantonnee-a-sa-partie-la-plus-vulnerable-a-l-ia_6806850_1650684.html",
  "https://www.lemonde.fr/sciences/article/2026/11/06/confrontes-au-seisme-de-l-ia-des-mathematiciens-cherchent-des-pistes-de-cohabitation_6807757_1650684.html",
@@ -362,6 +365,7 @@
  "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
  "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
  "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+ "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
  "https://www.theverge.com/ai-artificial-intelligence/902546/data-centers-ai-energy-power-grids-controversy",
  "https://www.theverge.com/entertainment/1026282/grimes-ai-movie",
  "https://www.theverge.com/gadgets/1013375/muse-charm-gadgets-preview-waveshare-esp32-claude-vibe-code",
@@ -383,8 +387,10 @@
  "https://www.theverge.com/tech/1028871/meta-muse-ai-spaces",
  "https://www.theverge.com/tech/1029338/nvidia-ceo-jensen-huang-china-spy",
  "https://www.theverge.com/tech/1029489/nyt-cooking-ai-assistant-review",
+ "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
  "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
  "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
  "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
- "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+ "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+ "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
 ]
