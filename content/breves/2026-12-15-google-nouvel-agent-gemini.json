@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-15",
+  "heure": "07:35",
+  "rubrique": "outils",
+  "titre": "Google lance un nouvel agent Gemini gratuit, dans un onglet « Agent »",
+  "resume": "Un assistant qui garde une seule conversation, te prévient de lui-même (facture, double réservation) et agit dans Gmail, Agenda et le web. Déploiement dans 4 pays.",
+  "en_clair": [
+    "Le 14 décembre 2026, Google présente le « nouvel agent Gemini » dans l'application Gemini, onglet « Agent ». Au lieu de séparer questions rapides et tâches, tout se passe dans une conversation continue qui se souvient de là où tu t'étais arrêté. Chaque matin, il peut te résumer tes priorités à partir de ta boîte mail et de ton agenda, puis ne te sollicite que si cela en vaut la peine, par exemple une facture impayée avant des frais de retard ou une double réservation.",
+    "Il peut préparer des brouillons dans Gmail, ajouter des échéances à Google Agenda, comparer des prix sur le web, appeler des commerces et te laisser un résumé. Google dit qu'il demande ta confirmation avant les actions importantes comme envoyer un message ou payer, et que le travail sur le web tourne dans des machines virtuelles isolées. Ces fonctions s'appuient sur la connexion à tes applications Google (« Personal Intelligence ») : à toi de choisir lesquelles relier.",
+    "Ce qui est annoncé, pas testé ici : tout vient de Google, je n'ai pas vu de test indépendant. Déploiement progressif et gratuit aux États-Unis, au Canada, en Australie et en Corée du Sud ; d'autres pays début 2027 selon Google. Les appels aux commerces ne sont annoncés qu'aux États-Unis, au Canada, en Australie et en Nouvelle-Zélande, et le paiement par Google Pay qu'aux États-Unis. Des capacités « agent » arrivent aussi dans Gemini Live (la conversation à la voix) dans le monde entier, en 70 langues et dialectes."
+  ],
+  "pour_toi": "En France, l'onglet Agent n'est pas annoncé pour l'instant : rien à faire de plus qu'attendre. Si tu y as accès un jour, relie seulement les applications dont tu as besoin (par exemple l'agenda avant la messagerie) et vérifie chaque message ou paiement avant de valider. Pour tester sans attendre, Gemini Live est annoncé partout : ouvre Gemini sur ton téléphone, touche « Live », filme un objet ou partage ton écran et demande-lui de s'en occuper.",
+  "termes": [
+    {
+      "mot": "Agent (IA)",
+      "def": "Une IA qui ne se contente pas de répondre : elle enchaîne des actions à ta place dans tes applications."
+    },
+    {
+      "mot": "Personal Intelligence",
+      "def": "Le nom que Google donne à la connexion de Gemini à tes applications (mail, agenda, fichiers) pour qu'il connaisse ton contexte."
+    },
+    {
+      "mot": "Machine virtuelle",
+      "def": "Un ordinateur simulé et isolé chez Google, où l'agent travaille sans toucher directement à ton appareil."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google — Meet the new Gemini agent, built to stay steps ahead",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "date": "2026-12-14",
+      "consulte": "2026-12-15",
+      "type": "primaire"
+    },
+    {
+      "nom": "Ars Technica — The free Gemini Agent begins rolling out in Gemini app today",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "date": "2026-12-14",
+      "consulte": "2026-12-15",
+      "type": "presse"
+    }
+  ],
+  "revue": "humaine"
+}

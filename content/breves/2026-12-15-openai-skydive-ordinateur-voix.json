@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-15",
+  "heure": "07:30",
+  "rubrique": "outils",
+  "titre": "OpenAI lance Skydive : ChatGPT prend la main sur ton Mac, à la voix",
+  "resume": "Skydive permet de dicter une tâche à ton ordinateur et de la voir s'exécuter en direct. Réservé pour l'instant à certains abonnés payants, sur Mac, hors Europe.",
+  "en_clair": [
+    "Le 14 décembre 2026, OpenAI présente Skydive, une nouvelle fonction de l'application ChatGPT pour Mac. Tu lui dis (à la voix ou au clavier) ce que tu veux faire, et il regarde ton écran, clique, tape et navigue dans tes applications à ta place. Tu peux l'interrompre à tout moment : bouton d'arrêt à l'écran, deux appuis sur Échap, ou simplement en bougeant la souris.",
+    "Ce qui change par rapport à l'« utilisation de l'ordinateur » déjà proposée par ChatGPT : Skydive reçoit un flux vidéo continu de l'écran, au lieu de prendre une capture, d'agir, puis d'en reprendre une. OpenAI explique que c'est ce qui le rend plus rapide. Il demande ta confirmation, après une courte pause, avant certaines actions comme envoyer un message ou supprimer définitivement des fichiers.",
+    "Annoncé par OpenAI, pas mesuré par un tiers : un temps de réaction 17 fois plus court (26 fois en mode « Fastest ») et environ 2 minutes par tâche contre 11 minutes avant, sur le test OSWorld 2.1, avec une précision « similaire » à l'ancien système. Ces chiffres viennent des tests d'OpenAI lui-même. Disponibilité : utilisateurs Pro hors Espace économique européen, Royaume-Uni et Suisse, et abonnés Business Premium partout. Windows est annoncé « bientôt »."
+  ],
+  "pour_toi": "Si tu n'es pas dans la liste (abonnement Pro ou Business Premium, Mac, hors Europe), rien à faire : retiens surtout qu'une IA qui pilote l'ordinateur doit toujours rester interruptible. Si tu y as accès, essaie d'abord sur une tâche sans enjeu (ranger un dossier, chercher une info) et garde la main sur la souris : bouger la souris reprend le contrôle. Attention au quota : Skydive puise dans tes limites d'usage ChatGPT et Codex (par exemple 5 heures par semaine sur Pro 100, selon OpenAI).",
+  "termes": [
+    {
+      "mot": "Utilisation de l'ordinateur",
+      "def": "Une IA qui voit l'écran et agit comme toi : elle clique, tape et ouvre des applications."
+    },
+    {
+      "mot": "Benchmark (OSWorld)",
+      "def": "Un jeu de tâches standard qui sert à comparer des IA entre elles ; ici, des tâches dans des logiciels de bureau."
+    },
+    {
+      "mot": "Flux vidéo continu",
+      "def": "L'IA voit l'écran en direct, comme un film, plutôt que par photos successives."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "OpenAI — Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "date": "2026-12-14",
+      "consulte": "2026-12-15",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
