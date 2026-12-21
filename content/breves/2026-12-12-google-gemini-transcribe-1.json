@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-12",
+  "heure": "07:40",
+  "rubrique": "outils",
+  "titre": "Google lance Gemini Transcribe 1, deux modèles qui transforment la parole en texte",
+  "resume": "Gemini Transcribe Live 1 (direct) et Gemini Transcribe 1 (enregistrements jusqu'à 8 h) sont disponibles pour les développeurs. Google annonce de meilleurs scores ; ils sont déjà dans les sous-titres automatiques YouTube.",
+  "en_clair": [
+    "Le 10 décembre, Google a présenté deux modèles de reconnaissance vocale. Gemini Transcribe Live 1 sert au direct, par exemple un assistant vocal ou un appel téléphonique bruyant, et gère 88 langues. Gemini Transcribe 1 traite des enregistrements déjà faits, jusqu'à 8 heures, avec l'heure de chaque mot et jusqu'à 8 voix distinctes sur les enregistrements de moins de 15 minutes. Il gère 93 langues.",
+    "Deux détails utiles : on peut fournir jusqu'à 1 000 mots spécifiques (noms de médicaments, noms propres, codes) pour qu'ils soient bien orthographiés, et les modèles repèrent seuls la langue parlée. Selon Google, ils sont disponibles aujourd'hui pour les développeurs (Gemini API et Google AI Studio) et les entreprises, ainsi que dans l'application Gemini et dans les sous-titres automatiques de toutes les vidéos YouTube, Shorts compris. Le déploiement sur Chrome est annoncé comme en cours.",
+    "Les chiffres sont ceux de Google : un taux d'erreur de 2,2 % sur les enregistrements (contre 2,6 % pour le modèle précédent) sur le classement Artificial Analysis, et une 1re place en direct sur le classement Voice Arena. Le taux d'erreur est la part de mots mal transcrits : 2,2 % veut dire environ 2 mots sur 100. Ce sont des résultats de tests publics cités par Google, pas une vérification faite par nos soins, et la qualité réelle dépend de ta voix, de ton accent et du bruit."
+  ],
+  "pour_toi": "Regarde les sous-titres automatiques d'une vidéo YouTube dans une langue que tu parles : s'ils te semblent plus justes qu'avant, c'est ce changement. Si tu fais des comptes rendus de réunion ou des vidéos, relis toujours les noms propres et les chiffres avant de publier, quel que soit l'outil.",
+  "termes": [
+    {
+      "mot": "Reconnaissance vocale",
+      "def": "Technologie qui transforme la parole en texte écrit."
+    },
+    {
+      "mot": "Taux d'erreur de mots (WER)",
+      "def": "La part de mots mal transcrits : plus il est bas, meilleure est la transcription."
+    },
+    {
+      "mot": "Horodatage",
+      "def": "L'heure précise, dans l'enregistrement, à laquelle chaque mot est prononcé."
+    },
+    {
+      "mot": "API",
+      "def": "Une porte d'entrée qui permet à un programme d'utiliser un service sans passer par une page web."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google DeepMind — Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "date": "2026-12-10",
+      "consulte": "2026-12-12",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
