@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-07",
+  "heure": "08:10",
+  "rubrique": "recherche",
+  "titre": "OpenAI et Anthropic : des failles trouvées dans des chiffrements, « pas de menace immédiate »",
+  "resume": "Les deux laboratoires disent avoir trouvé, en testant leurs modèles non publiés, des faiblesses dans une partie du chiffrement d'Internet. Ils affirment que le public n'est pas menacé tout de suite.",
+  "en_clair": [
+    "Le 5 décembre 2026, OpenAI et Anthropic publient une déclaration commune. Leurs chercheurs, séparément et en testant des modèles pas encore sortis, ont trouvé des faiblesses dans certains des chiffrements qui protègent Internet (ce qui sert à garder secrets tes mots de passe ou tes paiements en ligne). Selon eux, ces faiblesses viennent des mathématiques utilisées et ont toujours existé : l'IA ne les a pas créées, elle a aidé à les trouver.",
+    "Les deux entreprises disent que ces découvertes ne touchent pas les nouvelles normes de chiffrement « post-quantiques » du NIST (l'organisme américain de normalisation) et qu'elles ne sont pas une menace immédiate pour le public. Elles disent avoir prévenu le gouvernement américain, ne pas publier leurs méthodes ni leurs dates exactes de découverte, et avancer la mise à jour de leurs propres systèmes au premier semestre 2027, plus tôt pour les systèmes critiques.",
+    "Ce qui est annoncé : tout ce qui précède vient des deux entreprises. Je n'ai lu aucun détail technique, parce qu'elles n'en publient pas : on ne sait donc pas quels chiffrements sont concernés, et aucun tiers n'a vérifié l'ampleur du problème dans les documents que j'ai lus."
+  ],
+  "pour_toi": "Rien à faire de ton côté : aucun réglage ne te protège davantage aujourd'hui. Retiens le réflexe habituel : garde tes appareils et applications à jour, car c'est par les mises à jour que les chiffrements plus solides arrivent chez toi.",
+  "termes": [
+    {
+      "mot": "Chiffrement (cryptographie)",
+      "def": "Une méthode mathématique qui brouille des données pour que seuls les bons destinataires puissent les lire."
+    },
+    {
+      "mot": "Cryptographie post-quantique",
+      "def": "De nouveaux chiffrements conçus pour résister aux futurs ordinateurs quantiques, qui s'appuient sur d'autres mathématiques que les chiffrements actuels."
+    },
+    {
+      "mot": "NIST",
+      "def": "L'organisme américain qui publie les normes techniques, dont celles de chiffrement."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "OpenAI — Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "date": "2026-12-05",
+      "consulte": "2026-12-07",
+      "type": "primaire"
+    },
+    {
+      "nom": "TechCrunch — OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "date": "2026-12-05",
+      "consulte": "2026-12-07",
+      "type": "presse"
+    }
+  ],
+  "revue": "humaine"
+}
