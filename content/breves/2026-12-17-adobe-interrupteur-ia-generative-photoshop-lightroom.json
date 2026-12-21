@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-17",
+  "heure": "07:30",
+  "rubrique": "outils",
+  "titre": "Adobe ajoute un interrupteur pour couper l'IA générative dans Photoshop et Lightroom",
+  "resume": "Adobe dit qu'on peut désormais désactiver toutes ses fonctions d'IA générative dans Photoshop et Lightroom, via une case à décocher dans les Préférences.",
+  "en_clair": [
+    "Le 16 décembre, Adobe a annoncé un nouveau réglage, « Enable generative AI features », qui coupe d'un coup toutes les fonctions reposant sur de l'IA générative : par exemple Remplissage génératif et Extension générative dans Photoshop, ou Suppression générative dans Lightroom. Il est disponible dès maintenant dans Photoshop (ordinateur et web) et Lightroom (ordinateur, Classic et web), à condition d'être à jour : Photoshop 28.1, Lightroom Classic 16.1 et Lightroom 10.1. L'IA générative reste activée par défaut.",
+    "Ce que le réglage ne fait pas, selon Adobe : il ne supprime pas les métadonnées d'IA déjà présentes dans des fichiers, et il ne coupe pas les fonctions IA des modules complémentaires tiers. Les outils d'IA qui ne génèrent pas d'image, comme Sélectionner le sujet dans Photoshop ou les Masques dans Lightroom, restent disponibles. Dans Photoshop, les fonctions coupées restent visibles mais grisées ; dans Lightroom, elles sont grisées ou masquées.",
+    "Adobe annonce la suite sans l'avoir encore livrée : le réglage arrivera dans Illustrator et InDesign en janvier, puis dans Premiere et After Effects au printemps, avec à terme des contrôles plus fins fonction par fonction et un contrôle pour les administrateurs d'entreprise. La presse (TechCrunch) relie cette annonce à la demande de photographes, dont certains freelances sollicités par le New York Times ; ce lien vient de la presse, pas de l'annonce d'Adobe."
+  ],
+  "pour_toi": "Si tu utilises Photoshop ou Lightroom et que ton client, ton média ou ton choix personnel exige du travail sans IA générative : mets à jour le logiciel, ouvre les Préférences et décoche « Enable generative AI features ». Vérifie aussi tes anciens fichiers et tes modules tiers, que ce réglage ne nettoie pas.",
+  "termes": [
+    {
+      "mot": "IA générative",
+      "def": "Une IA qui fabrique du contenu nouveau (image, texte, son) à partir d'une demande, au lieu de seulement analyser ou détourer ce qui existe."
+    },
+    {
+      "mot": "Métadonnées",
+      "def": "Des informations cachées dans un fichier, par exemple comment il a été fabriqué ou modifié."
+    },
+    {
+      "mot": "C2PA / Content Credentials",
+      "def": "Une norme ouverte qui permet d'attacher à un fichier une sorte de fiche d'origine indiquant s'il a été créé ou modifié avec de l'IA."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Adobe — Expanding choice, control and transparency over Generative AI across Creative Cloud",
+      "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+      "date": "2026-12-16",
+      "consulte": "2026-12-17",
+      "type": "primaire"
+    },
+    {
+      "nom": "TechCrunch — Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "date": "2026-12-16",
+      "consulte": "2026-12-17",
+      "type": "presse"
+    }
+  ],
+  "revue": "humaine"
+}

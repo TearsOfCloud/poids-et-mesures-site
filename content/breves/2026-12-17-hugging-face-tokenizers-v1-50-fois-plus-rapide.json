@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-17",
+  "heure": "07:32",
+  "rubrique": "outils",
+  "titre": "Hugging Face publie tokenizers 1.0, jusqu'à 50 fois plus rapide pour découper le texte des IA",
+  "resume": "Hugging Face dit que la version 1.0 de sa bibliothèque libre de découpage de texte est jusqu'à 50 fois plus rapide que la 0.23, avec les mêmes résultats dans 99,99 % des cas.",
+  "en_clair": [
+    "Avant qu'un modèle de langage lise ton texte, un programme le découpe en petits morceaux appelés « tokens » (des mots ou des bouts de mots) et les transforme en numéros. C'est le rôle de tokenizers, une bibliothèque libre de Hugging Face utilisée dans une grande partie de l'écosystème. Le 16 décembre, l'équipe a publié la version 1.0.0.",
+    "Hugging Face dit qu'elle est jusqu'à 50 fois plus rapide que la 0.23 (mesure en un seul processeur, détails et code fournis dans l'article), que sa bibliothèque native est 2,1 fois plus petite sur Linux et Mac, et qu'elle consomme 2,7 fois moins de mémoire : le découpeur de Llama 3 passe de 27,1 à 9,8 Mo. Elle ajoute une version WebAssembly, qui tourne dans un navigateur. Pour vérifier que rien ne casse, l'équipe a comparé la 1.0 à la 0.23.3 sur les 3 611 découpeurs des 50 000 modèles les plus téléchargés : mêmes numéros dans 99,99 % des cas, avec des écarts sur des écritures rares comme le tamoul ou l'hébreu pour certains modèles de type BERT.",
+    "Limites annoncées par Hugging Face : l'entraînement de nouveaux découpeurs n'est pas encore refait, certaines fonctions de la 0.23 manquent, et la bibliothèque transformers utilise encore la 0.23 en attendant. D'autres bibliothèques restent plus rapides sur certains tests. Tous les chiffres viennent de Hugging Face."
+  ],
+  "pour_toi": "Rien à faire si tu utilises l'IA comme un simple utilisateur. Si tu développes avec transformers, ne passe pas en 1.0 aveuglément : transformers utilise encore la 0.23, et les écarts rares touchent surtout des modèles de type BERT. Lis le guide de migration avant.",
+  "termes": [
+    {
+      "mot": "Token",
+      "def": "Un petit morceau de texte (mot ou bout de mot) que le modèle manipule sous forme de numéro."
+    },
+    {
+      "mot": "Tokenizer (découpeur)",
+      "def": "Le programme qui coupe ton texte en tokens avant que le modèle ne le lise."
+    },
+    {
+      "mot": "WebAssembly",
+      "def": "Un format qui permet de faire tourner du code rapide directement dans un navigateur."
+    },
+    {
+      "mot": "Bibliothèque libre",
+      "def": "Un morceau de code que tout le monde peut utiliser et vérifier gratuitement."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Hugging Face — tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "date": "2026-12-16",
+      "consulte": "2026-12-17",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
