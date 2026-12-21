@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-06",
+ "segments": [
+  {
+   "id": "journal-2026-12-06",
+   "format": "journal",
+   "titre": "Le journal du six décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-06-openai-anthropic-failles-cryptographie"
+    }
+   ],
+   "texte": "Bonjour, c'est le journal de Poids et Mesures pour le six décembre. Un seul sujet aujourd'hui, mais qui touche à la sécurité d'internet : OpenAI et Anthropic annoncent avoir trouvé des failles dans la cryptographie.\n\nLa cryptographie, ce sont les calculs mathématiques qui rendent un message illisible pour quelqu'un d'autre que son destinataire, par exemple quand tu ouvres un site en https. Le cinq décembre, les deux entreprises publient une déclaration commune. En testant des modèles qui ne sont pas encore sortis, des chercheurs de chacune, séparément, ont trouvé des faiblesses dans une partie de ces calculs. Selon elles, ces faiblesses viennent des mathématiques elles-mêmes et ont toujours existé : l'intelligence artificielle n'a pas cassé quelque chose de neuf, elle a aidé à les repérer.\n\nDeuxième point : OpenAI et Anthropic affirment que ces découvertes ne touchent pas les nouveaux standards de cryptographie dite post-quantique, publiés par le NIST, l'organisme américain qui fixe les standards techniques. Post-quantique, ça veut dire conçu pour résister aux futurs ordinateurs quantiques. Les deux entreprises jugent qu'il n'y a pas de menace immédiate pour le public. Elles disent avoir prévenu le gouvernement américain, et avancer la mise à jour de leurs propres systèmes à la première moitié de deux mille vingt-sept, les systèmes critiques en premier.\n\nAttention : tout ça, c'est ce qui est annoncé, pas ce qui est vérifié. Les méthodes et les dates exactes de découverte ne sont pas publiées, l'accès aux résultats est restreint, et le texte ne dit pas quels algorithmes sont concernés. Un tiers ne peut donc pas contrôler ces affirmations pour l'instant.\n\nCe que ça change pour toi : rien à faire de ton côté, aucun mot de passe à changer d'après cette déclaration. Le bon réflexe, c'est de laisser activées les mises à jour de ton téléphone, de ton navigateur et de tes applications : c'est le moyen normal de recevoir les protections modernes.\n\nLa brève complète est sur le site de Poids et Mesures. Bonne journée."
+  },
+  {
+   "id": "breve-failles-cryptographie",
+   "format": "breve",
+   "titre": "OpenAI et Anthropic : des failles dans la cryptographie",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-06-openai-anthropic-failles-cryptographie"
+    }
+   ],
+   "texte": "OpenAI et Anthropic annoncent avoir trouvé des faiblesses dans une partie de la cryptographie, les calculs qui protègent les échanges sur internet. Selon leur déclaration commune, elles viennent des mathématiques elles-mêmes et ont toujours existé : l'intelligence artificielle a aidé à les repérer. Les deux entreprises disent que les nouveaux standards post-quantiques ne sont pas touchés et qu'il n'y a pas de menace immédiate pour le public. Mais les méthodes ne sont pas publiées et personne ne peut encore vérifier. Ton réflexe : laisse les mises à jour de tes appareils et de tes applications activées."
+  },
+  {
+   "id": "titres-2026-12-06",
+   "format": "titres",
+   "titre": "Les titres du six décembre",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-06-openai-anthropic-failles-cryptographie"
+    }
+   ],
+   "texte": "Les titres du jour. OpenAI et Anthropic disent avoir trouvé des faiblesses dans la cryptographie qui protège internet, sans menace immédiate selon elles. Tous les détails sont dans la brève sur le site."
+  },
+  {
+   "id": "mot-pese-cryptographie",
+   "format": "bases",
+   "titre": "Le mot pesé : cryptographie",
+   "sources": [
+    {
+     "type": "breve",
+     "slug": "2026-12-06-openai-anthropic-failles-cryptographie"
+    }
+   ],
+   "texte": "Le mot pesé du jour : la cryptographie. C'est l'ensemble des techniques mathématiques qui rendent un message illisible pour tous, sauf pour son destinataire. C'est ce qui protège ton mot de passe quand tu te connectes à un site. Quand une entreprise annonce une faille, deux questions comptent : qui l'a mesurée, et peut-on la vérifier ? Ici, l'annonce vient des deux entreprises elles-mêmes et les détails ne sont pas publics. Retiens ceci : face à une annonce de sécurité, sépare ce qui est annoncé de ce qui est vérifié, et garde tes mises à jour activées."
+  }
+ ]
+}
