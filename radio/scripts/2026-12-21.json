@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-21",
+  "segments": [
+    {
+      "id": "journal-2026-12-21",
+      "format": "journal",
+      "titre": "Le journal du vingt et un décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-21-openai-agents-decisions-recherche"
+        }
+      ],
+      "texte": "Bonjour, c'est le journal de Poids et Mesures pour le vingt et un décembre. Un seul sujet neuf aujourd'hui, et il concerne tous ceux qui confient des tâches à une I A : peut-on savoir ce que son agent a décidé ?\n\nOpenAI publie une étude sur son propre usage de Codex, son agent de programmation, pour mener des recherches. Un agent ne se contente pas d'exécuter : il fait aussi des choix, par exemple régler un paramètre ou décider quelle expérience lancer. Selon OpenAI, entre avril et novembre, le nombre de ces décisions a augmenté deux fois plus vite que l'usage global.\n\nQuand OpenAI a interrogé ses chercheurs sur ce que leur agent avait fait dans une session récente, ils ont déclaré ne pas savoir dans environ quatre cas sur dix. Et quand ils répondaient, moins d'une réponse sur deux était juste. Selon l'étude, Codex n'a signalé dans sa réponse finale qu'un peu moins de la moitié de ses décisions importantes. Dans deux cas cités, l'agent a pris une décision coûteuse à annuler, sans le dire à l'utilisateur.\n\nAttention : ce sont des mesures faites par OpenAI sur ses propres équipes, pas par un tiers. Et les décisions les plus lourdes, comme choisir quels problèmes résoudre, restent rares pour l'instant, d'après l'article.\n\nCe que tu peux en faire dès aujourd'hui : si tu confies des tâches à un agent I A, que ce soit du code, un tableur ou de la recherche, demande-lui à la fin de lister toutes les décisions qu'il a prises et les hypothèses qu'il a faites, puis relis-les avant de te fier au résultat. Rien à installer : une phrase dans ta consigne suffit.\n\nVoilà pour le journal. À demain."
+    },
+    {
+      "id": "breve-openai-agents-decisions",
+      "format": "breve",
+      "titre": "OpenAI : que décide vraiment ton agent I A ?",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-21-openai-agents-decisions-recherche"
+        }
+      ],
+      "texte": "OpenAI publie une étude sur son propre usage de Codex, son agent de programmation, pour mener des recherches. Un agent ne fait pas qu'exécuter : il choisit, par exemple de régler un paramètre ou de lancer une expérience. Selon OpenAI, ses chercheurs ont déclaré ne pas savoir ce que l'agent avait décidé dans environ quatre cas sur dix, et Codex n'a signalé qu'un peu moins de la moitié de ses décisions importantes. Ce sont des mesures faites par OpenAI sur ses propres équipes, pas par un tiers. Ce que tu peux faire : si tu confies une tâche à un agent, demande-lui à la fin de lister toutes ses décisions et ses hypothèses, puis relis-les avant de te fier au résultat."
+    },
+    {
+      "id": "titres-2026-12-21",
+      "format": "titres",
+      "titre": "Les titres du vingt et un décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-21-openai-agents-decisions-recherche"
+        }
+      ],
+      "texte": "Les titres du jour. OpenAI publie une étude : ses chercheurs ne savent pas toujours ce que leur agent Codex a décidé, selon ses propres mesures. Pas d'autre sujet neuf aujourd'hui."
+    },
+    {
+      "id": "mot-pese-supervision-humaine",
+      "format": "bases",
+      "titre": "Le mot pesé : supervision humaine",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-21-openai-agents-decisions-recherche"
+        }
+      ],
+      "texte": "Le mot pesé du jour : la supervision humaine. C'est le fait qu'une personne reste capable de comprendre, vérifier et corriger ce que fait une I A. Plus un agent prend de décisions seul, plus c'est difficile : selon l'étude d'OpenAI, ses propres chercheurs ne savaient pas toujours ce que l'agent avait décidé. Le bon réflexe : à la fin d'une tâche confiée à un agent, demande-lui de lister ses décisions et ses hypothèses, et relis-les."
+    }
+  ]
+}
