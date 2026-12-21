@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-15",
+  "segments": [
+    {
+      "id": "journal-2026-12-15",
+      "format": "journal",
+      "titre": "Le journal du quinze décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-15-google-nouvel-agent-gemini"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-15-openai-skydive-ordinateur-voix"
+        }
+      ],
+      "texte": "Bonjour, c'est le journal de Poids et Mesures pour le quinze décembre. Deux annonces aujourd'hui, et une même idée : des I A qui agissent à ta place.\n\nPremier sujet. Google présente un nouvel agent Gemini, dans un onglet Agent de l'application Gemini. Au lieu de séparer les questions rapides et les tâches, tout se passe dans une seule conversation, qui se souvient de là où tu t'étais arrêté. Chaque matin, il peut te résumer tes priorités à partir de ta boîte mail et de ton agenda, puis ne te sollicite que si cela en vaut la peine, par exemple une facture impayée avant des frais de retard, ou une double réservation. Il peut aussi préparer des brouillons de mails, ajouter des échéances à ton agenda, comparer des prix sur le web. Google dit qu'il demande ta confirmation avant les actions importantes, comme envoyer un message ou payer. Tout cela vient de Google : il n'y a pas de test indépendant. Le déploiement est progressif et gratuit dans quelques pays, la France n'est pas annoncée pour l'instant. En revanche, Google dit que des capacités d'agent arrivent aussi dans Gemini Live, la conversation à la voix, dans le monde entier.\n\nDeuxième sujet. OpenAI présente Skydive, une nouvelle fonction de l'application ChatGPT pour Mac. Tu lui dis, à la voix ou au clavier, ce que tu veux faire, et il regarde ton écran, clique, tape et navigue dans tes applications à ta place. Tu peux l'interrompre à tout moment : bouton d'arrêt, double appui sur la touche Échap, ou simplement en bougeant la souris. Ce qui change, selon OpenAI : Skydive reçoit un flux vidéo continu de l'écran, au lieu de prendre une photo, d'agir, puis d'en reprendre une. D'après OpenAI, c'est ce qui le rend plus rapide, avec des gains très importants sur ses propres tests. Ces chiffres viennent d'OpenAI lui-même, pas d'un tiers. La fonction est réservée à certains abonnés payants, sur Mac, et hors Europe pour l'instant.\n\nCe que ces deux annonces ont en commun : plus une I A agit à ta place, plus il faut pouvoir la reprendre en main. Garde toujours la main sur la validation d'un message ou d'un paiement.\n\nVoilà pour le journal. À demain."
+    },
+    {
+      "id": "breve-nouvel-agent-gemini",
+      "format": "breve",
+      "titre": "Le nouvel agent Gemini de Google",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-15-google-nouvel-agent-gemini"
+        }
+      ],
+      "texte": "Google lance un nouvel agent Gemini, dans un onglet Agent de l'application Gemini. Une seule conversation continue, qui se souvient de là où tu t'étais arrêté. Chaque matin, il peut te résumer tes priorités à partir de ta boîte mail et de ton agenda, puis te prévenir seulement si cela en vaut la peine, par exemple pour une facture impayée ou une double réservation. Il prépare des brouillons, ajoute des échéances à l'agenda et compare des prix. Selon Google, il demande ta confirmation avant d'envoyer un message ou de payer. Tout vient de Google, sans test indépendant. Le déploiement est gratuit et progressif dans quelques pays, la France n'est pas annoncée pour l'instant. Si tu y as accès un jour, relie seulement les applications dont tu as besoin, et vérifie chaque message avant de valider."
+    },
+    {
+      "id": "breve-openai-skydive",
+      "format": "breve",
+      "titre": "Skydive : ChatGPT prend la main sur ton Mac",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-15-openai-skydive-ordinateur-voix"
+        }
+      ],
+      "texte": "OpenAI présente Skydive, une fonction de l'application ChatGPT pour Mac. Tu lui dis ce que tu veux faire, à la voix ou au clavier, et il regarde ton écran, clique, tape et navigue dans tes applications à ta place. Tu peux l'interrompre à tout moment, en bougeant simplement la souris. Selon OpenAI, la différence avec l'ancien système, c'est un flux vidéo continu de l'écran, au lieu de photos successives, ce qui le rendrait beaucoup plus rapide. Ces résultats viennent des tests d'OpenAI lui-même. La fonction est réservée à certains abonnés payants, sur Mac, hors Europe. Si tu y as accès, essaie d'abord sur une tâche sans enjeu, et garde la main sur la souris."
+    },
+    {
+      "id": "titres-2026-12-15",
+      "format": "titres",
+      "titre": "Les titres du quinze décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-15-google-nouvel-agent-gemini"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-15-openai-skydive-ordinateur-voix"
+        }
+      ],
+      "texte": "Les titres du jour. Google lance un nouvel agent Gemini, gratuit et progressif, qui te prévient de lui-même et agit dans tes applications, la France n'étant pas annoncée pour l'instant. Et OpenAI présente Skydive, qui prend la main sur ton Mac à la voix, selon ses propres tests beaucoup plus vite qu'avant."
+    },
+    {
+      "id": "mot-pese-flux-video-continu",
+      "format": "bases",
+      "titre": "Le mot pesé : flux vidéo continu",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-15-openai-skydive-ordinateur-voix"
+        }
+      ],
+      "texte": "Le mot pesé du jour : le flux vidéo continu. Quand une I A utilise l'ordinateur, elle peut procéder de deux façons. Soit elle prend une photo de l'écran, agit, puis reprend une photo : c'est lent. Soit elle regarde l'écran en direct, comme un film : c'est le flux vidéo continu. Selon OpenAI, c'est ce qui rend son nouvel outil Skydive plus rapide. Le bon réflexe : une I A qui voit ton écran en direct voit aussi ce qui s'y trouve, alors ferme ce qui est privé avant de lui confier une tâche, et garde la main sur la souris."
+    }
+  ]
+}
