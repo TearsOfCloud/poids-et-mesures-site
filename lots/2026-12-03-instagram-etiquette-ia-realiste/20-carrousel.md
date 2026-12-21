@@ -1,0 +1,10 @@
+# Carrousel 4:5, 8 slides (analyse, pas une copie du Reel)
+
+1. **Titre : IA réaliste sans étiquette : fini les recommandations ?** Corps : Instagram a annoncé le 2 décembre 2026 un durcissement de ses règles. Voici ce que dit le texte, et ce qu'il ne dit pas.
+2. **Titre : Le contexte.** Corps : Depuis 2024, Instagram étiquette les contenus IA quand le créateur le déclare ou quand il détecte des signaux standards (C2PA, IPTC). Problème selon Instagram : tout le monde ne déclare pas, et les signaux peuvent manquer.
+3. **Titre : Ce qui change.** Corps : Un contenu réaliste fait par IA et non étiqueté n'est plus éligible aux recommandations tant que le créateur n'ajoute pas l'étiquette. Les photos réalistes s'ajoutent aux vidéos et aux sons réalistes.
+4. **Titre : Le critère : « confondre ».** Corps : Si on peut raisonnablement le prendre pour du vrai, il faut une étiquette. Retouche mineure ou contenu clairement stylisé (dessin animé, animation) : pas obligatoire.
+5. **Titre : Si Instagram te repère.** Corps : Tu es prévenu que ta portée est limitée. Deux options : ajouter l'étiquette, ou demander une révision. Si l'erreur vient d'Instagram, le post redevient éligible sans étiquette.
+6. **Titre : Le profil aussi.** Corps : Si tu partages de façon répétée des contenus non étiquetés, ton profil et tout son contenu peuvent sortir des recommandations. « Dans certains cas », écrit Instagram. Il dit ne pas pénaliser un post à cause d'une étiquette.
+7. **Titre : Transparence côté créateur et spectateur.** Corps : Une alerte avant publication indique si ton fichier contient des signaux d'IA et quel outil les a ajoutés. Une étiquette « capture caméra » apparaît sur ce qu'Instagram confirme venir d'une caméra (pour l'instant, la caméra d'Instagram). Sans cette étiquette : cela ne veut pas dire IA.
+8. **Titre : Ce qu'il faut retenir.** Corps : Annoncé par Instagram, pas mesuré par un tiers : l'annonce ne donne aucun chiffre et admet que la technologie « n'est pas parfaite ». Réflexe : étiquette tes images réalistes faites par IA, et regarde l'alerte avant de publier. Source : Instagram for Creators, 2/12/2026.
