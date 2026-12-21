@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-13",
+  "segments": [
+    {
+      "id": "journal-2026-12-13",
+      "format": "journal",
+      "titre": "Le journal du treize décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-13-gemini-notebook-gemini-4-sources"
+        }
+      ],
+      "texte": "Bonjour, c'est le journal de Poids et Mesures pour le treize décembre. Aujourd'hui, un seul sujet, mais il touche une question que tu te poses sûrement : peut-on se fier aux réponses d'une IA ?\n\nGoogle met à jour Gemini Notebook. C'est l'outil qui répond à tes questions à partir des documents que tu lui donnes : des P D F, des pages web, du texte. Il passe désormais sur les modèles Gemini quatre. Les améliorations sont réservées aux abonnés Google AI, sauf un nouveau réglage qui, lui, est ouvert à tout le monde.\n\nCe que Google annonce : sur un test que Google présente comme son évaluation interne, les erreurs inventées par l'IA, ce qu'on appelle les hallucinations, baisseraient de quatre-vingt-treize pour cent par rapport à Gemini trois. Selon Google, les réponses de Gemini quatre seraient aussi préférées près de neuf fois sur dix, et les citations plus fréquentes. Les réponses seraient plus rapides, surtout pour les questions complexes. Un carnet peut contenir jusqu'à six cents sources.\n\nAttention : ces chiffres viennent du billet de Google, pas d'un test indépendant. Et un pourcentage de baisse ne dit pas combien d'erreurs il reste. Une IA qui se trompe beaucoup moins se trompe encore parfois.\n\nLe plus concret pour toi, c'est ce réglage : tu peux couper la recherche web, pour que l'outil réponde uniquement à partir de tes fichiers. Si tu veux une réponse qui s'appuie sur tes documents et rien d'autre, c'est le bon réflexe. Et même avec des citations, ouvre la source citée avant de reprendre un chiffre important.\n\nVoilà pour le journal. À demain."
+    },
+    {
+      "id": "breve-gemini-notebook-gemini-4",
+      "format": "breve",
+      "titre": "Gemini Notebook passe à Gemini quatre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-13-gemini-notebook-gemini-4-sources"
+        }
+      ],
+      "texte": "Google met à jour Gemini Notebook, l'outil qui répond à partir des documents que tu lui donnes. Il passe sur Gemini quatre. Selon Google, sur son propre test interne, les erreurs inventées baisseraient de quatre-vingt-treize pour cent par rapport à la version précédente, avec des citations plus fréquentes et des réponses plus rapides. Ces chiffres ne viennent pas d'un test indépendant, et une baisse en pourcentage ne dit pas combien d'erreurs il reste.\n\nCe que tu peux faire tout de suite : couper la recherche web dans ton carnet, pour que l'outil réponde uniquement à partir de tes fichiers. Et ouvre toujours la source citée avant de reprendre un chiffre important."
+    },
+    {
+      "id": "titres-2026-12-13",
+      "format": "titres",
+      "titre": "Les titres du treize décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-13-gemini-notebook-gemini-4-sources"
+        }
+      ],
+      "texte": "Les titres du jour. Google met à jour Gemini Notebook avec Gemini quatre et annonce, selon son propre test, beaucoup moins d'erreurs inventées. Et un nouveau réglage permet de couper la recherche web pour répondre uniquement à partir de tes documents."
+    },
+    {
+      "id": "mot-pese-hallucination",
+      "format": "bases",
+      "titre": "Le mot pesé : hallucination",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-13-gemini-notebook-gemini-4-sources"
+        }
+      ],
+      "texte": "Le mot pesé du jour : l'hallucination. Quand une IA affirme avec assurance quelque chose de faux ou d'inventé, on parle d'hallucination. Ce n'est pas un mensonge : le modèle produit une réponse qui a l'air plausible, sans savoir qu'elle est fausse. Quand un outil annonce moins d'hallucinations, comme Google le fait aujourd'hui selon son propre test, ça veut dire moins d'erreurs, pas zéro. Le bon réflexe reste le même : vérifie la source citée avant de reprendre un chiffre important."
+    }
+  ]
+}
