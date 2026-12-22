@@ -107,5 +107,83 @@
   "Il ne soigne pas. Il ne pose pas de diagnostic. C'est le médecin qui décide.",
   "En cas d'urgence, n'écris à personne : appelle le quinze, c'est le SAMU, ou le cent douze, depuis n'importe quel téléphone.",
   "Le geste : tout dire en vrac, faire écrire la liste, la lire au rendez-vous."
+ ],
+ "301": [
+  "Ton agent IA prend des décisions sans toujours te le dire. OpenAI l'a mesuré sur ses chercheurs, le 18 décembre. Voici les chiffres, puis la phrase qui règle ça.",
+  "Un agent IA, c'est un programme qui mène seul une tâche en plusieurs étapes. Ici, c'est Codex, l'agent de programmation d'OpenAI.",
+  "Selon OpenAI, entre avril et novembre, les décisions de conception prises par Codex ont été multipliées par seize. Le trafic, par huit.",
+  "Quatre-vingt-quatorze chercheurs d'OpenAI, cinq cent quarante questions sur ce que l'agent avait fait. Dans quarante-trois pour cent des cas, ils disaient ne pas savoir.",
+  "Et dans sa réponse finale, Codex ne signalait qu'un peu moins de la moitié de ses décisions.",
+  "Le geste : à la fin de ta consigne, écris : « Termine par la liste des décisions que tu as prises et des hypothèses que tu as faites. » Une hypothèse, c'est ce qu'il suppose sans te demander.",
+  "Exemple inventé : un budget dans un tableur. Avant, un beau tableau muet. Après : « J'ai supposé ton loyer, et ignoré tes dépenses en espèces. » Tu corriges avant de t'y fier.",
+  "Mesures d'OpenAI sur ses équipes, pas d'un tiers ; le conseil est le nôtre. Relis la liste. Source : OpenAI, 18 décembre 2026."
+ ],
+ "302": [
+  "Si tu utilises Claude gratuitement, ton assistant a changé aujourd'hui. Comment le vérifier toi-même ? Anthropic a présenté Sonnet cinq virgule six et Opus cinq virgule six le 21 décembre.",
+  "D'abord, deux mots. Un modèle, c'est le moteur qui répond. Sonnet, celui de tous les jours. Opus, le plus costaud.",
+  "Selon Anthropic, Sonnet cinq virgule six devient le modèle par défaut du plan gratuit. Opus cinq virgule six n'est pas listé pour le gratuit : il est sur les offres payantes.",
+  "Anthropic dit qu'Opus vérifie davantage son travail, et que Sonnet est plus fiable sur les tâches répétitives. Ce sont ses affirmations, pas un test indépendant. Alors teste.",
+  "Ce soir : colle un vrai texte, un mail long ou un contrat. Demande : « Résume, puis liste ce dont tu n'es pas sûr. »",
+  "Ensuite, vérifie trois points du résumé dans le texte d'origine. Cette méthode, c'est notre conseil à nous, pas celui d'Anthropic.",
+  "Autre nouveauté : trois D Builds, pour obtenir un modèle en trois dimensions. Gratuit ou non : la page ne le dit pas.",
+  "Donc, ce soir : un vrai texte, la consigne, trois vérifications. Pas disponible chez toi ? Vérifie dans ton appli. Source : Anthropic, 21 décembre 2026."
+ ],
+ "303": [
+  "Google annonce un prix pour Gemini Helium : un dollar cinquante le million de tokens. C'est quoi, un token, et ça fait combien de pages ?",
+  "Un token, c'est un petit morceau de texte : un mot court, ou un bout de mot. L'IA lit, écrit et facture au token.",
+  "En anglais, un token vaut environ trois quarts de mot. En français, moins. Ce sont des estimations.",
+  "Résultat : un million de tokens, environ douze cents pages de français, à cinq cents mots la page.",
+  "Prix annoncé par Google : un dollar cinquante le million de tokens lus, sept dollars cinquante le million écrits. Nous ne l'avons pas retrouvé sur la page de tarifs.",
+  "Exemple : résumer un livre de trois cents pages. Lecture : environ trente-sept centimes de dollar. Résumé écrit : un centime. Total, environ trente-neuf centimes. Estimation.",
+  "Le geste : compte tes pages, multiplie par le prix. Mille petites questions de quelques lignes, environ trois dollars soixante-quinze. Vérifie le prix sur la page de Google avant de t'y fier.",
+  "Ça vaut pour l'interface de programmation, la porte d'accès des développeurs. Pas pour l'appli. Source : Google, 18 décembre."
+ ],
+ "304": [
+  "Google dit que son IA fait avancer huit problèmes de maths encore ouverts. Mais « dit » n'est pas « prouvé ». Comment vérifier une percée annoncée ?",
+  "Le système s'appelle Cogentic. Des agents, des programmes qui travaillent en équipe, cherchent des preuves, d'autres les contrôlent. Présenté par Google le 18 décembre.",
+  "Un problème ouvert, c'est une question de maths sans réponse connue. Google liste huit résultats : théorie des nombres, des jeux, complexité.",
+  "Ce que Google dit : ces résultats sont soit vérifiés par des experts humains, soit contrôlés par machine dans Lean, un logiciel qui vérifie une preuve ligne à ligne.",
+  "Ce qu'on n'a pas trouvé : une relecture par des spécialistes extérieurs à Google. Et Google admet que sa factorisation est bien plus lente que les méthodes actuelles.",
+  "Ton réflexe. Un : cherche l'article complet, pas seulement le billet. Deux : cherche l'avis de gens extérieurs à l'équipe.",
+  "Trois : la publication relue par des pairs, d'autres spécialistes qui la jugent avant parution. Tant qu'elle manque, dis « annoncé », pas « prouvé ».",
+  "Pour Cogentic : avancées revendiquées, vérification annoncée, relecture indépendante pas trouvée. Source : Google Research, 18 décembre."
+ ],
+ "305": [
+  "Une intelligence artificielle qui trouve des failles dans les logiciels, et tu n'y auras sans doute pas accès. OpenAI l'a annoncée le 21 décembre : G P T six virgule deux Cyber. Ce que ça change pour toi ?",
+  "Une faille, c'est un défaut qu'un pirate peut exploiter. Selon OpenAI, ce modèle sert à en trouver, à corriger les bugs, puis à tester la correction.",
+  "L'accès ? OpenAI le réserve à certains clients choisis, dans son programme Daybreak, niveau Red. Des organisations, qui doivent dire ce qu'elles testent.",
+  "Pourquoi fermé ? Notre lecture : un outil qui trouve des failles peut aussi attaquer. OpenAI dit bloquer les actions à haut risque, même pour les clients approuvés.",
+  "Ses performances annoncées viennent d'OpenAI seule. On ne les répète pas.",
+  "Pour toi ? Notre déduction : si les défenseurs trouvent plus de failles, les correctifs arriveront par les mises à jour de ton téléphone. OpenAI ne le promet pas.",
+  "Ce soir, conseil de la rédaction : active les mises à jour automatiques, et la double authentification sur ton mail, un second code en plus du mot de passe.",
+  "Prix et disponibilité en France : non annoncés. Source : OpenAI, vingt et un décembre."
+ ],
+ "306": [
+  "Des jouets qui parlent avec une intelligence artificielle : aux États-Unis, des vendeurs en ont retiré. Qu'est-ce qu'il y a dedans, et quoi vérifier avant d'en offrir un ?",
+  "Dedans, un micro enregistre la voix de l'enfant. Le son part sur internet vers un modèle de langage, une intelligence artificielle qui écrit des réponses. Le jouet les prononce.",
+  "L'association américaine PIRG en a testé sept. Selon elle, certains ont donné des informations sexuelles, ou indiqué où trouver des objets dangereux. Leurs garde-fous, ces filtres, ont lâché.",
+  "Selon PIRG, Amazon, Walmart et Macy's ont retiré des annonces. Tous trois le confirment, Walmart sans nommer de jouet. D'après l'agence AP, eBay annonce une interdiction. Tout ça, aux États-Unis.",
+  "En France, rien ne dit que ces modèles sont vendus. Mais le principe est le même. Premier geste, conseil de PIRG : lis la politique de données, et cherche qui reçoit la voix.",
+  "Aucune entreprise nommée ? PIRG juge ça suspect. Notre conseil : pas clair, on évite.",
+  "Deuxième geste, toujours selon PIRG : teste-le toi-même avant de l'offrir, au moins trente minutes, pour voir si les garde-fous faiblissent.",
+  "Et éteins-le quand il ne sert pas, comme le conseille la CNIL. Sources : PIRG, AP, CNIL."
+ ],
+ "307": [
+  "Une IA chez toi, sans abonnement ? Meta a publié Muse Glimmer un point cinq le dix-huit décembre.",
+  "Modèle « ouvert » : Meta met les poids à télécharger. Les poids, ce sont les nombres appris à l'entraînement : le cerveau de l'IA dans un fichier. Licence Apache deux point zéro : usage, modification, partage permis, en gros.",
+  "Trente milliards de paramètres : ces nombres. Pour alléger le fichier, on quantifie, c'est-à-dire qu'on arrondit. Meta annonce une perte moyenne de deux pour cent sur ses tests.",
+  "La mémoire, selon Meta : environ vingt-deux giga-octets en quatre bits. Meta cite une carte graphique de vingt-quatre giga-octets, ou trente-deux de mémoire vive. Notre lecture : pas un petit portable.",
+  "LM Studio est un logiciel pour lancer des IA chez soi. Installe-le, cherche un petit modèle adapté à ta mémoire dans l'onglet Discover, charge-le, discute. Le nom des menus peut varier.",
+  "Glimmer un point cinq est-il déjà dans LM Studio ou Ollama ? Je ne l'ai pas vérifié.",
+  "Les scores viennent de Meta, pas de tests indépendants. Vérifie ta mémoire, essaie un petit modèle. Source : Meta, dix-huit décembre."
+ ],
+ "308": [
+  "Quelqu'un peut-il copier tes messages chiffrés aujourd'hui, pour les lire plus tard ? Microsoft vient d'avancer son objectif à fin deux mille vingt-sept.",
+  "Ça s'appelle « récolter maintenant, déchiffrer plus tard ». On copie, on garde, on ouvrira plus tard. Microsoft décrivait ce risque en juin.",
+  "Le dix-huit décembre, Microsoft annonce viser fin deux mille vingt-sept au lieu de deux mille vingt-neuf, pour ses produits critiques. Un objectif, pas un fait. Le plan sera mis à jour fin janvier.",
+  "Le principe : l'hybride. Deux protections ensemble, l'actuelle et une post-quantique, pensée pour résister aux ordinateurs quantiques.",
+  "Les mises à jour. Selon Microsoft, Windows onze, version vingt-quatre H deux ou plus, les prend en charge sur appareils compatibles. Edge les active par défaut depuis la version cent quarante-sept. Vérifie tes versions.",
+  "Messagerie : Signal a annoncé en deux mille vingt-cinq un déploiement progressif, sans action de ta part. Les autres applis et les gestionnaires de mots de passe : pas vérifié.",
+  "Pas de panique : aucun texte lu ne demande de changer tes mots de passe, ni ne donne de date pour le quantique. Mets tes appareils à jour. Source : Microsoft, dix-huit décembre."
  ]
 }

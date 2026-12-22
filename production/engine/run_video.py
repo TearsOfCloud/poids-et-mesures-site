@@ -12,7 +12,9 @@ for i, s in enumerate(scenes):
     if s.block is None: s.block = i
 if a.stills:
     E.render_video(scenes, voice, os.path.join(a.out, f'{a.n}-still'), stills=[float(x) for x in a.stills.split(',')]); sys.exit()
-sil = os.path.join(a.out, f'{a.n}-silent.mp4'); dur = E.render_video(scenes, voice, sil, getattr(m, 'RUBRIC', 'bleu'))
+sil = os.path.join(a.out, f'{a.n}-silent.mp4'); vj = a.voice or f'/tmp/w/voice/{a.n}/voice.json'
+if os.path.exists(sil) and os.path.getmtime(sil) > os.path.getmtime(vj): dur = voice['duration'] + 0.5   # rendu déjà fait pour cette voix
+else: dur = E.render_video(scenes, voice, sil, getattr(m, 'RUBRIC', 'bleu'))
 cues = E.cues_of(scenes, voice); json.dump(cues, open(os.path.join(a.out, f'{a.n}-cues.json'), 'w'))
 vw = os.path.join(os.path.dirname(a.voice or f'/tmp/w/voice/{a.n}/voice.json'), 'voice.wav')
 if os.path.exists(vw) and not voice.get('mock'):

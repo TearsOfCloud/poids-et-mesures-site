@@ -32,6 +32,7 @@ todo=sys.argv[1:] or [str(i) for i in range(281,291)]
 for n in todo:
     while not ready(n): time.sleep(20)
     if not os.path.exists(f'/tmp/w/out/{n}-final.mp4'):
-        subprocess.run(['/tmp/w/prep_voice.sh',n],check=True); 
+        if not os.path.exists(f'/tmp/w/voice/{n}/voice.json') or os.path.getmtime(f'/tmp/w/voice/{n}/voice.json')<os.path.getmtime('/tmp/w/paras.json')-86400: subprocess.run(['/tmp/w/prep_voice.sh',n],check=True)
+        
         subprocess.run(['nice','-n','5','python3','/home/user/poids-et-mesures-site/production/engine/run_video.py',n,'--out','/tmp/w/out'],check=True)
     sheet(n); deliver(n); print('DELIVERED',n,flush=True)

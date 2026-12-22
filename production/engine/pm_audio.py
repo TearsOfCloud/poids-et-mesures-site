@@ -47,7 +47,7 @@ def mix(voice_wav, cues, out_wav, music=True):
     n = len(v) + int(0.5 * SR); y = np.zeros(n); y[:len(v)] += v
     rms_v = np.sqrt(np.mean(v ** 2) + 1e-12)
     if music:
-        m = music_bed(n / SR); m = m[:n]
+        m = music_bed(n / SR + 1); m = m[:n]; m = np.pad(m, (0, n - len(m)))
         # lit à -20 dB sous la voix, coupé au dernier plan (fondu 1,5 s avant la fin de la voix)
         m *= rms_v / (np.sqrt(np.mean(m ** 2)) + 1e-12) * 0.10
         end = len(v) - int(1.0 * SR); fade = int(1.5 * SR); m[max(0, end):] *= 0
@@ -95,7 +95,7 @@ def assemble(n, blocs_dir, paras_json, out_dir, lex, pause=0.55):
     pieces, blocks, words_all, t = [], [], [], 0.0
     for i, p in enumerate(paras):
         sents = [s for s in re.split(r'(?<=[.?!:])\s+', p) if s]
-        h = hashlib.sha1(lex(' '.join(lex(s) for s in sents)).encode()).hexdigest()[:16]
+        h = hashlib.sha1(' '.join(lex(s) for s in sents).encode()).hexdigest()[:16]
         # même découpage/lexique que rendre_blocs_clone.py : lex appliqué phrase par phrase puis jointure
         f = os.path.join(blocs_dir, h + '.wav')
         if not os.path.exists(f): raise SystemExit(f'bloc manquant {n}/{i}: {f}')
