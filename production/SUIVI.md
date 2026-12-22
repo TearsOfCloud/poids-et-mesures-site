@@ -1,13 +1,17 @@
 # Suivi de production vidéo cloud (mis à jour 21/12/2026 22:10 UTC)
 
-## État (22/12/2026 ~11:20 UTC)
-- **Terminées, rendues, contrôlées : 281 à 290** → `/mnt/project-files/lot-280-videos-rendues/<n>-*/` (mp4 + voix Kore wav + EXPORT.txt + aperçu png). Toutes 1080×1920, 30 i/s, 53 à 78 s, AAC 48 kHz, −15 LUFS (±0,3), pic −0,7 à −1,3 dBFS.
+## État (22/12/2026 ~16:45 UTC) : 18 vidéos terminées, rien en cours
+- **281 à 290** → `/mnt/project-files/lot-280-videos-rendues/<n>-*/` ; **301 à 308 (lot du 21/12)** → `/mnt/project-files/lot-2026-12-21-videos-rendues/<n>-*/`. Chaque dossier : mp4 + voix Kore wav + EXPORT.txt (titre, description, légende, hashtags, format, statut) + aperçu png.
+- Contrôles : 1080×1920, 30 i/s, AAC 48 kHz, −15 LUFS (±0,3), pic −0,7 à −1,3 dBFS ; durées 54-78 s (max 90).
   | 281 | 71 s | 282 | 71 s | 283 | 78 s | 284 | 75 s | 285 | 72 s |
   |---|---|---|---|---|---|---|---|---|---|
   | 286 | 69 s | 287 | 65 s | 288 | 54 s | 289 | 58 s | 290 | 58 s |
-- **En cours** : voix Kore du lot du 21/12 (301-308, scènes déjà écrites dans `production/videos/30x/`, textes corrigés après relecture des sources primaires). Le worker `production/tools/worker.py 301 … 308` assemble, rend et dépose automatiquement.
-- Rien n'est publié.
-- Important : les processus d'arrière-plan sont coupés quand la session s'arrête ; relancer voix + worker (voir Reprise) et rester en ligne tant que ça tourne.
+  | 301 | 75 s | 302 | 78 s | 303 | 74 s | 304 | 74 s | 305 | 73 s |
+  | 306 | 78 s | 307 | 69 s | 308 | 71 s | | | | |
+- **Rien n'est publié.** Prochaine étape naturelle : programmer (Facebook seulement via Meta Business Suite si Tears l'a confirmé encore valable ; TikTok/YouTube/IG via Codex ou Tears), puis nouvelle veille et nouveau lot.
+- **À écouter par Tears** (contrôle par transcription seulement) : « iCloud », « iPhone », « Anthropic », « Gemini », « OpenAI » (transcrit « open eyes » une fois), « PIRG », « CNIL », « Cogentic », « Helium », « Muse Glimmer ».
+- **Fiabilité des textes (lot 21/12)** : textes dits corrigés avant la voix (voir `lots/2026-12-21-*/10-script-reel.md`) ; 70-export.txt, 40-legendes.md, 60-motion-plan.md et 20-carrousel.md de ces lots n'ont PAS tous été réalignés sur les textes corrigés (301 : « décide sans te le dire », « x16 » ; 302 : « vérifie mieux »). À relire avant toute publication des légendes.
+- Les processus d'arrière-plan sont coupés quand la session s'arrête : relancer voix + worker (voir Reprise) et rester en ligne.
 
 ## Reprise (nouvelle session)
 1. `pip install --no-deps qwen-tts num2words && pip install transformers==4.57.3 accelerate==1.12.0 librosa soundfile onnxruntime einops faster-whisper pyloudnorm torch torchaudio scipy` ; module factice `sox.py` vide dans un dossier ajouté à PYTHONPATH ; `HF_HUB_DISABLE_XET=1`.

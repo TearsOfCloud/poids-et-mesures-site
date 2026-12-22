@@ -11,13 +11,15 @@ def hashes(n):
     return out
 def ready(n): return all(os.path.exists(f'/tmp/w/blocs/{h}.wav') for h in hashes(n))
 def deliver(n):
-    d=glob.glob(L+n+'-*')[0]; name=os.path.basename(d); dst=DEST+name; os.makedirs(dst,exist_ok=True)
     v=json.load(open(f'/tmp/w/voice/{n}/voice.json'))
+    if int(n)>=301:
+        m=json.load(open('/tmp/w/lot21_map.json')); slug=os.path.basename(m[n].rstrip('/')); d='/home/user/poids-et-mesures-site/'+m[n]; name=f'{n}-{slug.replace("2026-12-21-","")}'
+        dst='/mnt/project-files/lot-2026-12-21-videos-rendues/'+name; os.makedirs(dst,exist_ok=True); src=d+'70-export.txt'
+    else:
+        d=glob.glob(L+n+'-*')[0]; name=os.path.basename(d); dst=DEST+name; os.makedirs(dst,exist_ok=True); src=d+'/EXPORT.txt'
     shutil.copy(f'/tmp/w/out/{n}-final.mp4',f'{dst}/{name}.mp4')
     shutil.copy(f'/tmp/w/voice/{n}/voice.wav',f'{dst}/{name}-voix-kore.wav')
-    t=open(d+'/EXPORT.txt').read()
-    t=re.sub(r'FORMAT :.*',f"FORMAT : 9:16 1080×1920, {v['duration']:.0f} s, une seule version pour tous les réseaux. Voix Kore (clone Qwen3-TTS, rendu cloud), SFX et lit musical générés par code (libres de droits).",t)
-    t=re.sub(r'STATUT :.*','STATUT : vidéo rendue et contrôlée (21/12/2026) ; non publiée.',t)
+    t=open(src).read().rstrip()+f"\n\nFORMAT : 9:16 1080x1920, {v['duration']:.0f} s, voix Kore (clone Qwen3-TTS, rendu cloud), SFX et lit musical generes par code (libres de droits).\nSTATUT : video rendue et controlee (22/12/2026) ; non publiee. Texte dit corrige apres relecture des sources primaires : voir 10-script-reel.md du dossier lots/.\n"
     open(f'{dst}/{name}-EXPORT.txt','w').write(t)
     shutil.copy(f'/tmp/w/out/{n}-sheet.png',f'{dst}/{name}-apercu.png')
 def sheet(n):
