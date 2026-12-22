@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-22",
+  "segments": [
+    {
+      "id": "journal-2026-12-22",
+      "format": "journal",
+      "titre": "Le journal du vingt-deux décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-22-anthropic-claude-opus-sonnet-5-6"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-22-openai-voyager-gpt-ada"
+        }
+      ],
+      "texte": "Bonjour, c'est le journal de Poids et Mesures pour le vingt-deux décembre. Deux sujets : de nouveaux modèles Claude avec des garde-fous stricts, et un modèle d'OpenAI que tu ne pourras pas essayer.\n\nPremier sujet. Anthropic annonce Claude Opus cinq point six et Claude Sonnet cinq point six. Selon Anthropic, Opus progresse surtout en vision et en repérage dans l'espace : lire des graphiques et des documents denses, construire des simulations, produire des modèles trois D. Sonnet est présenté comme plus fiable pour les gros volumes de travail. Les prix ne changent pas, et Sonnet cinq point six devient le modèle par défaut de l'offre gratuite de Claude. Le point à retenir : Anthropic ajoute des garde-fous sur la biologie, la cybersécurité, une petite partie de la recherche en I A et la cryptographie. Quand un filtre automatique, un classificateur, juge une demande à risque, elle est redirigée vers un modèle plus ancien, et tu en es prévenu. Anthropic reconnaît elle-même que ces filtres sont prudents et peuvent bloquer du travail légitime. Les scores du tableau viennent d'Anthropic, pas d'une mesure indépendante. Pour les fêtes, les limites d'usage sont aussi relevées pour certains forfaits payants, jusqu'au début janvier.\n\nDeuxième sujet. OpenAI crée Voyager, un programme qui donne accès à des capacités encore en développement à des entreprises et des organismes de recherche choisis. Le premier modèle s'appelle G P T Ada. OpenAI dit accorder l'accès selon les problèmes précis de chaque partenaire, puis décider d'élargir ou non. Parmi les résultats annoncés : un ingénieur aurait construit en deux jours, avec des agents, un moteur JavaScript, le programme qui exécute le code des pages web. Presque tout vient d'OpenAI ou de partenaires qui ont accès au modèle. Le seul tiers cité pour une validation est SemiAnalysis. Aucun accès public n'est annoncé : tu ne peux pas essayer G P T Ada. Le bon réflexe face à ce genre d'annonce : cherche ce qui est mesuré par un tiers, et ce qui est simplement affirmé par l'entreprise.\n\nVoilà pour le journal. À demain."
+    },
+    {
+      "id": "breve-claude-opus-sonnet-5-6",
+      "format": "breve",
+      "titre": "Claude cinq point six et ses garde-fous",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-22-anthropic-claude-opus-sonnet-5-6"
+        }
+      ],
+      "texte": "Anthropic annonce Claude Opus cinq point six et Sonnet cinq point six. Selon Anthropic, Opus progresse surtout en vision et en repérage dans l'espace, et Sonnet est plus fiable pour les gros volumes de travail. Sonnet devient le modèle par défaut de l'offre gratuite, aux mêmes prix qu'avant. Le point à retenir : de nouveaux garde-fous sur la biologie, la cybersécurité, une partie de la recherche en I A et la cryptographie. Quand un filtre automatique juge une demande à risque, elle est redirigée vers un modèle plus ancien, et tu en es prévenu. Anthropic reconnaît que ces filtres peuvent bloquer du travail légitime. Les scores viennent d'Anthropic elle-même. Si une réponse te paraît étrangement plus faible sur ces sujets, c'est peut-être cette redirection."
+    },
+    {
+      "id": "breve-openai-voyager-gpt-ada",
+      "format": "breve",
+      "titre": "OpenAI Voyager : un modèle réservé à des partenaires",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-22-openai-voyager-gpt-ada"
+        }
+      ],
+      "texte": "OpenAI crée Voyager, un programme qui donne accès à des capacités encore en développement à des entreprises et des organismes de recherche choisis. Le premier modèle s'appelle G P T Ada. Parmi les résultats annoncés, un ingénieur aurait construit en deux jours, avec des agents, un moteur JavaScript. Presque tout vient d'OpenAI ou de partenaires qui ont accès au modèle, et le seul tiers cité est SemiAnalysis pour une validation. Aucun accès public n'est annoncé : tu ne peux pas essayer ce modèle. Le bon réflexe : cherche ce qui est mesuré par un tiers, et ce qui est simplement affirmé par l'entreprise."
+    },
+    {
+      "id": "titres-2026-12-22",
+      "format": "titres",
+      "titre": "Les titres du vingt-deux décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-22-anthropic-claude-opus-sonnet-5-6"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-22-openai-voyager-gpt-ada"
+        }
+      ],
+      "texte": "Les titres du jour. Anthropic lance Claude Opus et Sonnet cinq point six, avec des garde-fous stricts sur la biologie, la cybersécurité et la cryptographie. Et OpenAI crée Voyager, un programme qui réserve son modèle le plus avancé, G P T Ada, à quelques partenaires."
+    },
+    {
+      "id": "mot-pese-classificateur",
+      "format": "bases",
+      "titre": "Le mot pesé : classificateur",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-22-anthropic-claude-opus-sonnet-5-6"
+        }
+      ],
+      "texte": "Le mot pesé du jour : le classificateur. C'est un petit programme qui lit une demande et la range dans une catégorie, par exemple demande normale ou demande à risque. Chez Anthropic, quand un classificateur juge une demande à risque, elle est redirigée vers un modèle plus ancien. Il se trompe parfois, dans les deux sens : il peut laisser passer un danger ou bloquer du travail légitime. Anthropic le reconnaît elle-même. Le bon réflexe : si une réponse te paraît étrangement faible, reformule en précisant ton contexte légitime."
+    }
+  ]
+}
