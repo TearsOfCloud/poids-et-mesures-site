@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-22",
+  "heure": "07:35",
+  "rubrique": "entreprises",
+  "titre": "OpenAI crée Voyager : GPT-Ada, son modèle le plus avancé, réservé à des partenaires",
+  "resume": "OpenAI lance un programme qui donne à quelques entreprises et laboratoires accès à GPT-Ada, un modèle non disponible au public. Les résultats cités viennent d'OpenAI et de ses partenaires.",
+  "en_clair": [
+    "OpenAI présente Voyager, un programme qui donne accès à des capacités encore en développement à des entreprises et des organismes de recherche choisis. Le premier modèle concerné s'appelle GPT-Ada. OpenAI explique qu'elle accordera l'accès selon les problèmes précis que chaque partenaire veut résoudre, puis s'appuiera sur ces retours pour décider d'élargir ou non l'accès.",
+    "Parmi les résultats annoncés : un ingénieur d'OpenAI aurait construit en deux jours, avec des agents IA, un moteur JavaScript (le programme qui exécute le code des pages web), déjà utilisé en interne. Sur l'ensemble de ce projet, les agents auraient écrit plus de 375 000 lignes de code et de tests. Sur le logiciel qui fait tourner ses services, une équipe d'agents aurait aussi augmenté de plus de 30 % le débit d'un autre modèle à latence comparable. Un test validé par SemiAnalysis suggère qu'une facture matérielle de 100 millions de dollars pourrait tomber à 28 millions pour le même trafic, selon la vitesse visée.",
+    "À noter : presque tout vient d'OpenAI ou de partenaires qui ont accès au modèle, dont les citations sont publiées par OpenAI. Le seul tiers cité pour une validation est SemiAnalysis. Aucun accès public n'est annoncé : tu ne peux pas essayer GPT-Ada."
+  ],
+  "pour_toi": "Rien à faire : ce modèle n'est pas disponible pour le grand public. À retenir : face à une annonce de ce type, cherche ce qui est mesuré par un tiers et ce qui est simplement affirmé par l'entreprise.",
+  "termes": [
+    {"mot": "Agent IA", "def": "Un programme d'IA à qui l'on confie une tâche en plusieurs étapes, qu'il mène en partie seul."},
+    {"mot": "Débit", "def": "La quantité de travail qu'un système traite en un temps donné, par exemple le nombre de réponses par seconde."},
+    {"mot": "Latence", "def": "Le délai d'attente avant d'obtenir une réponse."}
+  ],
+  "sources": [
+    {"nom": "OpenAI — Introducing OpenAI Voyager", "url": "https://openai.com/index/voyager", "date": "2026-12-21", "consulte": "2026-12-22", "type": "primaire"}
+  ],
+  "revue": "humaine"
+}
