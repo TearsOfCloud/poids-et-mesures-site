@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-22",
+  "heure": "07:30",
+  "rubrique": "outils",
+  "titre": "Anthropic lance Claude Opus 5.6 et Sonnet 5.6, avec des garde-fous stricts",
+  "resume": "Les deux nouveaux modèles de Claude arrivent au même prix que les précédents. Sonnet 5.6 devient le modèle par défaut des comptes gratuits. Certaines demandes sensibles sont redirigées vers un modèle plus ancien.",
+  "en_clair": [
+    "Anthropic annonce Claude Opus 5.6 et Claude Sonnet 5.6. Selon l'entreprise, Opus 5.6 progresse surtout en vision et en repérage dans l'espace : lire des graphiques et des documents denses, construire des simulations, aider sur des pages web, produire des modèles 3D. Sonnet 5.6 est présenté comme plus fiable pour les gros volumes de travail, avec des réponses plus claires. Les prix ne changent pas : 4 $ (entrée) et 20 $ (sortie) par million de tokens pour Opus, 2 $ et 10 $ pour Sonnet. Sonnet 5.6 devient le modèle par défaut du forfait gratuit de claude.ai.",
+    "Le point à retenir : Anthropic ajoute des garde-fous sur la biologie, la cybersécurité, une petite partie de la recherche en IA (l'entraînement de grands modèles) et la cryptographie. Quand un filtre automatique (un classificateur) juge une demande à risque, elle est redirigée vers un modèle plus ancien, et l'utilisateur est prévenu. Anthropic reconnaît elle-même que ces filtres sont prudents et peuvent bloquer du travail légitime, et dit vouloir les assouplir avec le temps.",
+    "À noter : les scores de performance du tableau viennent d'Anthropic elle-même, qui compare ses modèles à ceux de concurrents. Ce ne sont pas des mesures indépendantes. Pour les fêtes, les limites d'usage sont aussi relevées jusqu'au double pour certains forfaits payants, du 21 décembre au 3 janvier."
+  ],
+  "pour_toi": "Si tu utilises Claude gratuitement, tu as maintenant Sonnet 5.6 par défaut, sans rien régler. Si une réponse te semble étrangement plus faible sur un sujet de biologie, de sécurité informatique ou de cryptographie, c'est peut-être la redirection : le message l'indique.",
+  "termes": [
+    {"mot": "Token", "def": "Un petit morceau de texte, à peu près une syllabe ou un mot court, utilisé pour compter ce que l'IA lit et écrit."},
+    {"mot": "Classificateur", "def": "Un filtre automatique qui range une demande dans une catégorie, ici « à risque » ou non."},
+    {"mot": "Modèle par défaut", "def": "Celui que le service utilise tant que tu n'en choisis pas un autre."}
+  ],
+  "sources": [
+    {"nom": "Anthropic — Introducing Claude Opus 5.6 and Claude Sonnet 5.6", "url": "https://www.anthropic.com/news/claude-opus-5-6", "date": "2026-12-21", "consulte": "2026-12-22", "type": "primaire"}
+  ],
+  "revue": "humaine"
+}
