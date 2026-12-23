@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-23",
+  "segments": [
+    {
+      "id": "journal-2026-12-23",
+      "format": "journal",
+      "titre": "Le journal du vingt-trois décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-23-google-deepmind-agent-surveillance-securite"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-23-liquid-ai-lfm3-dflash2-modele-plus-rapide-telephone"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-23-git-2-98-pushs-plus-rapides-git-3"
+        }
+      ],
+      "texte": "Bonjour, c'est le journal de Poids et Mesures pour le vingt-trois décembre. Au programme : un garde-fou de Google DeepMind pour les agents I A, un petit modèle accéléré par Liquid A I, et une nouvelle version de Git qui annonce déjà la suivante.\n\nPremier sujet. Un agent I A ne se contente pas de répondre : il lance des commandes, lit des pages web et ouvre des fichiers. Un pirate peut donc cacher des instructions dans une page que l'agent lit, pour le pousser à mal utiliser ses droits. On appelle ça une injection de prompt. Google DeepMind présente un agent de surveillance de sécurité qui examine chaque action avant qu'elle ait lieu. Le principe : l'essentiel des décisions est pris par du code classique, avec des règles fixes, et l'I A n'est appelée que pour des cas précis. Les actions courantes passent sans bruit, et les gestes à risque, comme envoyer des données vers un site inconnu ou supprimer un travail non enregistré, demandent une validation ou s'arrêtent. Google dit que cela réduit nettement les attaques réussies, et un évaluateur externe, Gray Swan A I, a participé à un test. Le reste des chiffres vient de Google. Le déploiement est progressif, d'abord dans le mode Auto d'Antigravity et pour l'exécution de code dans l'application Gemini. Ton réflexe : si tu laisses un agent agir seul, garde les validations manuelles pour tout ce qui envoie des données ou supprime quelque chose.\n\nDeuxième sujet. Un modèle d'I A écrit son texte morceau par morceau, ce qui prend du temps. Avec le décodage spéculatif, un petit modèle devine plusieurs morceaux à l'avance, et le modèle principal les vérifie d'un coup. Liquid A I publie deux petits modèles de ce type pour ses modèles L F M trois, réglés pour tourner sur un appareil. Selon l'entreprise, la vitesse est multipliée par plus de trois sur un Mac récent et par plus de quatre sur un Galaxy S vingt-six Ultra, avec une réponse identique à celle du modèle seul. Mais ces mesures viennent de Liquid A I, avec son propre moteur, sur des puces récentes, et aucune vérification indépendante n'est citée. Rien à faire si tu utilises un assistant en ligne. Si tu essaies des modèles locaux sur un Mac récent, ces brouillonneurs sont téléchargeables.\n\nTroisième sujet, côté outils. Git, le logiciel qui garde l'historique d'un projet de code, sort sa version deux point quatre-vingt-dix-huit. Elle accélère l'envoi de petites modifications vers de gros dépôts. GitHub annonce des baisses importantes du temps de calcul de la vérification, mais ce sont ses chiffres sur son propre service. Le réglage reste désactivé par défaut. Surtout, le numéro saute volontairement pour signaler que Git trois point zéro approche, avec de nouveaux réglages par défaut, dont des empreintes plus récentes et un nouveau format pour stocker les branches. Aucune date n'est fixée. Si tu es simple utilisateur, tu peux juste mettre à jour. Si tu maintiens des outils qui lisent les références Git directement, teste dès maintenant.\n\nVoilà pour le journal. À demain."
+    },
+    {
+      "id": "breve-deepmind-agent-surveillance",
+      "format": "breve",
+      "titre": "Un agent qui surveille les agents I A",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-23-google-deepmind-agent-surveillance-securite"
+        }
+      ],
+      "texte": "Un agent I A lance des commandes, lit des pages web et ouvre des fichiers. Un pirate peut cacher des ordres dans une page que l'agent lit, c'est l'injection de prompt. Google DeepMind présente un agent de surveillance qui examine chaque action avant qu'elle ait lieu. L'essentiel est décidé par du code classique avec des règles fixes, et l'I A n'intervient que pour des cas précis. Les actions courantes passent, les gestes à risque, comme envoyer des données vers un site inconnu ou supprimer un travail non enregistré, demandent une validation. Google annonce moins d'attaques réussies, avec un test mené par Gray Swan A I, un évaluateur externe. Le reste des chiffres vient de Google. Ton réflexe : garde les validations manuelles pour ce qui envoie ou supprime des données."
+    },
+    {
+      "id": "breve-liquid-ai-dflash2",
+      "format": "breve",
+      "titre": "Liquid A I accélère un petit modèle",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-23-liquid-ai-lfm3-dflash2-modele-plus-rapide-telephone"
+        }
+      ],
+      "texte": "Un modèle d'I A écrit son texte morceau par morceau, et c'est lent. Liquid A I publie deux petits modèles brouillonneurs qui devinent plusieurs morceaux à l'avance, pendant que le modèle principal les vérifie d'un coup. Selon l'entreprise, la vitesse est multipliée par plus de trois sur un Mac récent et par plus de quatre sur un Galaxy S vingt-six Ultra, sans changer la réponse. Attention : ces mesures viennent de Liquid A I, avec son propre moteur, et aucune vérification indépendante n'est citée. Si tu essaies des modèles locaux sur un Mac récent, ces brouillonneurs sont téléchargeables."
+    },
+    {
+      "id": "breve-git-2-98",
+      "format": "breve",
+      "titre": "Git deux point quatre-vingt-dix-huit et Git trois",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-23-git-2-98-pushs-plus-rapides-git-3"
+        }
+      ],
+      "texte": "Git sort sa version deux point quatre-vingt-dix-huit. Elle accélère l'envoi de petites modifications vers de gros dépôts. GitHub annonce de fortes baisses de temps de calcul, mais ce sont ses chiffres sur son propre service, et le réglage reste désactivé par défaut. Le numéro saute volontairement pour annoncer Git trois point zéro, qui changera des réglages par défaut, sans date fixée. Simple utilisateur : mets à jour. Si tu maintiens des outils qui lisent les références Git directement, teste dès maintenant."
+    },
+    {
+      "id": "titres-2026-12-23",
+      "format": "titres",
+      "titre": "Les titres du vingt-trois décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-23-git-2-98-pushs-plus-rapides-git-3"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-23-google-deepmind-agent-surveillance-securite"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-23-liquid-ai-lfm3-dflash2-modele-plus-rapide-telephone"
+        }
+      ],
+      "texte": "Les titres du jour. Google DeepMind ajoute un agent qui surveille ce que font les agents I A avant qu'ils agissent. Liquid A I accélère un petit modèle sur ordinateur portable et téléphone. Et Git accélère les envois de code, tout en annonçant Git trois point zéro."
+    },
+    {
+      "id": "mot-pese-injection-de-prompt",
+      "format": "bases",
+      "titre": "Le mot pesé : injection de prompt",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-23-google-deepmind-agent-surveillance-securite"
+        }
+      ],
+      "texte": "Le mot pesé du jour : l'injection de prompt. C'est une instruction cachée dans un contenu, comme une page web ou un document, pour détourner une I A qui le lit. Tu ne la vois pas, mais l'agent, lui, la lit comme un ordre. Plus un agent a de droits, plus le risque est grand : envoyer des données, supprimer un fichier. D'où l'idée de Google DeepMind de contrôler chaque action avant qu'elle ait lieu. Le bon réflexe : ne laisse jamais un agent agir seul sur ce qui envoie ou supprime quelque chose."
+    }
+  ]
+}
