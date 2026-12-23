@@ -1,0 +1,37 @@
+{
+  "heure": "07:45",
+  "rubrique": "recherche",
+  "titre": "Liquid AI accélère un petit modèle d'IA jusqu'à 4,5 fois sur ordinateur portable et téléphone",
+  "resume": "Liquid AI publie des « brouillonneurs » qui accélèrent son modèle LFM3 sur Mac et Galaxy S26 Ultra. Les mesures sont celles de l'entreprise, avec la même qualité de réponse.",
+  "en_clair": [
+    "Un modèle d'IA écrit son texte morceau par morceau (des « tokens »), ce qui prend du temps. La technique du décodage spéculatif utilise un petit modèle qui devine plusieurs morceaux à l'avance ; le modèle principal vérifie ensuite tout d'un coup et garde les devinettes correctes. Liquid AI publie deux petits modèles de ce type, appelés DFlash2, pour ses modèles LFM3-1.7B et LFM3-VL-2B, réglés pour la version compressée en 4 bits que l'on fait tourner sur un appareil.",
+    "Selon Liquid AI : sur un Apple M5 Max, LFM3-1.7B passe de 400 à 1 353 tokens par seconde (3,4 fois plus vite) ; sur un Samsung Galaxy S26 Ultra, de 40 à 178 (4,5 fois). L'entreprise affirme que la réponse reste identique à celle du modèle seul : le brouillonneur ne change que la vitesse.",
+    "À noter : ces mesures viennent de Liquid AI, avec son propre moteur d'exécution, sur des puces récentes. Son outil pour Mac demande une puce M5 ou A19 et plus récente ; pour les puces plus anciennes comme la M4, l'entreprise propose d'autres brouillonneurs (DSpark). Aucune vérification indépendante n'est citée."
+  ],
+  "pour_toi": "Rien à faire si tu utilises un assistant en ligne. Si tu as un Mac récent et que tu essaies des modèles locaux, ces brouillonneurs sont téléchargeables sur Hugging Face : on gagne en vitesse sans perdre en qualité, d'après Liquid AI.",
+  "termes": [
+    {
+      "mot": "Token",
+      "def": "Un morceau de texte (mot ou bout de mot) que le modèle produit un par un."
+    },
+    {
+      "mot": "Décodage spéculatif",
+      "def": "Une méthode où un petit modèle devine plusieurs tokens et où le gros modèle les vérifie en une seule fois."
+    },
+    {
+      "mot": "4 bits",
+      "def": "Une version compressée d'un modèle, plus légère et plus rapide, au prix d'une très légère perte de précision."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Liquid AI (Hugging Face) — Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "date": "2026-12-21",
+      "consulte": "2026-12-23",
+      "type": "primaire"
+    }
+  ],
+  "date": "2026-12-23",
+  "revue": "humaine"
+}

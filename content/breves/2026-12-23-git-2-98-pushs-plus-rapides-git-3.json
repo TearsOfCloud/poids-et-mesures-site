@@ -1,0 +1,37 @@
+{
+  "heure": "07:50",
+  "rubrique": "outils",
+  "titre": "Git 2.98 accélère les envois de code et annonce l'arrivée de Git 3.0",
+  "resume": "La nouvelle version de Git accélère les pushs vers de gros dépôts et prépare Git 3.0, qui changera certaines options par défaut. Les gains chiffrés viennent de GitHub.",
+  "en_clair": [
+    "Git est le logiciel qui garde l'historique d'un projet de code. Sa version 2.98 vient de sortir (707 modifications, 161 contributeurs). Le numéro saute de 2.56 à 2.98 volontairement : le projet signale que Git 3.0 approche. Après la 2.99, la 3.0 changera des réglages par défaut : empreintes SHA-256 à la place de SHA-1 pour les nouveaux dépôts, nouveau format « reftable » pour stocker les branches, et Rust nécessaire pour compiler Git depuis les sources. Le calendrier n'est pas fixé.",
+    "Côté vitesse, un nouveau réglage (transfer.connectivityCheck) évite de relire tout le contenu d'un gros dépôt quand on y envoie une petite modification. GitHub, qui l'utilise déjà, indique que le temps de calcul de cette vérification a baissé de 68 % à 98 % sur onze très gros dépôts, et que le 95e centile est passé de 147 à 58 millisecondes. Ce sont des chiffres de GitHub sur son propre service, pas une mesure indépendante. La commande git blame lit aussi désormais automatiquement le fichier .git-blame-ignore-revs.",
+    "Le réglage reste désactivé par défaut. Attention aussi à une correction : les durées de conservation du reflog (historique local de secours) avaient été inversées depuis la 2.50 et sont rétablies à 90 et 30 jours."
+  ],
+  "pour_toi": "Si tu es simple utilisateur de Git, tu peux simplement mettre à jour. Si tu maintiens des outils qui lisent les références Git directement ou qui supposent SHA-1, teste dès maintenant avec SHA-256 et reftable.",
+  "termes": [
+    {
+      "mot": "Git",
+      "def": "Un logiciel qui conserve l'historique des modifications d'un projet de code."
+    },
+    {
+      "mot": "Push",
+      "def": "L'envoi de tes modifications vers le dépôt partagé (par exemple sur GitHub)."
+    },
+    {
+      "mot": "SHA-256",
+      "def": "Un mode de calcul des empreintes qui identifient chaque élément de l'historique, plus récent que SHA-1."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "GitHub Blog — Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "date": "2026-12-21",
+      "consulte": "2026-12-23",
+      "type": "primaire"
+    }
+  ],
+  "date": "2026-12-23",
+  "revue": "humaine"
+}

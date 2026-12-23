@@ -1,0 +1,33 @@
+{
+  "heure": "07:40",
+  "rubrique": "outils",
+  "titre": "Google DeepMind ajoute un agent qui surveille ce que font les agents IA avant qu'ils agissent",
+  "resume": "Google DeepMind décrit un garde-fou qui contrôle les actions d'un agent IA avant exécution. Les chiffres cités viennent des tests de Google et d'un évaluateur externe.",
+  "en_clair": [
+    "Un agent IA ne se contente pas de répondre : il lance des commandes, lit des pages web et ouvre des fichiers. Un pirate peut donc cacher des instructions dans une page ou un document que l'agent lit, pour le pousser à mal utiliser ses droits, par exemple envoyer des données ailleurs. C'est ce qu'on appelle une injection de prompt.",
+    "Google DeepMind présente un « agent de surveillance de sécurité » qui examine chaque action avant qu'elle ait lieu. Le principe : l'essentiel des décisions est pris par du code classique, avec des règles fixes, et l'IA n'est appelée que pour des cas précis. Les actions courantes passent sans bruit, les menaces détectées sont censées être bloquées, et les gestes à risque (envoyer des données vers un site inconnu, supprimer un travail non enregistré) demandent une validation ou s'arrêtent.",
+    "Google dit que cela réduit les attaques réussies : 4 fois moins qu'avec un simple moniteur IA lors d'un test d'attaque mené avec un outil open source, et près de 3 fois moins lors d'une évaluation par Gray Swan AI, un tiers. Près de 99 % des actions de ses flux internes passent sans interruption. Le déploiement est progressif : il commence pour les particuliers dans le mode Auto de Google Antigravity (surtout pour lancer des commandes et ouvrir des liens) et pour l'exécution de code dans l'application Gemini. Aucun de ces chiffres n'a été vérifié de façon indépendante en dehors de l'évaluation Gray Swan."
+  ],
+  "pour_toi": "Si tu laisses un agent IA agir seul (lire des sites, lancer des commandes), garde les validations manuelles pour les actions qui envoient des données ou suppriment quelque chose. Un contenu lu par l'agent peut contenir des ordres cachés.",
+  "termes": [
+    {
+      "mot": "Agent IA",
+      "def": "Un programme d'IA qui mène seul une tâche en plusieurs étapes, en utilisant des outils."
+    },
+    {
+      "mot": "Injection de prompt",
+      "def": "Une instruction cachée dans un contenu (page web, document) pour détourner le comportement d'une IA qui le lit."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Google DeepMind — Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "date": "2026-12-21",
+      "consulte": "2026-12-23",
+      "type": "primaire"
+    }
+  ],
+  "date": "2026-12-23",
+  "revue": "humaine"
+}
