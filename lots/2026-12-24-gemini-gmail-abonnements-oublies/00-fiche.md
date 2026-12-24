@@ -21,3 +21,4 @@
 - Fiabilité : Google ne donne aucun taux de réussite. Écrire que Gemini peut rater un abonnement ou se tromper de montant relève de la prudence générale sur les IA, pas d'une mesure : le présenter comme une raison de vérifier, sans chiffre.
 - Seuls les reçus reçus par mail dans ce compte sont visibles (déduction logique de la méthode, non écrite dans la source) : un abonnement réglé via une autre adresse ou sans mail ne sortira pas.
 - Vie privée : le fait que Gemini lise les mails pour répondre est inhérent à la fonction ; la source ne détaille pas les réglages de confidentialité. Ne rien affirmer sur l'usage des données.
+- À vérifier avant la voix : libellé exact du volet Gemini dans Gmail (en français) et sa présence sur un compte perso.

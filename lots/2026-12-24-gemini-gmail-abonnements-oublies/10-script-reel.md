@@ -15,5 +15,5 @@ Accroche honnête : une vraie question (combien de prélèvements oubliés ?), l
 Total : à contrôler au chrono (≈190 mots) ; viser 80 s à la voix Kore. Si ça dépasse : raccourcir la scène 2 puis la scène 4.
 Mots à expliquer à l'écran : Gemini = l'assistant IA de Google ; volet latéral = la colonne à droite de Gmail ; abonnement récurrent = un paiement qui revient seul chaque mois ou chaque année.
 À dire clairement : « Google rappelle », jamais « j'ai testé ». Ne pas promettre d'économie chiffrée. Pas de « enregistre ce post » (aucune raison de périssable ici, mais ce n'est pas une actu).
-Contrôles avant la voix : ouvrir Gmail avec un compte perso, vérifier la présence du volet Gemini et son libellé en français, tester la phrase si possible et noter ce qui sort réellement.
+Contrôles avant la voix : libellé du volet Gemini à vérifier avant la voix ; ouvrir Gmail avec un compte perso, vérifier la présence du volet Gemini et son libellé en français, tester la phrase si possible et noter ce qui sort réellement.
 Application immédiate : coller la phrase dans le volet Gemini de Gmail, puis comparer la liste avec le dernier relevé bancaire.
