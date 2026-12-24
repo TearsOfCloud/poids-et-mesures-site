@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-24",
+  "heure": "07:55",
+  "rubrique": "outils",
+  "titre": "Bionic arrive sur iPhone pour piloter des agents IA depuis son téléphone",
+  "resume": "LM Studio sort Bionic sur iPhone et iPad : on peut y lancer et suivre des agents IA qui tournent sur son propre ordinateur, avec échanges chiffrés de bout en bout.",
+  "en_clair": [
+    "LM Studio, connu pour son logiciel qui fait tourner des IA sur son propre ordinateur, a publié le 22 décembre Bionic pour iOS. Bionic est son « agent » : une IA qui lit des fichiers, lance des commandes et modifie du code toute seule. Sur le téléphone, l'app se connecte à Bionic installé sur un Mac, un PC ou un serveur (le mode « Remote »). Le téléphone sert alors de télécommande : l'agent travaille sur l'ordinateur, tu vois les modifications et tu reprends la conversation où tu l'avais laissée.",
+    "Les échanges passent par LM Link, un transport chiffré de bout en bout qu'LM Studio dit avoir conçu avec Tailscale. Selon l'entreprise, il n'y a pas de port à ouvrir et ton dossier de travail n'est pas envoyé sur un serveur tiers. Quand un agent termine ou demande la permission de lancer une commande, l'app envoie une notification : tu peux consulter les changements et valider depuis le téléphone. L'app marche aussi seule, comme un chat avec des modèles du cloud (GPT et Claude avec l'offre Bionic Pro, précise LM Studio), des modèles locaux ou ceux d'Apple intégrés à l'appareil. La dictée vocale peut être traitée sur l'appareil.",
+    "Ce sont des fonctions décrites par l'éditeur : je n'ai pas testé l'app, et le prix de l'offre Pro n'est pas précisé dans le billet lu. Le fait que ton ordinateur doive rester allumé et connecté pour que l'agent travaille découle de ce fonctionnement."
+  ],
+  "pour_toi": "Utile seulement si tu fais déjà tourner un agent sur ton ordinateur. Sinon, rien à faire. Si tu essaies, garde la validation manuelle des commandes : le point fort de l'app est de te laisser approuver chaque action depuis le téléphone.",
+  "termes": [
+    {
+      "mot": "Agent IA",
+      "def": "Une IA qui enchaîne seule plusieurs actions (lire des fichiers, lancer des commandes) pour finir une tâche."
+    },
+    {
+      "mot": "Chiffrement de bout en bout",
+      "def": "Les données sont verrouillées sur ton appareil et ne sont lisibles qu'à l'arrivée, même par ceux qui transportent les messages."
+    },
+    {
+      "mot": "Modèle local",
+      "def": "Une IA qui tourne sur ta propre machine plutôt que sur les serveurs d'une entreprise."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "LM Studio — Introducing Bionic for iOS",
+      "url": "https://lmstudio.ai/blog/bionic-ios",
+      "date": "2026-12-22",
+      "consulte": "2026-12-24",
+      "type": "primaire"
+    },
+    {
+      "nom": "Numerama — LM Studio lance Bionic, une application gratuite pour piloter des agents IA sur un Mac",
+      "url": "https://www.numerama.com/tech/2407051-lm-studio-lance-bionic-une-application-gratuite-pour-piloter-des-agents-ia-sur-un-mac.html",
+      "date": "2026-12-23",
+      "consulte": "2026-12-24",
+      "type": "presse"
+    }
+  ],
+  "revue": "humaine"
+}
