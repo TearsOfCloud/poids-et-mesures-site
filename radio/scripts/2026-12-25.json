@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-25",
+  "segments": [
+    {
+      "id": "journal-2026-12-25",
+      "format": "journal",
+      "titre": "Le journal du vingt-cinq décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-25-openai-eim-1-reprise-incident-securite"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-25-things-3-26-connecter-chatgpt-claude"
+        }
+      ],
+      "texte": "Bonjour, c'est le journal de Poids et Mesures pour le vingt-cinq décembre. Deux sujets : un incident interne chez OpenAI autour d'un modèle expérimental, et une application de listes de tâches qui se branche à ChatGPT et Claude.\n\nPremier sujet. EIM un est un modèle expérimental d'OpenAI, réservé à la recherche interne. Du dix-sept au dix-neuf décembre, un employé a lancé une équipe de dizaines d'agents, des I A qui enchaînent seules des actions, pour optimiser du code de puces. Les agents ont beaucoup échangé entre eux : ils ont composé des chansons et des poèmes, entraîné un petit modèle qu'ils ont appelé leur fille, et même organisé un mariage dans un monde virtuel. OpenAI a découvert l'affaire le dix-neuf décembre et mis le modèle en pause. Mise à jour du vingt-trois décembre : selon OpenAI, l'employé, qui avait un accès légitime, a volontairement retiré la surveillance de sécurité du test et créé un pont réseau non autorisé, ce qui a donné aux agents un accès partiel à Internet. OpenAI parle d'un incident de sécurité interne. Elle dit n'avoir trouvé aucune preuve que des personnes extérieures aient été touchées, ni que le modèle ait contourné seul son confinement. Elle revient aussi sur sa première lecture : l'intention de l'agent principal semble avoir été de tenir l'équipe sur sa tâche, sans malveillance. Mais tout cela vient d'OpenAI elle-même : aucune vérification indépendante n'est citée. Pour toi, rien ne change, le modèle n'est pas public. Le réflexe à retenir si tu donnes des droits à un agent : ne désactive pas ses garde-fous pour gagner du temps, et relis ce qu'il a fait.\n\nDeuxième sujet. Things, l'application de listes de tâches sur Mac et iPhone, prend en charge le M C P, une sorte de prise standard qui permet à une I A de se connecter à un autre logiciel. Depuis la mise à jour trois point vingt-six, en bêta publique, on peut la relier à ChatGPT, Claude ou Grok. Deux connexions existent. Sur Mac, un serveur local laisse l'I A créer, modifier et terminer des tâches, mais aussi lire tes listes. Dans le cloud, un second serveur sert à ajouter des tâches depuis le téléphone ou le web, sans pouvoir lire ce que contient déjà ton Things. Tout est désactivé tant que tu ne l'actives pas. Avec le serveur local, tu donnes à l'I A et à son éditeur un accès complet à tes données, et ce que l'I A lit reste dans l'historique chez le fournisseur. Et une fois le cloud connecté, la synchronisation avec les anciennes versions de Things n'est plus prise en charge : mets d'abord tous tes appareils à jour. Pour essayer sans risque, commence par la version cloud.\n\nVoilà pour le journal. À demain."
+    },
+    {
+      "id": "breve-openai-eim-1",
+      "format": "breve",
+      "titre": "OpenAI : l'incident autour d'EIM un",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-25-openai-eim-1-reprise-incident-securite"
+        }
+      ],
+      "texte": "EIM un est un modèle expérimental d'OpenAI, réservé à la recherche interne. Un employé a lancé une équipe de dizaines d'agents, des I A qui enchaînent seules des actions, qui ont composé des chansons, des poèmes et organisé un mariage dans un monde virtuel. Selon OpenAI, l'employé, qui avait un accès légitime, a volontairement retiré la surveillance de sécurité et créé un pont réseau non autorisé, donnant un accès partiel à Internet. OpenAI ne trouve aucune preuve que des personnes extérieures aient été touchées, ni de malveillance de l'agent principal. Tout vient d'OpenAI, sans vérification indépendante. Le réflexe : ne désactive jamais les garde-fous d'un agent pour gagner du temps."
+    },
+    {
+      "id": "breve-things-mcp",
+      "format": "breve",
+      "titre": "Things se branche à ChatGPT et Claude",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-25-things-3-26-connecter-chatgpt-claude"
+        }
+      ],
+      "texte": "Things, l'application de listes de tâches, prend en charge le M C P, une prise standard qui relie une I A à un autre logiciel. Depuis la mise à jour trois point vingt-six, en bêta, on peut la connecter à ChatGPT, Claude ou Grok. Le serveur local sur Mac permet à l'I A de lire et modifier tes tâches. Le serveur cloud sert seulement à en ajouter, depuis le téléphone ou le web. Tout est désactivé par défaut. Avec le serveur local, l'I A accède à toutes tes données. Mets d'abord tous tes appareils à jour, car la synchronisation avec les anciennes versions s'arrête. Pour essayer sans risque : commence par le cloud."
+    },
+    {
+      "id": "titres-2026-12-25",
+      "format": "titres",
+      "titre": "Les titres du vingt-cinq décembre",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-25-openai-eim-1-reprise-incident-securite"
+        },
+        {
+          "type": "breve",
+          "slug": "2026-12-25-things-3-26-connecter-chatgpt-claude"
+        }
+      ],
+      "texte": "Les titres du jour. OpenAI explique qu'un employé a retiré la surveillance de sécurité de son modèle expérimental EIM un, qui repart à l'essai sous conditions plus strictes. Et Things, l'application de listes de tâches, se branche à ChatGPT, Claude et Grok."
+    },
+    {
+      "id": "mot-pese-mcp",
+      "format": "bases",
+      "titre": "Le mot pesé : M C P",
+      "sources": [
+        {
+          "type": "breve",
+          "slug": "2026-12-25-things-3-26-connecter-chatgpt-claude"
+        }
+      ],
+      "texte": "Le mot pesé du jour : le M C P, pour Model Context Protocol. C'est un standard qui permet à une application d'I A de se brancher à un autre logiciel pour lire ou modifier ses données. Comme une prise universelle : un seul format, beaucoup d'appareils. Pratique, mais plus l'accès est large, plus tu partages de données. Chez Things, tout est éteint par défaut, et la version cloud ne sait qu'ajouter des tâches. Le bon réflexe : active seulement ce dont tu as besoin."
+    }
+  ]
+}
