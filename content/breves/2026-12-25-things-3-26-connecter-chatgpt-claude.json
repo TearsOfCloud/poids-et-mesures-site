@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-25",
+  "heure": "07:30",
+  "rubrique": "outils",
+  "titre": "Things, l'appli de to-do, se branche à ChatGPT et Claude",
+  "resume": "Depuis la mise à jour 3.26, Things peut être relié à ChatGPT, Claude ou Grok. Tout est désactivé par défaut, et la version cloud sert surtout à ajouter des tâches.",
+  "en_clair": [
+    "Cultured Code, l'éditeur de Things (appli de listes de tâches sur Mac et iPhone), a annoncé le 22 décembre la prise en charge du MCP, une sorte de prise standard qui permet à une IA de se connecter à un autre logiciel. L'ouverture est en bêta publique pour tous les utilisateurs. Il faut d'abord passer à la version 3.26 de Things.",
+    "Il y a deux connexions possibles. Sur Mac, un serveur local permet à l'IA de créer, modifier, planifier et terminer des tâches et des projets, mais aussi de lire tes listes, par exemple pour trier ta boîte de réception. Dans le cloud, un second serveur permet d'ajouter des tâches depuis l'iPhone, l'iPad ou le web, avec ChatGPT, Claude ou Grok. Celui-là sert à la saisie : l'IA ne peut pas lire ce que contient déjà ton Things.",
+    "À savoir avant d'activer : Cultured Code précise que toutes les connexions IA sont désactivées tant que tu ne les actives pas. Avec le serveur local, tu donnes à l'IA, et à l'entreprise qui l'édite, un accès complet à tes données Things ; ce que l'IA lit pendant la conversation est conservé dans l'historique chez le fournisseur. Et une fois le cloud connecté, la synchronisation avec les anciennes versions de Things n'est plus prise en charge, donc il faut mettre à jour tous tes appareils d'abord."
+  ],
+  "pour_toi": "Si tu utilises Things, tu n'as rien à faire de ton côté : la connexion est éteinte. Pour essayer sans risque, commence par la version cloud (ajout de tâches seulement), après avoir mis Things à jour sur tous tes appareils. Réserve la version Mac, qui lit tout, à une liste dont le contenu ne te gêne pas de partager.",
+  "termes": [
+    {
+      "mot": "MCP (Model Context Protocol)",
+      "def": "Un standard qui permet à une application d'IA de se brancher à un autre logiciel pour lire ou modifier ses données."
+    },
+    {
+      "mot": "Bêta",
+      "def": "Version déjà utilisable mais encore en test, avec des défauts possibles."
+    },
+    {
+      "mot": "Serveur local / cloud",
+      "def": "Local : le programme tourne sur ton Mac. Cloud : il tourne sur les serveurs de l'éditeur, ce qui permet de l'utiliser depuis un téléphone."
+    }
+  ],
+  "sources": [
+    {
+      "nom": "Cultured Code — Hi There MCP (blog Things)",
+      "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/",
+      "date": "2026-12-22",
+      "consulte": "2026-12-25",
+      "type": "primaire"
+    },
+    {
+      "nom": "Cultured Code — Using AI Apps with Things (Beta)",
+      "url": "https://culturedcode.com/things/help/mcp/",
+      "date": "2026-12-22",
+      "consulte": "2026-12-25",
+      "type": "primaire"
+    }
+  ],
+  "revue": "humaine"
+}
